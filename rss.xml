@@ -6,8 +6,16 @@
     <atom:link href="https://shiv-parmar-portfolio.netlify.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on WordPress, WooCommerce, plugin development and performance optimization by Shiv Parmar, professional WordPress developer.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:28:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:45:51 GMT</lastBuildDate>
     <generator>Shiv Parmar RSS Generator</generator>
+    <item>
+      <title>Building Custom React Blocks for the Gutenberg | Shiv Parmar</title>
+      <link>https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor</link>
+      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Learn how to build custom React blocks for the Gutenberg WordPress editor. Master block development step-by-step to create modern, dynamic site experiences.</description>
+      <category>gutenberg wordpress</category>
+    </item>
     <item>
       <title>Developing Custom Block Themes for WooCommerce | Shiv Parmar</title>
       <link>https://shiv-parmar-portfolio.netlify.app/blog/developing-custom-block-themes-for-woocommerce</link>
@@ -399,14 +407,6 @@
       <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
       <description>Complete WordPress 7.1 Mary Lou feature breakdown: performance upgrades, new site editing tools, admin changes, and step-by-step upgrade guidance.</description>
       <category>WordPress 7.1</category>
-    </item>
-    <item>
-      <title>Best WordPress Security Plugins 2026 | Shiv Parmar</title>
-      <link>https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection</link>
-      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection</guid>
-      <pubDate>Sat, 17 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Safeguard your site with the best WordPress security plugins of 2026. Compare top tools to stop malware, block attacks, and get full protection today.</description>
-      <category>security plugins</category>
     </item>
   </channel>
 </rss>
