@@ -6,10 +6,18 @@
     <atom:link href="https://shiv-parmar-portfolio.netlify.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on WordPress, WooCommerce, plugin development and performance optimization by Shiv Parmar, professional WordPress developer.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:32:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:52:18 GMT</lastBuildDate>
     <generator>Shiv Parmar RSS Generator</generator>
     <item>
-      <title>How to Securely Upload and Deploy WordPress Plugins | Shiv Parmar</title>
+      <title>Object-Oriented WordPress Plugin Development Guide | Shiv Parmar</title>
+      <link>https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide</link>
+      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Master modern wordpress plugin development with our comprehensive guide. Learn how to build scalable, secure, and maintainable plugins using object-oriented PHP.</description>
+      <category>wordpress plugin development</category>
+    </item>
+    <item>
+      <title>How to Securely Upload and Deploy WordPress | Shiv Parmar</title>
       <link>https://shiv-parmar-portfolio.netlify.app/blog/how-to-securely-upload-and-deploy-wordpress-plugins</link>
       <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/how-to-securely-upload-and-deploy-wordpress-plugins</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
@@ -399,14 +407,6 @@
       <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
       <description>Unlock the power of WordPress 7.1&#39;s new AI Client. Learn how to implement streaming responses and vector embeddings in this complete developer guide.</description>
       <category>AI Client</category>
-    </item>
-    <item>
-      <title>Best WordPress Caching: WP Rocket vs LiteSpeed | Shiv Parmar</title>
-      <link>https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared</link>
-      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Top WordPress caching plugins for 2026, head-to-head: WP Rocket vs LiteSpeed and more — benchmarked for speed so you can pick the right one for your site.</description>
-      <category>caching plugins</category>
     </item>
   </channel>
 </rss>
