@@ -6,10 +6,18 @@
     <atom:link href="https://shiv-parmar-portfolio.netlify.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on WordPress, WooCommerce, plugin development and performance optimization by Shiv Parmar, professional WordPress developer.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:15:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:16:15 GMT</lastBuildDate>
     <generator>Shiv Parmar RSS Generator</generator>
     <item>
-      <title>Object-Oriented WordPress Plugin Development Guide | Shiv Parmar</title>
+      <title>Using Automated Tools to Audit WordPress Plugin | Shiv Parmar</title>
+      <link>https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code</link>
+      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Secure your website by finding vulnerabilities early. Learn how to use an automated WordPress plugin checker to audit code and improve performance.</description>
+      <category>wordpress plugin checker</category>
+    </item>
+    <item>
+      <title>Object-Oriented WordPress Plugin Development | Shiv Parmar</title>
       <link>https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide</link>
       <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
@@ -399,14 +407,6 @@
       <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
       <description>Build AI features inside WordPress plugins with the Abilities API — register abilities, wire the registry and automate tasks, with working code examples.</description>
       <category>Abilities API</category>
-    </item>
-    <item>
-      <title>WordPress AI Client: Streaming &amp; Embeddings | Shiv Parmar</title>
-      <link>https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings</link>
-      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Unlock the power of WordPress 7.1&#39;s new AI Client. Learn how to implement streaming responses and vector embeddings in this complete developer guide.</description>
-      <category>AI Client</category>
     </item>
   </channel>
 </rss>
