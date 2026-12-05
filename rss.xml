@@ -6,10 +6,18 @@
     <atom:link href="https://shiv-parmar-portfolio.netlify.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on WordPress, WooCommerce, plugin development and performance optimization by Shiv Parmar, professional WordPress developer.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:39:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:15:57 GMT</lastBuildDate>
     <generator>Shiv Parmar RSS Generator</generator>
     <item>
-      <title>Using Automated Tools to Audit WordPress Plugin | Shiv Parmar</title>
+      <title>How to Sell Premium WordPress Plugins Independently | Shiv Parmar</title>
+      <link>https://shiv-parmar-portfolio.netlify.app/blog/how-to-sell-premium-wordpress-plugins-independently</link>
+      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/how-to-sell-premium-wordpress-plugins-independently</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Learn how to launch your own WordPress plugin store and sell premium plugins independently. Keep full control, maximize your profits, and scale your business.</description>
+      <category>wordpress plugin store</category>
+    </item>
+    <item>
+      <title>Using Automated Tools to Audit WordPress | Shiv Parmar</title>
       <link>https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code</link>
       <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
@@ -399,14 +407,6 @@
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
       <description>Boost your WordPress 7.1 workflow with the command palette. Learn essential Ctrl+K shortcuts to navigate, create, and manage your site faster than ever.</description>
       <category>command palette</category>
-    </item>
-    <item>
-      <title>WordPress Abilities API: AI Features | Shiv Parmar</title>
-      <link>https://shiv-parmar-portfolio.netlify.app/blog/wordpress-abilities-api-build-ai-features</link>
-      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/wordpress-abilities-api-build-ai-features</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Build AI features inside WordPress plugins with the Abilities API — register abilities, wire the registry and automate tasks, with working code examples.</description>
-      <category>Abilities API</category>
     </item>
   </channel>
 </rss>
