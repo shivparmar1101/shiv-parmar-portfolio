@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submitting Your Plugin to the Official WordPress | Shiv Parmar</title>
+<meta name="description" content="Ready to share your code with millions? Follow our step-by-step guide to submitting your plugin to the official WordPress plugin directory and getting approved.">
+<meta name="keywords" content="wordpress plugin directory, WordPress, WordPress guide">
+<meta name="author" content="Shiv Parmar">
+<meta name="google-site-verification" content="3bq_-xDevPWEZSADvcEB-ykrDgizyDWLNgEPQA1pOrc" />
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Submitting Your Plugin to the Official WordPress Repository">
+<meta property="og:description" content="Ready to share your code with millions? Follow our step-by-step guide to submitting your plugin to the official WordPress plugin directory and getting approved.">
+<meta property="og:url" content="https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository">
+<meta property="og:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/submitting-your-plugin-to-the-official-wordpress-repository-hero.svg">
+<meta property="og:image:alt" content="Submitting Your Plugin to the Official WordPress Repository - WordPress development guide by Shiv Parmar">
+<meta property="og:site_name" content="Shiv Parmar - WordPress Developer Portfolio">
+<meta property="og:locale" content="en_US">
+<meta property="article:author" content="https://www.linkedin.com/in/shiv-parmar/">
+<meta property="article:published_time" content="2026-12-06">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Submitting Your Plugin to the Official WordPress Repository">
+<meta name="twitter:description" content="Ready to share your code with millions? Follow our step-by-step guide to submitting your plugin to the official WordPress plugin directory and getting approved.">
+<meta name="twitter:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/submitting-your-plugin-to-the-official-wordpress-repository-hero.svg">
+<meta name="twitter:image:alt" content="Submitting Your Plugin to the Official WordPress Repository - WordPress development guide by Shiv Parmar">
+<meta name="twitter:creator" content="@shivparmar1101">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Submitting Your Plugin to the Official WordPress Repository",
+  "description": "Ready to share your code with millions? Follow our step-by-step guide to submitting your plugin to the official WordPress plugin directory and getting approved.",
+  "author": { "@type": "Person", "name": "Shiv Parmar", "url": "https://www.linkedin.com/in/shiv-parmar/" },
+  "publisher": { "@type": "Organization", "name": "Shiv Parmar - WordPress Developer", "url": "https://shiv-parmar-portfolio.netlify.app/" },
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/blog/submitting-your-plugin-to-the-official-wordpress-repository-hero.svg",
+  "mainEntityOfPage": "https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository"
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=43f486a0">
+<link rel="stylesheet" href="../liquid-glass.css?v=3d312df0">
+<style>
+article{padding:0}
+.breadcrumb{font-size:13px;color:var(--text-muted);margin-bottom:16px;font-family:var(--font-mono)}
+.breadcrumb a{color:var(--accent);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb span{margin:0 6px;opacity:0.5}
+.date{font-family:var(--font-mono);font-size:13px;color:var(--text-muted);margin-bottom:12px}
+h1{font-family:var(--font-primary);font-size:clamp(28px,4vw,40px);font-weight:800;line-height:1.2;margin-bottom:24px;color:var(--text-primary)}
+.toc{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:24px;margin:0 0 32px}
+.toc h3{font-size:16px;font-weight:700;margin:0 0 12px;color:var(--text-primary)}
+.toc ul{list-style:none;padding:0;margin:0}
+.toc li{margin-bottom:8px}
+.toc a{font-size:14px;color:var(--text-secondary);text-decoration:none;font-family:var(--font-primary)}
+.toc a:hover{color:var(--accent)}
+.content{font-size:16px;color:var(--text-primary);font-family:var(--font-primary)}
+.content h2{font-size:22px;font-weight:700;margin:40px 0 16px;color:var(--text-primary)}
+.content h3{font-size:18px;font-weight:600;margin:32px 0 12px;color:var(--text-primary)}
+.content p{margin-bottom:16px;color:var(--text-secondary)}
+.content ul,.content ol{margin:0 0 16px 24px;color:var(--text-secondary)}
+.content li{margin-bottom:8px}
+.content code{font-family:var(--font-mono);background:var(--bg-glass-strong);padding:2px 8px;border-radius:6px;font-size:14px}
+.content pre{background:#0d0d0d;color:#c7d2fe;padding:20px;border-radius:var(--radius-lg);overflow-x:auto;margin:0 0 24px;font-size:14px;line-height:1.6;border:1px solid var(--border-glass)}
+.content pre code{background:none;padding:0;color:inherit}
+.content blockquote{border-left:4px solid var(--accent);padding:10px 0 10px 15px;margin:20px 0;font-style:italic;color:var(--text-primary);background:var(--accent-glow-soft);border-radius:0px 15px 15px 0}
+.content table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass)}
+.content thead th{background:var(--bg-glass-strong);padding:12px 15px;text-align:left;color:var(--text-primary);font-weight:700;border:1px solid var(--border-glass);border-bottom:2px solid var(--accent)}
+.content th,.content td{padding:12px 15px;border:1px solid var(--border-glass)}
+.content th{background:var(--bg-glass-strong);color:var(--text-primary);font-weight:700}
+.content td{color:var(--text-secondary)}
+.content tbody tr:nth-child(even){background:var(--bg-glass)}
+.content tbody tr:hover{background:var(--bg-glass-hover)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px;padding:24px 0;border-top:1px solid var(--border-glass)}
+.tag{font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--accent-glow-soft);color:var(--accent)}
+.author-box{display:flex;gap:20px;align-items:flex-start;padding:24px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);margin-top:32px}
+.author-box img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);flex-shrink:0}
+.author-box .author-info h4{font-size:16px;font-weight:700;margin:0 0 4px;color:var(--text-primary)}
+.author-box .author-info p{font-size:14px;color:var(--text-secondary);margin:0 0 8px}
+.author-social{display:flex;gap:12px;flex-wrap:wrap}
+.author-social a{font-size:13px;color:var(--accent);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.author-social a:hover{text-decoration:underline}
+.hero-img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--radius-lg);margin-top:20px;margin-bottom:32px;border:1px solid var(--border-glass)}
+.related-blogs{margin-top:40px;padding-top:32px;border-top:1px solid var(--border-glass)}
+.related-blogs h3{font-size:20px;font-weight:700;margin:0 0 20px;color:var(--text-primary)}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.related-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:20px;transition:all 0.3s}
+.related-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.related-card .date{font-size:12px;margin-bottom:8px}
+.related-card h4{font-size:15px;font-weight:600;margin:0;line-height:1.4}
+.related-card h4 a{color:var(--text-primary);text-decoration:none}
+.related-card h4 a:hover{color:var(--accent)}
+.cta-section{padding:80px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.form-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-xl);padding:32px}
+.form-card h3{font-size:24px;font-weight:800;margin:0 0 24px;color:var(--text-primary)}
+.form-row{margin-bottom:16px}
+.form-row label{display:block;font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:6px}
+.form-row input,.form-row select,.form-row textarea{width:100%;padding:12px 16px;background:var(--bg-glass-strong);border:1px solid var(--border-glass);border-radius:var(--radius-md);color:var(--text-primary);font-size:14px;font-family:var(--font-primary)}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--accent)}
+.form-row textarea{resize:vertical;min-height:100px}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;border:none;cursor:pointer;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.4)}
+.form-note{font-size:12px;color:var(--text-muted);margin-top:12px;text-align:center}
+.contact-info{display:flex;flex-direction:column;gap:16px}
+.contact-card{display:flex;gap:16px;align-items:center;padding:20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);transition:all 0.3s}
+.contact-card:hover{border-color:var(--accent)}
+.contact-icon{width:48px;height:48px;flex-shrink:0;color:var(--accent)}
+.contact-svg{width:100%;height:100%}
+.contact-card strong{display:block;font-size:14px;color:var(--text-primary);margin-bottom:4px}
+.contact-card a,.contact-card span{font-size:13px;color:var(--text-secondary);text-decoration:none;word-break:break-all}
+.contact-card a:hover{color:var(--accent)}
+@media(max-width:640px){article{padding:0}h1{font-size:24px}.author-box{flex-direction:column;align-items:center;text-align:center}.contact-grid{grid-template-columns:1fr}.related-grid{grid-template-columns:1fr}}
+</style>
+  <!-- AUTO_PERSON_SCHEMA -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shiv Parmar",
+  "url": "https://shiv-parmar-portfolio.netlify.app/",
+  "jobTitle": "WordPress Developer",
+  "email": "mailto:parmarshiv1101@gmail.com",
+  "telephone": "+91-73594-11663",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/shiv-parmar-wordpress-developer.jpg",
+  "sameAs": [
+    "https://www.linkedin.com/in/shiv-parmar/",
+    "https://github.com/shivparmar1101",
+    "https://twitter.com/shivparmar1101"
+  ],
+  "knowsAbout": [
+    "WordPress",
+    "WooCommerce",
+    "PHP",
+    "JavaScript",
+    "WordPress Performance",
+    "WordPress Security"
+  ],
+  "description": "WordPress developer with 4+ years of experience building custom themes, WooCommerce stores, plugins and REST API integrations. Available worldwide."
+}
+  </script>
+  <link rel="alternate" type="application/rss+xml" title="Shiv Parmar - WordPress Blog RSS" href="/rss.xml">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+/* table-normalize */
+.content table,table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass,rgba(255,255,255,.1));font-family:var(--font-primary)}
+.content thead th,table thead th{background:var(--bg-glass-strong,rgba(255,255,255,.08));padding:12px 15px;color:var(--text-primary,#f0f0f5);font-weight:700;border:1px solid var(--border-glass,rgba(255,255,255,.1));border-bottom:2px solid var(--accent,#c9a84c)}
+.content th,.content td,table th,table td{padding:12px 15px;border:1px solid var(--border-glass,rgba(255,255,255,.1))}
+.content th,table th{color:var(--text-primary,#f0f0f5);font-weight:700;background:var(--bg-glass-strong,rgba(255,255,255,.08))}
+.content td,table td{color:var(--text-secondary,#a0a3b5)}
+.content tbody tr:nth-child(even),table tbody tr:nth-child(even){background:var(--bg-glass,rgba(255,255,255,.03))}
+.content tbody tr:hover,table tbody tr:hover{background:var(--bg-glass-hover,rgba(255,255,255,.06))}
+</style>
+</head>
+<body>
+<div class="liquid-glass-bg" aria-hidden="true">
+<div class="liquid-blob liquid-blob-1"></div><div class="liquid-blob liquid-blob-2"></div>
+<div class="liquid-blob liquid-blob-3"></div><div class="liquid-blob liquid-blob-4"></div>
+</div>
+<div id="particle-hero" class="particle-canvas-fullpage"></div>
+<div id="site-header">
+<noscript>
+<header><div class="container nav"><a class="logo" href="../">shiv<span class="dot">.</span>parmar</a><nav class="nav-links"><a href="../about">About</a><a href="../services">Services</a><a href="../work">Work</a><a href="../skills">Skills</a><a href="../experience">Experience</a><a href="../blog" class="active">Blog</a><a href="../contact">Contact</a></nav><div class="nav-right"><a class="nav-cta" href="../contact">Hire Me</a></div></div></header>
+</noscript>
+</div>
+<article><div class="container">
+<img decoding="async" loading="eager" fetchpriority="high" src="../images/blog/submitting-your-plugin-to-the-official-wordpress-repository-hero.svg" alt="Submitting Your Plugin to the Official WordPress Repository - WordPress development guide by Shiv Parmar" class="hero-img">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../">Home</a><span>/</span><a href="../blog">Blog</a><span>/</span>Submitting Your Plugin to the Official WordPress Repository
+</nav>
+<div class="date">2026-12-06 &middot; 13 min read</div>
+<h1>Submitting Your Plugin to the Official WordPress Repository</h1>
+<div class="toc" id="toc">
+<h3>Table of Contents</h3>
+<ul id="tocList">
+<li><a href="#section-0" title="What is the WordPress Plugin Directory?">What is the WordPress Plugin Directory?</a></li>
+<li><a href="#section-1" title="Why Submitting Your Plugin to the Official WordPress Repository Matters in 2026">Why Submitting Your Plugin to the Official WordPress Repository Matters in 2026</a></li>
+<li><a href="#section-2" title="Step-by-Step Guide to Submitting Your Plugin">Step-by-Step Guide to Submitting Your Plugin</a></li>
+<li><a href="#section-3" title="Best Practices for Plugin Repository Success">Best Practices for Plugin Repository Success</a></li>
+<li><a href="#section-4" title="Common Mistakes to Avoid (That Lead to Rejection)">Common Mistakes to Avoid (That Lead to Rejection)</a></li>
+<li><a href="#section-5" title="Conclusion">Conclusion</a></li>
+</ul>
+</div>
+<div class="content">
+
+<!-- AUTO_INTERNAL_LINKS -->
+<div class="related-inline" style="margin:0 0 28px;padding:16px 20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-left:3px solid var(--accent);border-radius:var(--radius-md)">
+  <p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)">Related reading</p>
+  <nav class="related-inline-links" aria-label="Related posts" style="display:flex;flex-direction:column;gap:6px">
+      <a href="../blog/essential-wordpress-plugin-architecture-and-best-practices" title="WordPress Plugin Architecture Best Practices">WordPress Plugin Architecture Best Practices</a>
+      <a href="../blog/object-oriented-wordpress-plugin-development-guide" title="Object-Oriented WordPress Plugin Development">Object-Oriented WordPress Plugin Development</a>
+      <a href="../blog/how-to-become-a-modern-wordpress-developer" title="How to Become a Modern WordPress Developer">How to Become a Modern WordPress Developer</a>
+      <a href="../blog/how-to-install-wordpress-using-wp-cli-and-docker" title="How to Install WordPress with WP-CLI &amp;amp; Docker">How to Install WordPress with WP-CLI &amp;amp; Docker</a>
+  </nav>
+</div>
+<p>Navigating the ecosystem of <strong>WordPress</strong> development culminates in one major milestone: publishing your creation on the official <strong>wordpress plugin directory</strong>. With WordPress powering over 43% of all websites globally, the official repository represents an unparalleled distribution network. It grants your software instant reach to millions of site owners, automated updates, and a badge of trust that third-party marketplaces simply cannot replicate.</p>
+
+<p>However, getting approved is not as simple as dropping a ZIP file into a form. The Plugin Review Team enforces rigorous coding standards, strict security guidelines, and strict licensing rules. In 2026, automated scanning tools combined with manual code audits mean that even seasoned developers regularly face application rejections due to minor oversight. A single missing nonce check, improperly escaped variable, or namespace collision can send your submission back to the queue, delaying launch by weeks.</p>
+
+<p>This ultimate <strong>WordPress guide</strong> will walk you through every phase of the submission journey. From writing repository-compliant code and crafting an optimized <code>readme.txt</code> file to mastering Subversion (SVN) deployment and maintaining long-term repository health, this step-by-step tutorial ensures your plugin passes code review smoothly on its first attempt.</p>
+
+<h2 id="section-0">What is the WordPress Plugin Directory?</h2>
+
+<p>The <strong>wordpress plugin directory</strong> (hosted at wordpress.org/plugins) is the central, official library for free and freemium open-source WordPress plugins. Hosted directly by the WordPress Foundation, it serves as the built-in app store accessible directly inside every WordPress admin screen via the <strong>Plugins &gt; Add New</strong> screen.</p>
+
+<p>When you host your plugin on the official repository, WordPress handles the distribution infrastructure for you. This includes hosting your files, delivering automatic update notifications directly to user dashboards, tracking active installs, generating download metrics, and providing dedicated support forums for your product.</p>
+
+<p>To qualify for inclusion in the directory, your plugin must comply with core philosophical and technical requirements:</p>
+<ul>
+    <li><strong>100% GPL Compliance:</strong> All code, scripts, images, and external dependencies must be licensed under the GNU General Public License (GPLv2 or later) or a compatible open-source license.</li>
+    <li><strong>No External Code Executables:</strong> Plugins cannot fetch executable JavaScript, PHP, or external scripts dynamically from third-party servers at runtime. All core code must reside natively inside the plugin package.</li>
+    <li><strong>Human-Readable Code:</strong> Obfuscated, compiled, or encrypted PHP code is strictly prohibited. Minified JavaScript and CSS are allowed only if source unminified files are provided alongside them.</li>
+    <li><strong>User Privacy Compliance:</strong> Plugins must respect user data, adhere to global privacy laws (such as GDPR), and explicitly request consent before sending telemetry or tracking data.</li>
+</ul>
+
+<h2 id="section-1">Why Submitting Your Plugin to the Official WordPress Repository Matters in 2026</h2>
+
+<p>In 2026, digital trust and software security are paramount. Building a standalone website to distribute your plugin or relying solely on third-party marketplaces leaves you fighting an uphill battle for visibility, user trust, and distribution logistics. The official <strong>wordpress plugin directory</strong> offers built-in advantages that elevate your software's distribution model.</p>
+
+<p>First, the repository provides built-in SEO and organic discovery. When site owners search for solutions directly within their WordPress admin panel, the internal search engine queries the directory database directly. Ranking for relevant keywords inside the admin area drives high-intent, targeted installation traffic without requiring advertising spend.</p>
+
+<p>Second, hosting on the official repository serves as a powerful conversion funnel for commercial products (the "freemium" model). By providing a robust free base plugin in the repository, you build brand equity and establish trust, making users vastly more likely to upgrade to your premium extension or SaaS integration.</p>
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Expert Help Available<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(20px,3vw,28px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Need Help Implementing This on Your WordPress Site?</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">I help businesses implement wordpress plugin directory with clean code and best practices. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Help%20Request" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress help">Schedule a Meeting <span>&rarr;</span></a>
+</div>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>Feature / Capability</th>
+            <th>Official WordPress Plugin Directory</th>
+            <th>Self-Hosted / Third-Party Marketplaces</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <li><strong>In-Dashboard Search &amp; Installation</strong></li>
+            <li>Native integration into every WordPress site</li>
+            <li>Requires manual upload of ZIP files</li>
+        </tr>
+        <tr>
+            <li><strong>Automated Core Update Delivery</strong></li>
+            <li>Managed natively by core WordPress update server</li>
+            <li>Requires custom licensing &amp; update API servers</li>
+        </tr>
+        <tr>
+            <li><strong>User Trust &amp; Credibility</strong></li>
+            <li>High (vetted by human code reviewers)</li>
+            <li>Variable (depends heavily on brand recognition)</li>
+        </tr>
+        <tr>
+            <li><strong>Infrastructure Costs</strong></li>
+            <li>100% Free (bandwidth &amp; hosting provided)</li>
+            <li>Developer covers bandwidth, server, and CDN costs</li>
+        </tr>
+        <tr>
+            <li><strong>License Requirements</strong></li>
+            <li>Strictly GPLv2 or compatible</li>
+            <li>Proprietary, split-license, or commercial terms allowed</li>
+        </tr>
+    </tbody>
+</table>
+
+<h2 id="section-2">Step-by-Step Guide to Submitting Your Plugin</h2>
+
+<p>Successfully navigating the approval process requires careful planning. Follow this comprehensive step-by-step <strong>WordPress guide</strong> to take your plugin from local development to the official directory without technical hitches.</p>
+
+<h3>Step 1: Preparing Your Plugin Code &amp; Folder Structure</h3>
+
+<p>Before writing a single line of metadata, structure your main plugin directory properly. Clean architecture prevents file path conflicts and ensures compatibility across different web hosting environments.</p>
+
+<p>Your plugin directory name (also known as the "slug") must be unique, lowercase, hyphen-separated, and must not contain trademarked terms like "WordPress" or "WooCommerce". For example, use <code>custom-event-tracker</code> instead of <code>wordpress-event-tracker</code>.</p>
+
+<p>Create your main PHP file using the same name as your slug (e.g., <code>custom-event-tracker.php</code>). At the very top of this file, include the mandatory WordPress Plugin Header declaration:</p>
+
+<pre><code>&lt;?php
+/**
+ * Plugin Name:       Custom Event Tracker
+ * Plugin URI:        https://example.com/plugins/custom-event-tracker/
+ * Description:       Tracks custom user engagement events with Gutenberg block support and detailed analytics.
+ * Version:           1.0.0
+ * Requires at least: 6.4
+ * Requires PHP:      8.0
+ * Author:            Your Name or Company
+ * Author URI:        https://example.com/
+ * License:           GPL v2 or later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain:       custom-event-tracker
+ * Domain Path:       /languages
+ */
+
+// Prevent direct access to the file for security.
+if ( ! defined( 'ABSPATH' ) ) {
+    exit; // Exit if accessed directly.
+}
+</code></pre>
+
+<p>Always prefix every global function, class, variable, and constant with a unique identifier to prevent namespace collisions with other plugins or themes. For example, use <code>cet_initialize_plugin()</code> instead of <code>initialize_plugin()</code>.</p>
+
+<h3>Step 2: Crafting an Official Readme.txt File</h3>
+
+<p>The <code>readme.txt</code> file is the engine of your plugin listing. The WordPress repository parses this file using Markdown to generate your plugin's official landing page, including detailed descriptions, installation instructions, FAQs, changelogs, and screenshot captions.</p>
+
+<p>Validate your <code>readme.txt</code> structure using the official <a href="https://wordpress.org/plugins/developers/about/validator/">WordPress Readme Validator</a> before submitting. Below is a production-ready baseline template:</p>
+
+<pre><code>=== Custom Event Tracker ===
+Contributors: yourusername
+Tags: analytics, event tracking, user tracking, gutenberg
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+A powerful, lightweight event tracking solution designed for modern WordPress websites.
+
+== Description ==
+
+Custom Event Tracker gives site owners deep operational insights into how readers interact with page content, buttons, and media players. Built with performance and privacy in mind.
+
+= Key Features =
+
+* Lightweight footprint with zero performance impact.
+* Gutenberg block integration for seamless visual setup.
+* Fully privacy compliant (GDPR ready).
+* Real-time dashboard widgets.
+
+== Installation ==
+
+1. Upload the `custom-event-tracker` folder to the `/wp-content/plugins/` directory via FTP or install via the WP Admin interface.
+2. Activate the plugin through the 'Plugins' menu in WordPress.
+3. Navigate to Settings -> Event Tracker to configure tracking parameters.
+
+== Frequently Asked Questions ==
+
+= Does this plugin affect page loading speed? =
+
+No. All tracking logic is deferred asynchronously and executes after document render completes.
+
+== Changelog ==
+
+= 1.0.0 =
+* Initial public release.
+</code></pre>
+
+<h3>Step 3: Implementing Security Practices (Sanitization, Escaping, and Nonces)</h3>
+
+<p>Security vulnerabilities represent the single biggest cause of plugin rejection during code review. The WordPress Review Team checks every submission for strict security patterns, focusing heavily on data validation, sanitization, escaping, and authentication integrity.</p>
+
+<p>Follow the rule of thumb: <strong>Sanitize on input, Escape on output, and Verify Intent on action.</strong></p>
+
+<p>Here is an example demonstrating correct WordPress security standards when processing administrative form submissions:</p>
+
+<pre><code>&lt;?php
+/**
+ * Render and handle administrative settings saving securely.
+ */
+function cet_render_settings_page() {
+    // Check administrative capability
+    if ( ! current_user_can( 'manage_options' ) ) {
+        wp_die( esc_html__( 'You do not have sufficient permissions to access this page.', 'custom-event-tracker' ) );
+    }
+
+    // Handle Form POST Submission
+    if ( isset( $_POST['cet_save_settings_nonce'] ) ) {
+        // 1. Verify Nonce to prevent CSRF attacks
+        if ( ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['cet_save_settings_nonce'] ) ), 'cet_save_settings_action' ) ) {
+            wp_die( esc_html__( 'Security check failed. Please refresh and try again.', 'custom-event-tracker' ) );
+        }
+
+        // 2. Sanitize user input before saving to database
+        if ( isset( $_POST['cet_api_key'] ) ) {
+            $clean_api_key = sanitize_text_field( wp_unslash( $_POST['cet_api_key'] ) );
+            update_option( 'cet_api_key', $clean_api_key );
+        }
+
+        echo '&lt;div class="notice notice-success"&gt;&lt;p&gt;' . esc_html__( 'Settings successfully saved!', 'custom-event-tracker' ) . '&lt;/p&gt;&lt;/div&gt;';
+    }
+
+    // Retrieve saved setting
+    $api_key = get_option( 'cet_api_key', '' );
+    ?&gt;
+
+    &lt;div class="wrap"&gt;
+        &lt;h1&gt;&lt;?php echo esc_html( get_admin_page_title() ); ?&gt;&lt;/h1&gt;
+        &lt;form method="post" action=""&gt;
+            &lt;?php 
+            // Generate Nonce Field
+            wp_nonce_field( 'cet_save_settings_action', 'cet_save_settings_nonce' ); 
+            ?&gt;
+            &lt;table class="form-table"&gt;
+                &lt;tr&gt;
+                    &lt;th scope="row"&gt;
+                        &lt;label for="cet_api_key"&gt;&lt;?php esc_html_e( 'API Secret Key', 'custom-event-tracker' ); ?&gt;&lt;/label&gt;
+                    &lt;/th&gt;
+                    &lt;td&gt;
+                        &lt;!-- 3. Escape data on output --&gt;
+                        &lt;input type="text" id="cet_api_key" name="cet_api_key" value="&lt;?php echo esc_attr( $api_key ); ?&gt;" class="regular-text" /&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;?php submit_button( __( 'Save Settings', 'custom-event-tracker' ) ); ?&gt;
+        &lt;/form&gt;
+    &lt;/div&gt;
+    &lt;?php
+}
+</code></pre>
+
+<h3>Step 4: Submitting the Plugin ZIP File for Human Review</h3>
+
+<p>Once your code is properly structured, fully sanitized, and validated locally, generate a clean compressed <code>.zip</code> file of your plugin directory. Ensure that temporary build files, hidden <code>.git</code> repositories, local development node modules, and IDE configuration files (like <code>.vscode</code>) are removed from the archive.</p>
+
+<p>To submit your plugin:</p>
+
+<ol>
+    <li>Log into your registered account at <a href="https://wordpress.org/">WordPress.org</a>.</li>
+    <li>Navigate to the official plugin submission interface at <code>wordpress.org/plugins/add/</code>.</li>
+    <li>Upload your clean plugin <code>.zip</code> file and click submit.</li>
+</ol>
+
+<p>After submission, your plugin enters the review queue. Automated automated static analysis tools run immediately to catch obvious syntax flaws, missing header declarations, or banned functions. Once passed, your submission awaits manual inspection by a member of the volunteer WordPress Plugin Review Team.</p>
+
+<p>Depending on submission volumes, manual reviews generally take anywhere from a few days to two weeks. Once approved, you will receive an official confirmation email containing administrative access to your dedicated Subversion (SVN) repository hosting location.</p>
+
+<h3>Step 5: Setting Up Subversion (SVN) Access and Uploading Files</h3>
+
+<p>WordPress does not rely on Git for public code distribution; it uses Subversion (SVN). SVN is a centralized version control system that maintains your published plugin structure and makes updates available to end users.</p>
+
+<p>When your plugin gets approved, you receive an SVN URL formatted as follows: <code>https://plugins.svn.wordpress.org/your-plugin-slug/</code>.</p>
+
+<p>An SVN plugin repository contains four core directories by default:</p>
+<ul>
+    <li><code>/trunk/</code>: Holds your current, active development code.</li>
+    <li><code>/tags/</code>: Holds tagged release versions (e.g., <code>/tags/1.0.0/</code>, <code>/tags/1.0.1/</code>). Never edit files within a tag after release.</li>
+    <li><code>/branches/</code>: Used for experimental development branches (optional and rarely used for standard plugins).</li>
+    <li><code>/assets/</code>: Stores directory visual metadata, including plugin banner headers, icons, and screenshot images.</li>
+</ul>
+
+<p>To check out your newly generated empty repository, execute the following command in your local terminal:</p>
+
+<pre><code># Checkout your remote SVN repository locally
+svn checkout https://plugins.svn.wordpress.org/custom-event-tracker/ local-svn-folder
+
+# Navigate inside your checked-out workspace
+cd local-svn-folder
+
+# Copy your local source files into the /trunk/ folder
+cp -r /path/to/my-plugin-code/* trunk/
+
+# Copy your visual graphic assets into the /assets/ folder
+cp -r /path/to/my-assets/* assets/
+
+# Inform SVN to track all new local files
+svn add trunk/* assets/*
+
+# Tag your initial stable 1.0.0 release version
+svn copy trunk tags/1.0.0
+
+# Commit your changes to the official WordPress servers
+svn commit --username your_wp_username -m "Initial release deployment of version 1.0.0"
+</code></pre>
+
+<p>Upon issuing the <code>svn commit</code> command, you will be prompted for your WordPress.org password or an SVN app password. Once authentication succeeds, your files upload to WordPress servers. Your plugin landing page instantly goes live, making your product publicly discoverable globally!</p>
+
+<h3>Step 6: Managing Directory Assets and Display Graphics</h3>
+
+<p>Visual presentation directly affects installation conversion rates inside the repository interface. Display assets must be uploaded directly to the root <code>/assets/</code> SVN folder—never inside <code>/trunk/</code> or <code>/tags/</code>.</p>
+
+<p>WordPress requires strict naming conventions for plugin display graphic assets:</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Asset Type</th>
+            <th>Filename Standard</th>
+            <th>Required Dimensions</th>
+            <th>File Format</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <li><strong>Plugin Icon (Standard)</strong></li>
+            <li><code>icon-128x128.png</code></li>
+            <li>128 x 128 pixels</li>
+            <li>PNG or JPG</li>
+        </tr>
+        <tr>
+            <li><strong>Plugin Icon (Retina/High-Res)</strong></li>
+            <li><code>icon-256x256.png</code></li>
+            <li>256 x 256 pixels</li>
+            <li>PNG or JPG</li>
+        </tr>
+        <tr>
+            <li><strong>Plugin Icon (Vector)</strong></li>
+            <li><code>icon.svg</code></li>
+            <li>Scalable Vector Graphics</li>
+            <li>SVG</li>
+        </tr>
+        <tr>
+            <li><strong>Header Banner (Normal)</strong></li>
+            <li><code>banner-772x250.png</code></li>
+            <li>772 x 250 pixels</li>
+            <li>PNG or JPG</li>
+        </tr>
+        <tr>
+            <li><strong>Header Banner (Retina)</strong></li>
+            <li><code>banner-1544x500.png</code></li>
+            <li>1544 x 500 pixels</li>
+            <li>PNG or JPG</li>
+        </tr>
+        <tr>
+            <li><strong>Screenshots</strong></li>
+            <li><code>screenshot-1.png</code>, <code>screenshot-2.jpg</code></li>
+            <li>Flexible (16:9 recommended)</li>
+            <li>PNG or JPG</li>
+        </tr>
+    </tbody>
+</table>
+
+<p>Ensure that screenshot filenames correspond sequentially to the numerical screenshot entries mapped inside your <code>readme.txt</code> file under the <code>== Screenshots ==</code> header section.</p>
+
+<h2 id="section-3">Best Practices for Plugin Repository Success</h2>
+
+<p>Publishing your plugin is only the beginning of your journey. Operating a top-tier software asset in the <strong>wordpress plugin directory</strong> requires continuous maintenance, active community engagement, and adherence to clean engineering practices.</p>
+
+<p>Implement these long-term operational best practices to build user trust and keep your directory standing strong:</p>
+
+<ul>
+    <li><strong>Automate Standard Enforcement with PHPCS:</strong> Integrate WordPress Coding Standards (WPCS) into your local development process via PHP_CodeSniffer. Running WPCS checks catches formatting errors, insecure DB queries, and missing sanitization functions long before code reaches review.</li>
+    <li><strong>Maintain PHP &amp; Core Compatibility:</strong> Whenever major WordPress core updates or PHP versions (e.g., PHP 8.2, 8.3, 8.4) release, test your plugin's functionality thoroughly in local staging environments. Update your <code>Tested up to</code> tag in <code>readme.txt</code> promptly to give site owners confidence.</li>
+    <li><strong>Implement Proper Internationalization (i18n):</strong> Wrap all user-facing administrative text strings inside appropriate translation functions (such as <code>__('Text', 'domain')</code> or <code>esc_html_e('Text', 'domain')</code>). This allows WordPress's automated Polyglots translation system to translate your software into dozens of languages globally.</li>
+    <li><strong>Active Forum Support Management:</strong> Every plugin repository page includes a free community support forum. Monitor threads regularly, offer constructive support, and address reported bugs swiftly. Responsive support leads directly to positive 5-star ratings and higher search rankings.</li>
+</ul>
+
+<h2 id="section-4">Common Mistakes to Avoid (That Lead to Rejection)</h2>
+
+<p>To avoid frustrating review rejections and unnecessary resubmission cycles, keep an eye out for these critical anti-patterns that reviewer teams actively screen for:</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Rejection Cause</th>
+            <th>Why It Fails Review</th>
+            <th>How to Properly Fix It</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <li><strong>Generic Namespace Collisions</strong></li>
+            <li>Using generic function names like <code>add_settings()</code> or global variables like <code>$db</code> pollutes global scope.</li>
+            <li>Prefix all functions, constants, and classes with a unique prefix (e.g., <code>myprefix_add_settings()</code>).</li>
+        </tr>
+        <tr>
+            <li><strong>Missing Authorization &amp; Capability Checks</strong></li>
+            <li>Executing sensitive actions or database writes without validating <code>current_user_can()</code> introduces privilege escalation risks.</li>
+            <li>Always verify user permissions before processing admin settings or AJAX endpoint callbacks.</li>
+        </tr>
+        <tr>
+            <li><strong>Calling External/Remote Resources</strong></li>
+            <li>Loading remote JavaScript or CSS scripts directly from external CDNs (like Google Fonts or Cloudflare JS) violates privacy guidelines.</li>
+            <li>Package and queue all scripts, web fonts, and library dependencies natively inside your plugin directory bundle.</li>
+        </tr>
+        <tr>
+            <li><strong>Direct File Access Vulnerabilities</strong></li>
+            <li>Allowing external visitors to load PHP files directly bypasses core authentication layers.</li>
+            <li>Include <code>if ( ! defined( 'ABSPATH' ) ) exit;</code> at the absolute top of every standalone PHP script.</li>
+        </tr>
+        <tr>
+            <li><strong>Misuse of Trademarks in Name/Slug</strong></li>
+            <li>Including registered trademarks like "WordPress", "WooCommerce", or "Elementor" at the start of your name or slug violates policy.</li>
+            <li>Name your plugin "Custom Tracker for WordPress" rather than "WordPress Custom Tracker". Use a slug like <code>custom-tracker-for-elementor</code>.</li>
+        </tr>
+        <tr>
+            <li><strong>Unchecked Input Data ($_POST, $_GET)</strong></li>
+            <li>Reading global input arrays directly without applying <code>wp_unslash()</code> and <code>sanitize_text_field()</code> creates XSS/injection risks.</li>
+            <li>Always sanitize incoming user data before storing, processing, or manipulating it.</li>
+        </tr>
+    </tbody>
+</table>
+
+<p>By keeping these anti-patterns in mind, rigorously validating code against WordPress Coding Standards, and utilizing clean SVN operations, you position your software for approval and long-term success inside the official ecosystem.</p>
+
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0 32px">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Open to work<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(22px,3vw,32px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Hire a WordPress Developer Who Delivers Results</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">From custom themes to WooCommerce stores, I build WordPress sites that perform. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Project%20Inquiry" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress projects">Get Free Quote <span>&rarr;</span></a>
+</div>
+
+<h2 id="section-5">Conclusion</h2>
+
+<p>Submitting your first plugin to the official <strong>wordpress plugin directory</strong> is a major milestone that opens your work to millions of users worldwide. While the technical requirements and review protocols may seem daunting initially, following this comprehensive <strong>WordPress guide</strong> ensures your code meets strict security standards, adheres to coding best practices, and transitions smoothly through the SVN deployment phase. A well-prepared submission not only expedites the review process but also establishes trust within the community right from day one.</p>
+
+<p>Remember that acceptance into the repository is just the beginning of your product's lifecycle. Sustained success requires ongoing maintenance, testing against major <strong>WordPress</strong> core updates, and providing timely support to your active users. By treating feedback constructively and continuously refining your codebase, you can turn a modest tool into an indispensable asset within the broader open-source ecosystem.</p>
+
+<p>If you need expert assistance navigating plugin development, code optimization, or custom integration challenges, professional help is within reach. <strong>Shiv Parmar</strong> is available for high-quality <strong>WordPress</strong> development work worldwide, helping businesses and creators launch secure, performant, and standards-compliant solutions. Get in touch today to discuss your next project and bring your ideas to life.</p>
+</div>
+
+<div class="tags">
+<a href="/blog" class="tag">wordpress plugin directory</a>
+<a href="/blog" class="tag">WordPress</a>
+<a href="/blog" class="tag">WordPress guide</a>
+</div>
+
+<!-- AUTO_AUTHOR_BOX -->
+<div class="author-box">
+<img decoding="async" loading="lazy" src="../images/shiv-parmar-wordpress-developer.jpg" alt="Shiv Parmar - WordPress Developer" title="Shiv Parmar - WordPress Developer">
+<div class="author-info">
+<h4>Shiv Parmar</h4>
+<p>WordPress Developer with global experience. Specializing in custom themes, WooCommerce, and high-performance WordPress sites.</p>
+<div class="author-social">
+<a href="https://linkedin.com/in/shiv-parmar" target="_blank" rel="noopener" title="Connect with Shiv Parmar on LinkedIn">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+LinkedIn</a>
+<a href="https://github.com/shivparmar1101" target="_blank" rel="noopener" title="View Shiv Parmar's GitHub Profile">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+GitHub</a>
+<a href="mailto:parmarshiv1101@gmail.com" title="Email Shiv Parmar">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+Email</a>
+</div>
+</div>
+</div>
+
+<div class="related-blogs">
+<h3>Related Posts</h3>
+<div class="related-grid" id="relatedBlogs">
+<div class="related-card">
+<div class="date">2026-12-05 &middot; 8 min read</div>
+<h4><a href="../blog/how-to-sell-premium-wordpress-plugins-independently" title="How to Sell Premium WordPress Plugins">How to Sell Premium WordPress Plugins</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-04 &middot; 8 min read</div>
+<h4><a href="../blog/using-automated-tools-to-audit-wordpress-plugin-code" title="Using Automated Tools to Audit WordPress">Using Automated Tools to Audit WordPress</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-03 &middot; 8 min read</div>
+<h4><a href="../blog/object-oriented-wordpress-plugin-development-guide" title="Object-Oriented WordPress Plugin Development">Object-Oriented WordPress Plugin Development</a></h4>
+</div>
+</div>
+</div>
+</div></article>
+
+<section id="contact" class="cta-section" aria-labelledby="contact-heading">
+<div class="container">
+<div class="contact-grid">
+<div class="form-card reveal">
+<h3>Let's Work Together</h3>
+<form id="contactForm" novalidate>
+<div class="form-row"><label for="name">Full Name *</label><input type="text" id="name" name="name" placeholder="John Doe" required></div>
+<div class="form-row"><label for="email">Email Address *</label><input type="email" id="email" name="email" placeholder="john@example.com" required></div>
+<div class="form-row"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="+91 00000 00000"></div>
+<div class="form-row"><label for="subject">Subject *</label><select id="subject" name="subject" required><option value="" disabled selected>Select an inquiry type</option><option value="General Inquiry">General Inquiry</option><option value="Project Request">Project Request</option><option value="Collaboration">Collaboration</option><option value="Freelance Work">Freelance Work</option><option value="Other">Other</option></select></div>
+<div class="form-row"><label for="budget">Budget Range</label><select id="budget" name="budget"><option value="" disabled selected>Select your budget</option><option value="Under $500">Under $500</option><option value="$500 - $1,500">$500 - $1,500</option><option value="$1,500 - $5,000">$1,500 - $5,000</option><option value="$5,000 - $15,000">$5,000 - $15,000</option><option value="Above $15,000">Above $15,000</option></select></div>
+<div class="form-row"><label for="message">Project Details *</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project, goals, and timeline..." required></textarea></div>
+<button class="btn btn-primary" type="submit">Send Message <span class="arrow">&rarr;</span></button>
+<p class="form-note" id="formStatus">Your message will be sent directly to my email &mdash; I'll respond within 24 hours.</p>
+</form>
+</div>
+<div class="contact-info">
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="36" height="26" rx="3"/><path d="M6 14l18 11 18-11"/></svg></div>
+<div><strong>Email</strong><a href="mailto:parmarshiv1101@gmail.com" title="Send email to Shiv Parmar">parmarshiv1101@gmail.com</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5"/><path d="M16 21v15"/><circle cx="16" cy="15" r="2.5" fill="currentColor" stroke="none"/><path d="M24 21v15"/><path d="M24 27c0-4 2-6 5-6s5 2 5 6v9"/></svg></div>
+<div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/shiv-parmar/" target="_blank" rel="noopener noreferrer" title="Connect with Shiv Parmar on LinkedIn">linkedin.com/in/shiv-parmar</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="currentColor" stroke="none" aria-hidden="true"><path d="M24 4C12.95 4 4 12.95 4 24c0 8.84 5.74 16.34 13.7 18.98 1 .18 1.37-.44 1.37-.98v-3.46c-5.57 1.22-6.74-2.68-6.74-2.68-.91-2.31-2.22-2.93-2.22-2.93-1.81-1.24.14-1.21.14-1.21 2 .14 3.06 2.06 3.06 2.06 1.78 3.05 4.67 2.16 5.81 1.65.18-1.29.7-2.16 1.27-2.66-4.45-.5-9.12-2.22-9.12-9.9 0-2.19.78-3.98 2.06-5.38-.2-.5-.9-2.52.2-5.25 0 0 1.68-.54 5.5 2.06a19.16 19.16 0 0 1 10 0c3.82-2.6 5.5-2.06 5.5-2.06 1.1 2.73.4 4.75.2 5.25 1.28 1.4 2.06 3.19 2.06 5.38 0 7.7-4.68 9.39-9.14 9.88.72.62 1.36 1.85 1.36 3.73v5.54c0 .55.37 1.17 1.38.98C38.27 40.34 44 32.84 44 24 44 12.95 35.05 4 24 4Z"/></svg></div>
+<div><strong>GitHub</strong><a href="https://github.com/shivparmar1101/shiv-parmar-portfolio" target="_blank" rel="noopener noreferrer" title="View Shiv Parmar's Portfolio on GitHub">github.com/shivparmar1101</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8h-2a3 3 0 0 0-3 3v2c0 14 10 24 24 24h2a3 3 0 0 0 3-3v-3l-5-3-3 2a18 18 0 0 1-9-9l2-3-3-5z"/></svg></div>
+<div><strong>Phone</strong><a href="tel:+917359411663" title="Call Shiv Parmar">+91 73594 11663</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44S40 30 40 20a16 16 0 1 0-32 0c0 10 16 24 16 24Z"/><circle cx="24" cy="20" r="5"/></svg></div>
+<div><strong>Location</strong><span>Available Worldwide &middot; Remote-ready</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../includes.js?v=e8193bf0" defer></script><script src="../particle-bg.js?v=4f692920" defer></script><script src="../script.js?v=58e33b2a" defer></script><script src="../spatial-tilt.js?v=94b6438b" defer></script>
+</body>
+</html>
