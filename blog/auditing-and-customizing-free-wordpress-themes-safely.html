@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auditing and Customizing Free WordPress Themes | Shiv Parmar</title>
+<meta name="description" content="Downloaded a WordPress theme free online? Learn how to audit code for hidden malware and customize your design safely without breaking your website.">
+<meta name="keywords" content="wordpress theme free, WordPress, WordPress guide">
+<meta name="author" content="Shiv Parmar">
+<meta name="google-site-verification" content="3bq_-xDevPWEZSADvcEB-ykrDgizyDWLNgEPQA1pOrc" />
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Auditing and Customizing Free WordPress Themes Safely">
+<meta property="og:description" content="Downloaded a WordPress theme free online? Learn how to audit code for hidden malware and customize your design safely without breaking your website.">
+<meta property="og:url" content="https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely">
+<meta property="og:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/auditing-and-customizing-free-wordpress-themes-safely-hero.svg">
+<meta property="og:image:alt" content="Auditing and Customizing Free WordPress Themes Safely - WordPress development guide by Shiv Parmar">
+<meta property="og:site_name" content="Shiv Parmar - WordPress Developer Portfolio">
+<meta property="og:locale" content="en_US">
+<meta property="article:author" content="https://www.linkedin.com/in/shiv-parmar/">
+<meta property="article:published_time" content="2026-12-08">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auditing and Customizing Free WordPress Themes Safely">
+<meta name="twitter:description" content="Downloaded a WordPress theme free online? Learn how to audit code for hidden malware and customize your design safely without breaking your website.">
+<meta name="twitter:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/auditing-and-customizing-free-wordpress-themes-safely-hero.svg">
+<meta name="twitter:image:alt" content="Auditing and Customizing Free WordPress Themes Safely - WordPress development guide by Shiv Parmar">
+<meta name="twitter:creator" content="@shivparmar1101">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Auditing and Customizing Free WordPress Themes Safely",
+  "description": "Downloaded a WordPress theme free online? Learn how to audit code for hidden malware and customize your design safely without breaking your website.",
+  "author": { "@type": "Person", "name": "Shiv Parmar", "url": "https://www.linkedin.com/in/shiv-parmar/" },
+  "publisher": { "@type": "Organization", "name": "Shiv Parmar - WordPress Developer", "url": "https://shiv-parmar-portfolio.netlify.app/" },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/blog/auditing-and-customizing-free-wordpress-themes-safely-hero.svg",
+  "mainEntityOfPage": "https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely"
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=43f486a0">
+<link rel="stylesheet" href="../liquid-glass.css?v=3d312df0">
+<style>
+article{padding:0}
+.breadcrumb{font-size:13px;color:var(--text-muted);margin-bottom:16px;font-family:var(--font-mono)}
+.breadcrumb a{color:var(--accent);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb span{margin:0 6px;opacity:0.5}
+.date{font-family:var(--font-mono);font-size:13px;color:var(--text-muted);margin-bottom:12px}
+h1{font-family:var(--font-primary);font-size:clamp(28px,4vw,40px);font-weight:800;line-height:1.2;margin-bottom:24px;color:var(--text-primary)}
+.toc{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:24px;margin:0 0 32px}
+.toc h3{font-size:16px;font-weight:700;margin:0 0 12px;color:var(--text-primary)}
+.toc ul{list-style:none;padding:0;margin:0}
+.toc li{margin-bottom:8px}
+.toc a{font-size:14px;color:var(--text-secondary);text-decoration:none;font-family:var(--font-primary)}
+.toc a:hover{color:var(--accent)}
+.content{font-size:16px;color:var(--text-primary);font-family:var(--font-primary)}
+.content h2{font-size:22px;font-weight:700;margin:40px 0 16px;color:var(--text-primary)}
+.content h3{font-size:18px;font-weight:600;margin:32px 0 12px;color:var(--text-primary)}
+.content p{margin-bottom:16px;color:var(--text-secondary)}
+.content ul,.content ol{margin:0 0 16px 24px;color:var(--text-secondary)}
+.content li{margin-bottom:8px}
+.content code{font-family:var(--font-mono);background:var(--bg-glass-strong);padding:2px 8px;border-radius:6px;font-size:14px}
+.content pre{background:#0d0d0d;color:#c7d2fe;padding:20px;border-radius:var(--radius-lg);overflow-x:auto;margin:0 0 24px;font-size:14px;line-height:1.6;border:1px solid var(--border-glass)}
+.content pre code{background:none;padding:0;color:inherit}
+.content blockquote{border-left:4px solid var(--accent);padding:10px 0 10px 15px;margin:20px 0;font-style:italic;color:var(--text-primary);background:var(--accent-glow-soft);border-radius:0px 15px 15px 0}
+.content table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass)}
+.content thead th{background:var(--bg-glass-strong);padding:12px 15px;text-align:left;color:var(--text-primary);font-weight:700;border:1px solid var(--border-glass);border-bottom:2px solid var(--accent)}
+.content th,.content td{padding:12px 15px;border:1px solid var(--border-glass)}
+.content th{background:var(--bg-glass-strong);color:var(--text-primary);font-weight:700}
+.content td{color:var(--text-secondary)}
+.content tbody tr:nth-child(even){background:var(--bg-glass)}
+.content tbody tr:hover{background:var(--bg-glass-hover)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px;padding:24px 0;border-top:1px solid var(--border-glass)}
+.tag{font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--accent-glow-soft);color:var(--accent)}
+.author-box{display:flex;gap:20px;align-items:flex-start;padding:24px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);margin-top:32px}
+.author-box img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);flex-shrink:0}
+.author-box .author-info h4{font-size:16px;font-weight:700;margin:0 0 4px;color:var(--text-primary)}
+.author-box .author-info p{font-size:14px;color:var(--text-secondary);margin:0 0 8px}
+.author-social{display:flex;gap:12px;flex-wrap:wrap}
+.author-social a{font-size:13px;color:var(--accent);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.author-social a:hover{text-decoration:underline}
+.hero-img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--radius-lg);margin-top:20px;margin-bottom:32px;border:1px solid var(--border-glass)}
+.related-blogs{margin-top:40px;padding-top:32px;border-top:1px solid var(--border-glass)}
+.related-blogs h3{font-size:20px;font-weight:700;margin:0 0 20px;color:var(--text-primary)}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.related-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:20px;transition:all 0.3s}
+.related-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.related-card .date{font-size:12px;margin-bottom:8px}
+.related-card h4{font-size:15px;font-weight:600;margin:0;line-height:1.4}
+.related-card h4 a{color:var(--text-primary);text-decoration:none}
+.related-card h4 a:hover{color:var(--accent)}
+.cta-section{padding:80px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.form-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-xl);padding:32px}
+.form-card h3{font-size:24px;font-weight:800;margin:0 0 24px;color:var(--text-primary)}
+.form-row{margin-bottom:16px}
+.form-row label{display:block;font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:6px}
+.form-row input,.form-row select,.form-row textarea{width:100%;padding:12px 16px;background:var(--bg-glass-strong);border:1px solid var(--border-glass);border-radius:var(--radius-md);color:var(--text-primary);font-size:14px;font-family:var(--font-primary)}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--accent)}
+.form-row textarea{resize:vertical;min-height:100px}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;border:none;cursor:pointer;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.4)}
+.form-note{font-size:12px;color:var(--text-muted);margin-top:12px;text-align:center}
+.contact-info{display:flex;flex-direction:column;gap:16px}
+.contact-card{display:flex;gap:16px;align-items:center;padding:20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);transition:all 0.3s}
+.contact-card:hover{border-color:var(--accent)}
+.contact-icon{width:48px;height:48px;flex-shrink:0;color:var(--accent)}
+.contact-svg{width:100%;height:100%}
+.contact-card strong{display:block;font-size:14px;color:var(--text-primary);margin-bottom:4px}
+.contact-card a,.contact-card span{font-size:13px;color:var(--text-secondary);text-decoration:none;word-break:break-all}
+.contact-card a:hover{color:var(--accent)}
+@media(max-width:640px){article{padding:0}h1{font-size:24px}.author-box{flex-direction:column;align-items:center;text-align:center}.contact-grid{grid-template-columns:1fr}.related-grid{grid-template-columns:1fr}}
+</style>
+  <!-- AUTO_PERSON_SCHEMA -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shiv Parmar",
+  "url": "https://shiv-parmar-portfolio.netlify.app/",
+  "jobTitle": "WordPress Developer",
+  "email": "mailto:parmarshiv1101@gmail.com",
+  "telephone": "+91-73594-11663",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/shiv-parmar-wordpress-developer.jpg",
+  "sameAs": [
+    "https://www.linkedin.com/in/shiv-parmar/",
+    "https://github.com/shivparmar1101",
+    "https://twitter.com/shivparmar1101"
+  ],
+  "knowsAbout": [
+    "WordPress",
+    "WooCommerce",
+    "PHP",
+    "JavaScript",
+    "WordPress Performance",
+    "WordPress Security"
+  ],
+  "description": "WordPress developer with 4+ years of experience building custom themes, WooCommerce stores, plugins and REST API integrations. Available worldwide."
+}
+  </script>
+  <link rel="alternate" type="application/rss+xml" title="Shiv Parmar - WordPress Blog RSS" href="/rss.xml">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+/* table-normalize */
+.content table,table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass,rgba(255,255,255,.1));font-family:var(--font-primary)}
+.content thead th,table thead th{background:var(--bg-glass-strong,rgba(255,255,255,.08));padding:12px 15px;color:var(--text-primary,#f0f0f5);font-weight:700;border:1px solid var(--border-glass,rgba(255,255,255,.1));border-bottom:2px solid var(--accent,#c9a84c)}
+.content th,.content td,table th,table td{padding:12px 15px;border:1px solid var(--border-glass,rgba(255,255,255,.1))}
+.content th,table th{color:var(--text-primary,#f0f0f5);font-weight:700;background:var(--bg-glass-strong,rgba(255,255,255,.08))}
+.content td,table td{color:var(--text-secondary,#a0a3b5)}
+.content tbody tr:nth-child(even),table tbody tr:nth-child(even){background:var(--bg-glass,rgba(255,255,255,.03))}
+.content tbody tr:hover,table tbody tr:hover{background:var(--bg-glass-hover,rgba(255,255,255,.06))}
+</style>
+</head>
+<body>
+<div class="liquid-glass-bg" aria-hidden="true">
+<div class="liquid-blob liquid-blob-1"></div><div class="liquid-blob liquid-blob-2"></div>
+<div class="liquid-blob liquid-blob-3"></div><div class="liquid-blob liquid-blob-4"></div>
+</div>
+<div id="particle-hero" class="particle-canvas-fullpage"></div>
+<div id="site-header">
+<noscript>
+<header><div class="container nav"><a class="logo" href="../">shiv<span class="dot">.</span>parmar</a><nav class="nav-links"><a href="../about">About</a><a href="../services">Services</a><a href="../work">Work</a><a href="../skills">Skills</a><a href="../experience">Experience</a><a href="../blog" class="active">Blog</a><a href="../contact">Contact</a></nav><div class="nav-right"><a class="nav-cta" href="../contact">Hire Me</a></div></div></header>
+</noscript>
+</div>
+<article><div class="container">
+<img decoding="async" loading="eager" fetchpriority="high" src="../images/blog/auditing-and-customizing-free-wordpress-themes-safely-hero.svg" alt="Auditing and Customizing Free WordPress Themes Safely - WordPress development guide by Shiv Parmar" class="hero-img">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../">Home</a><span>/</span><a href="../blog">Blog</a><span>/</span>Auditing and Customizing Free WordPress Themes Safely
+</nav>
+<div class="date">2026-12-08 &middot; 14 min read</div>
+<h1>Auditing and Customizing Free WordPress Themes Safely</h1>
+<div class="toc" id="toc">
+<h3>Table of Contents</h3>
+<ul id="tocList">
+<li><a href="#section-0" title="What is Free WordPress Theme Auditing and Customization?">What is Free WordPress Theme Auditing and Customization?</a></li>
+<li><a href="#section-1" title="Why Safe Theme Auditing and Customization Matters in 2026">Why Safe Theme Auditing and Customization Matters in 2026</a></li>
+<li><a href="#section-2" title="Step-by-Step Guide to Auditing and Customizing a Free WordPress Theme">Step-by-Step Guide to Auditing and Customizing a Free WordPress Theme</a></li>
+<li><a href="#section-3" title="Best Practices for Auditing and Customizing a Free Theme">Best Practices for Auditing and Customizing a Free Theme</a></li>
+<li><a href="#section-4" title="Common Mistakes to Avoid">Common Mistakes to Avoid</a></li>
+<li><a href="#section-5" title="Conclusion">Conclusion</a></li>
+</ul>
+</div>
+<div class="content">
+
+<!-- AUTO_INTERNAL_LINKS -->
+<div class="related-inline" style="margin:0 0 28px;padding:16px 20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-left:3px solid var(--accent);border-radius:var(--radius-md)">
+  <p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)">Related reading</p>
+  <nav class="related-inline-links" aria-label="Related posts" style="display:flex;flex-direction:column;gap:6px">
+      <a href="../blog/essential-wordpress-plugin-architecture-and-best-practices" title="WordPress Plugin Architecture Best Practices">WordPress Plugin Architecture Best Practices</a>
+      <a href="../blog/how-theme-detectors-analyze-wordpress-site-styling" title="How Theme Detectors Analyze WordPress Site">How Theme Detectors Analyze WordPress Site</a>
+      <a href="../blog/how-to-become-a-modern-wordpress-developer" title="How to Become a Modern WordPress Developer">How to Become a Modern WordPress Developer</a>
+      <a href="../blog/how-to-install-wordpress-using-wp-cli-and-docker" title="How to Install WordPress with WP-CLI &amp;amp; Docker">How to Install WordPress with WP-CLI &amp;amp; Docker</a>
+  </nav>
+</div>
+<p>Building a high-performance website on an accessible budget is one of the greatest strengths of the modern web ecosystem. For millions of site owners, developers, and small businesses, choosing a <strong>wordpress theme free</strong> of licensing costs is the most practical entry point into launching an online presence. The official WordPress repository hosts thousands of free themes, ranging from minimalist block-based designs to multi-purpose powerhouses. However, taking a free theme directly from a download page to a production environment without a thorough audit is like moving into a house without inspecting its foundation, wiring, or locks.</p>
+
+<p>While the WordPress Theme Review Team enforces rigorous standards for themes hosted on WordPress.org, third-party distribution channels do not share the same quality assurance mechanisms. Even themes found on the official repository may carry architectural limitations, inefficient asset loading, accessibility oversights, or structural paradigms that conflict with your long-term SEO and performance goals. Once you decide to modify that theme to match your brand identity, doing so improperly can break your site upon the very next core update.</p>
+
+<p>This ultimate <strong>WordPress guide</strong> will walk you through auditing, sanitizing, and modifying a free WordPress theme with enterprise-grade precision. Whether you are launching a personal portfolio, a client site, or an e-commerce platform, this technical deep dive ensures your foundation remains lightning-fast, impeccably secure, and easily maintainable through every future release of <strong>WordPress</strong>.</p>
+
+<h2 id="section-0">What is Free WordPress Theme Auditing and Customization?</h2>
+
+<p>Auditing a free WordPress theme is the systematic inspection of its underlying codebase, dependencies, performance profile, accessibility compliance, and security posture prior to deploying it to a live production server. Far beyond simply checking if a theme looks visually appealing on a desktop monitor, an audit interrogates how the theme handles data sanitization, asset management, query efficiency, responsive layouts, and modern WordPress standards such as Full Site Editing (FSE) and Block Theme APIs.</p>
+
+<p>Customization, when done safely, is the process of altering a theme's visual presentation, layout templates, and core functionality without compromising its ability to receive security patches and feature updates. Safe customization respects the separation of concerns within the WordPress architecture:</p>
+
+<ul>
+    <li><strong>Design and Presentation:</strong> Controlled via Child Themes, Block Variations, and <code>theme.json</code> configurations.</li>
+    <li><strong>Content and Structure:</strong> Governed by the block editor, custom post types, and database architecture.</li>
+    <li><strong>Business Logic and Functionality:</strong> Encapsulated inside custom site-specific plugins or functionality modules rather than hardcoded into theme templates.</li>
+</ul>
+
+<p>When you combine a ruthless technical audit with a decoupled customization workflow, a zero-dollar theme can match or exceed the performance, maintainability, and security of bespoke, multi-thousand-dollar custom builds.</p>
+
+<h2 id="section-1">Why Safe Theme Auditing and Customization Matters in 2026</h2>
+
+<p>The modern WordPress landscape is vastly different than it was just a few years ago. With Google's Core Web Vitals serving as direct ranking criteria, search engines actively penalize sites that suffer from Cumulative Layout Shift (CLS), high Interaction to Next Paint (INP), and poor Largest Contentful Paint (LCP) times. Free themes are often packed with legacy jQuery libraries, unoptimized Google Fonts requests, and render-blocking CSS stylesheets that immediately tank your Core Web Vitals scores if deployed unchecked.</p>
+
+<p>Furthermore, PHP 8.2 and 8.3 are now standard requirements across high-tier hosting providers. Many older or poorly maintained free themes still trigger deprecation notices, fatal type errors, or inefficient database queries when executed on modern server runtimes. If a theme relies on deprecated WordPress hooks or obsolete database calls, it introduces invisible server-side overhead that degrades your Time to First Byte (TTFB).</p>
+
+<p>Security remains another pressing factor. Attackers frequently leverage automated scanners to find vulnerabilities in themes—such as Cross-Site Scripting (XSS), non-validated forms, and unescaped database queries. If you download a free theme from an external marketplace or an author's independent website, auditing the code is your only line of defense against obfuscated backdoors, malicious redirects, or spam injection scripts designed to siphon away your organic traffic.</p>
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Expert Help Available<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(20px,3vw,28px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Need Help Implementing This on Your WordPress Site?</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">I help businesses implement wordpress theme free with clean code and best practices. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Help%20Request" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress help">Schedule a Meeting <span>&rarr;</span></a>
+</div>
+
+
+<h2 id="section-2">Step-by-Step Guide to Auditing and Customizing a Free WordPress Theme</h2>
+
+<h3>Step 1: Source Verification and Preliminary Hygiene</h3>
+
+<p>Before writing or inspecting a single line of code, verify the origin and provenance of the theme. The safest repository for any <strong>wordpress theme free</strong> of charge is the official WordPress.org Directory. Themes submitted here must pass automated linting and manual reviews by human volunteers.</p>
+
+<p>When evaluating candidates on WordPress.org or GitHub, run through this preliminary verification matrix:</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Evaluation Metric</th>
+            <th>Acceptable Standard</th>
+            <th>Red Flag / Warning Sign</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Last Updated Date</td>
+            <td>Within the last 3 to 6 months</td>
+            <td>More than 1 year ago without commits</td>
+        </tr>
+        <tr>
+            <td>Active Installations</td>
+            <td>1,000+ (or backed by a reputable team)</td>
+            <td>Low installs combined with no community activity</td>
+        </tr>
+        <tr>
+            <td>Support Resolution Rate</td>
+            <td>Author actively responds to threads</td>
+            <td>Dozens of unresolved technical bugs</td>
+        </tr>
+        <tr>
+            <td>WordPress Compatibility</td>
+            <td>Tested up to the current major version</td>
+            <td>Two or more major versions behind core</td>
+        </tr>
+        <tr>
+            <td>PHP Version Support</td>
+            <td>Explicit support for PHP 8.1+</td>
+            <td>Mentions of PHP 7.x or silence on PHP versions</td>
+        </tr>
+    </tbody>
+</table>
+
+<p><strong>Warning:</strong> Never download "nulled" versions of commercial themes claiming to be free. These files almost universally contain encrypted code (often using <code>eval()</code>, <code>base64_decode()</code>, or external cURL calls) that provides unauthorized remote access to your database and file system.</p>
+
+<h3>Step 2: Static Code and Security Auditing</h3>
+
+<p>Once you download the theme zip file, do not install it on your live website. Extract it inside an isolated local development environment (such as LocalWP, DDEV, or Docker) and enable complete debug logging inside your local <code>wp-config.php</code> file:</p>
+
+<pre><code>// Enable standard WP_DEBUG mode
+define( 'WP_DEBUG', true );
+
+// Enable Debug logging to /wp-content/debug.log
+define( 'WP_DEBUG_LOG', true );
+
+// Disable display of errors and warnings on the front-end
+define( 'WP_DEBUG_DISPLAY', false );
+@ini_set( 'display_errors', 0 );
+
+// Track database queries for performance auditing
+define( 'SAVEQUERIES', true );
+</code></pre>
+
+<p>With debugging active, install and run static analysis tools. The official <strong>Theme Check</strong> plugin runs the exact automated tests that the WordPress Theme Review Team uses. It scans the theme for deprecated functions, missing text domains, hardcoded URLs, and missing standard template tags.</p>
+
+<p>Next, perform a manual grep or code search through your code editor (like VS Code or PhpStorm) across the entire theme directory for dangerous functions that could indicate malicious activity or sloppy engineering:</p>
+
+<ul>
+    <li><code>eval(</code></li>
+    <li><code>base64_decode(</code></li>
+    <li><code>gzinflate(</code></li>
+    <li><code>str_rot13(</code></li>
+    <li><code>file_get_contents(</code> pointing to external HTTP URLs</li>
+    <li><code>curl_exec(</code> targeting unknown endpoints</li>
+</ul>
+
+<p>Examine how the theme handles input and output. Every single instance of dynamic data rendered to the browser must be escaped using the appropriate WordPress core escaping functions:</p>
+
+<pre><code>// Unsafe output (Vulnerable to XSS)
+echo $user_meta_value;
+
+// Safe, sanitized output
+echo esc_html( $user_meta_value );
+echo esc_url( $external_link );
+echo esc_attr( $css_class_or_id );
+echo wp_kses_post( $rich_text_content );
+</code></pre>
+
+<h3>Step 3: Performance, Asset, and Database Profiling</h3>
+
+<p>A theme might be secure, but it can still ruin your site's speed if it executes excessive database queries or loads heavy, unoptimized assets. To audit performance, install the free <strong>Query Monitor</strong> developer plugin. Navigate through your local site's homepage, blog archive, single post, and custom page templates while observing the Query Monitor admin bar interface.</p>
+
+<p>Pay close attention to the following indicators:</p>
+
+<ul>
+    <li><strong>Total Database Queries:</strong> A standard, clean WordPress page should rarely exceed 25 to 40 database queries on a basic setup. If a free theme triggers 100+ queries on a blank page, it is likely suffering from an <em>N+1 query problem</em> within its loop templates.</li>
+    <li><strong>Database Query Time:</strong> Total query execution time should ideally stay below 0.05 seconds on local hosting.</li>
+    <li><strong>Enqueued Scripts and Styles:</strong> Check the "Scripts" and "Styles" tabs in Query Monitor. Does the theme enqueue an entire library like FontAwesome, modern normalize scripts, multiple web font weights, and three different slider plugins on pages that don't even use them?</li>
+</ul>
+
+<p>If you discover that the theme loads assets globally regardless of context, make a note of those script and style handles. You will dequeue them later during the customization phase.</p>
+
+<h3>Step 4: Setting Up an Isolated Customization Workflow</h3>
+
+<p>The single most dangerous mistake made when customizing a free theme is editing the theme's core files directly (e.g., editing <code>style.css</code> or <code>functions.php</code> inside <code>/wp-content/themes/parent-theme/</code>). The moment the original developer issues a security patch or bug fix, your modifications will be completely overwritten and destroyed.</p>
+
+<p>Depending on whether your chosen theme is a traditional (classic) theme or a modern block theme, you have two primary safe paths for customization:</p>
+
+<h4>Approach A: Creating a Child Theme (Classic and Hybrid Themes)</h4>
+<p>If the theme uses classic PHP templates (like <code>header.php</code>, <code>index.php</code>, <code>single.php</code>), you must create a dedicated child theme directory. Create a new folder in <code>/wp-content/themes/</code> named <code>parenttheme-child</code> and create two core files:</p>
+
+<p><strong>1. style.css</strong></p>
+<pre><code>/*
+ Theme Name:   Customized Brand Theme
+ Theme URI:    https://example.com/
+ Description:  Customized child theme based on parent theme.
+ Author:       Your Name / Agency
+ Template:     parent-theme-folder-name
+ Version:      1.0.0
+ Text Domain:  customized-brand
+*/
+</code></pre>
+
+<p><strong>2. functions.php</strong></p>
+<pre><code>&lt;?php
+/**
+ * Child Theme functions and definitions.
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+add_action( 'wp_enqueue_scripts', 'brand_enqueue_child_styles', 20 );
+function brand_enqueue_child_styles() {
+    // Enqueue the parent theme stylesheet
+    wp_enqueue_style( 
+        'parent-theme-style', 
+        get_template_directory_uri() . '/style.css' 
+    );
+
+    // Enqueue the child theme stylesheet with dynamic cache-busting
+    wp_enqueue_style( 
+        'child-theme-style', 
+        get_stylesheet_directory_uri() . '/style.css', 
+        array( 'parent-theme-style' ), 
+        filemtime( get_stylesheet_directory() . '/style.css' ) 
+    );
+}
+</code></pre>
+
+<h4>Approach B: Utilizing theme.json (Block Themes)</h4>
+<p>If your chosen free theme is a Full Site Editing (FSE) block theme, much of your customization should occur without writing custom PHP. Instead, block themes use a centralized configuration file called <code>theme.json</code>. You can create a child block theme that simply supplies an overriding <code>theme.json</code> to declare custom color palettes, typography scales, spacing units, and layout constraints.</p>
+
+<pre><code>{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "brand-primary",
+          "color": "#0F172A",
+          "name": "Brand Primary"
+        },
+        {
+          "slug": "brand-accent",
+          "color": "#2563EB",
+          "name": "Brand Accent"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+          "name": "System UI",
+          "slug": "system"
+        }
+      ]
+    }
+  }
+}
+</code></pre>
+
+<h3>Step 5: Dequeuing Bloat and Injecting Custom Logic</h3>
+
+<p>During Step 3, you may have identified that your free theme loads heavy assets on pages where they are not required. A critical part of safe customization is unhooking and dequeuing these resources via your child theme's <code>functions.php</code>.</p>
+
+<p>For example, if your theme unconditionally loads an outdated third-party slider script or an unused icon pack, you can intercept its registration:</p>
+
+<pre><code>&lt;?php
+defined( 'ABSPATH' ) || exit;
+
+add_action( 'wp_enqueue_scripts', 'brand_deregister_theme_bloat', 100 );
+function brand_deregister_theme_bloat() {
+    // Only dequeue on pages that do not use the specific feature
+    if ( ! is_page_template( 'templates/page-slider.php' ) ) {
+        wp_dequeue_style( 'parent-slick-carousel' );
+        wp_deregister_style( 'parent-slick-carousel' );
+
+        wp_dequeue_script( 'parent-slick-carousel-js' );
+        wp_deregister_script( 'parent-slick-carousel-js' );
+    }
+
+    // Completely remove heavy external web font enqueues if hosting fonts locally
+    wp_dequeue_style( 'parent-google-fonts' );
+}
+</code></pre>
+
+<p>When extending functionality, always prioritize standard WordPress actions and filters over copying large structural template files into your child theme. If you only need to add an analytics tag, author bio, or schema markup, look for theme-provided action hooks or standard core hooks like <code>wp_head</code>, <code>the_content</code>, or <code>wp_footer</code>:</p>
+
+<pre><code>&lt;?php
+defined( 'ABSPATH' ) || exit;
+
+// Safely append custom HTML after single post content without touching template files
+add_filter( 'the_content', 'brand_inject_custom_author_box' );
+function brand_inject_custom_author_box( $content ) {
+    if ( is_single() &amp;&amp; is_main_query() ) {
+        $custom_notice = '&lt;div class="custom-post-notice"&gt;';
+        $custom_notice .= '&lt;p&gt;' . esc_html__( 'Thank you for reading this guide!', 'customized-brand' ) . '&lt;/p&gt;';
+        $custom_notice .= '&lt;/div&gt;';
+        
+        return $content . $custom_notice;
+    }
+    return $content;
+}
+</code></pre>
+
+<h3>Step 6: Version Control and Regression Testing</h3>
+
+<p>Before moving your customized theme to your staging and production environments, initialize a Git repository within your child theme or custom plugin folder. Tracking changes through version control ensures that every CSS adjustment, template override, and filter hook is recorded, reversible, and auditable.</p>
+
+<p>Run a final series of automated checks across these three dimensions:</p>
+
+<ol>
+    <li><strong>Accessibility (a11y):</strong> Test your site using tools like axe DevTools or WAVE. Ensure the theme maintains sufficient color contrast ratios, features visible focus rings for keyboard navigation, and provides proper ARIA roles for screen readers.</li>
+    <li><strong>Performance (Core Web Vitals):</strong> Run Google PageSpeed Insights and WebPageTest against your staging environment. Verify that your LCP is under 2.5 seconds, CLS is under 0.1, and that self-hosted font loading uses <code>font-display: swap;</code>.</li>
+    <li><strong>Responsiveness:</strong> Verify layouts on mobile breakpoints (320px to 480px), tablet screens, and ultra-wide desktop monitors to ensure containers do not cause horizontal layout overflow.</li>
+</ol>
+
+<h2 id="section-3">Best Practices for Auditing and Customizing a Free Theme</h2>
+
+<p>Adhering to professional standards ensures your site remains stable, fast, and secure through years of updates. The following technical practices are foundational for any serious <strong>WordPress</strong> project utilizing free parent themes.</p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Customization Need</th>
+            <th>Recommended Implementation Method</th>
+            <th>Why This Method is Superior</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Visual Adjustments (Colors, Margins)</td>
+            <td>Child Theme <code>style.css</code> or <code>theme.json</code></td>
+            <td>Survives updates, loads efficiently, eliminates inline CSS bloat.</td>
+        </tr>
+        <tr>
+            <td>Post Types &amp; Custom Taxonomies</td>
+            <td>Site-Specific Plugin (MU-Plugin)</td>
+            <td>Preserves content architecture even if you change themes later.</td>
+        </tr>
+        <tr>
+            <td>Asset Removal / Optimization</td>
+            <td><code>wp_dequeue_style()</code> in child theme</td>
+            <td>Prevents redundant HTTP requests without modifying core theme code.</td>
+        </tr>
+        <tr>
+            <td>Analytics &amp; Tracking Codes</td>
+            <td>Hooked via <code>wp_head</code> inside child theme/plugin</td>
+            <td>Keeps scripts cleanly managed and version-controlled.</td>
+        </tr>
+        <tr>
+            <td>Layout Restructuring</td>
+            <td>Template override inside Child Theme</td>
+            <td>Ensures the parent theme's fallback templates remain intact.</td>
+        </tr>
+    </tbody>
+</table>
+
+<p>Follow these architectural guidelines throughout the lifecycle of your site:</p>
+
+<ul>
+    <li><strong>Use Must-Use Plugins (mu-plugins) for Critical Logic:</strong> If you register Custom Post Types (CPTs) or business logic inside a theme's <code>functions.php</code>, that content vanishes the moment you switch themes. Place critical backend logic inside <code>/wp-content/mu-plugins/site-core.php</code> so it executes independently of any theme.</li>
+    <li><strong>Keep Template Overrides Minimal:</strong> If you copy <code>single.php</code> from the parent theme to your child theme, you take on the responsibility of maintaining that file. If the parent theme updates <code>single.php</code> for a critical security fix, your child theme will override it with the older version. Only override template files when a filter or action hook is entirely unavailable.</li>
+    <li><strong>Host Web Fonts Locally:</strong> Third-party font CDNs (including Google Fonts) introduce unnecessary DNS lookups, TLS negotiations, and potential GDPR compliance liabilities. Download font files locally in WOFF2 format and declare them via <code>@font-face</code> in CSS or through the WordPress Font Library in modern block themes.</li>
+    <li><strong>Strictly Restrict Theme File Access:</strong> Place <code>defined( 'ABSPATH' ) || exit;</code> at the top of every single PHP file you write. This prevents direct execution of your files by external HTTP requests bypassing the WordPress bootstrapping sequence.</li>
+</ul>
+
+<h2 id="section-4">Common Mistakes to Avoid</h2>
+
+<p>Even seasoned developers occasionally fall into habits that degrade code quality or lead to catastrophic breakage. Avoid these frequent pitfalls when working with a free WordPress theme:</p>
+
+<h3>1. Editing the Parent Theme Directly</h3>
+<p>This remains the number one mistake made by beginners and careless developers. Modifying parent theme files means you must either freeze the theme indefinitely (missing all security and compatibility updates) or accept that your customizations will be wiped out the next time you click "Update". Always use a child theme, a site-specific plugin, or <code>theme.json</code>.</p>
+
+<h3>2. Overloading the Site with Heavy Page Builder Plugins</h3>
+<p>Many users install a lightweight, well-coded free theme and immediately install three separate page-builder add-on packs to achieve complex layouts. These plugins inject excessive wrapper <code>&lt;div&gt;</code> elements (commonly known as "DIV soup"), execute unoptimized script bundles, and negate the performance benefits of a fast theme. Whenever possible, rely on native WordPress Core blocks and lightweight block patterns.</p>
+
+<h3>3. Using `!important` to Override Styles</h3>
+<p>When customizing CSS in a child theme, using <code>!important</code> to override parent selectors is lazy and unmaintainable. It destroys the natural cascade of CSS and causes compounding specificity issues later down the road. Instead, understand the parent theme's selector specificity and write precise selectors:</p>
+
+<pre><code>/* Bad Practice: Brute-forcing the cascade */
+.site-header .main-navigation a {
+    color: #ff0000 !important;
+}
+
+/* Good Practice: Matching or slightly exceeding structural specificity */
+body.site-loaded .site-header .main-navigation ul li a {
+    color: #ff0000;
+}
+</code></pre>
+
+<h3>4. Ignoring Translation and Text Domains</h3>
+<p>If you write custom template overrides in your child theme, never hardcode user-facing strings directly in English or any other single language. Always wrap strings in internationalization (i18n) functions using your child theme's distinct text domain:</p>
+
+<pre><code>// Incorrect: Hardcoded string
+echo '&lt;span&gt;Read More Articles&lt;/span&gt;';
+
+// Correct: Localized string
+echo '&lt;span&gt;' . esc_html__( 'Read More Articles', 'customized-brand' ) . '&lt;/span&gt;';
+</code></pre>
+
+<h3>5. Failing to Monitor Staging Changes</h3>
+<p>Never push custom functions or CSS tweaks directly to a production server via live SFTP or the built-in WordPress Theme File Editor (which should be permanently disabled via <code>define( 'DISALLOW_FILE_EDIT', true );</code> in your <code>wp-config.php</code>). Test all adjustments on a staging replica with real-world content before merging your changes into production.</p>
+
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0 32px">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Open to work<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(22px,3vw,32px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Hire a WordPress Developer Who Delivers Results</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">From custom themes to WooCommerce stores, I build WordPress sites that perform. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Project%20Inquiry" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress projects">Get Free Quote <span>&rarr;</span></a>
+</div>
+
+<h2 id="section-5">Conclusion</h2>
+<p>Selecting and modifying a WordPress theme free from the official repository can save you both time and budget, but it should never come at the expense of your site's security or speed. By carefully vetting the codebase, isolating modifications using child themes, and testing third-party plugins for conflicts, you create a robust foundation capable of handling future updates without breaking critical functionality.</p>
+<p>Applying the security and performance practices outlined in this WordPress guide ensures that your website remains lean, reliable, and visually aligned with your brand goals. Taking the extra time to inspect template files, audit external scripts, and streamline assets will protect your WordPress ecosystem from unexpected vulnerabilities and bloat down the road.</p>
+<p>If you prefer a hands-off approach or need expert assistance tailoring your site's architecture, Shiv Parmar is available for WordPress development work worldwide. Whether you need advanced theme auditing, custom feature implementation, or high-performance optimization, feel free to get in touch to elevate your digital presence safely.</p>
+</div>
+
+<div class="tags">
+<a href="/blog" class="tag">wordpress theme free</a>
+<a href="/blog" class="tag">WordPress</a>
+<a href="/blog" class="tag">WordPress guide</a>
+</div>
+
+<!-- AUTO_AUTHOR_BOX -->
+<div class="author-box">
+<img decoding="async" loading="lazy" src="../images/shiv-parmar-wordpress-developer.jpg" alt="Shiv Parmar - WordPress Developer" title="Shiv Parmar - WordPress Developer">
+<div class="author-info">
+<h4>Shiv Parmar</h4>
+<p>WordPress Developer with global experience. Specializing in custom themes, WooCommerce, and high-performance WordPress sites.</p>
+<div class="author-social">
+<a href="https://linkedin.com/in/shiv-parmar" target="_blank" rel="noopener" title="Connect with Shiv Parmar on LinkedIn">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+LinkedIn</a>
+<a href="https://github.com/shivparmar1101" target="_blank" rel="noopener" title="View Shiv Parmar's GitHub Profile">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+GitHub</a>
+<a href="mailto:parmarshiv1101@gmail.com" title="Email Shiv Parmar">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+Email</a>
+</div>
+</div>
+</div>
+
+<div class="related-blogs">
+<h3>Related Posts</h3>
+<div class="related-grid" id="relatedBlogs">
+<div class="related-card">
+<div class="date">2026-12-07 &middot; 8 min read</div>
+<h4><a href="../blog/how-theme-detectors-analyze-wordpress-site-styling" title="How Theme Detectors Analyze WordPress Site">How Theme Detectors Analyze WordPress Site</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-06 &middot; 8 min read</div>
+<h4><a href="../blog/submitting-your-plugin-to-the-official-wordpress-repository" title="Submitting Your Plugin to the Official">Submitting Your Plugin to the Official</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-05 &middot; 8 min read</div>
+<h4><a href="../blog/how-to-sell-premium-wordpress-plugins-independently" title="How to Sell Premium WordPress Plugins">How to Sell Premium WordPress Plugins</a></h4>
+</div>
+</div>
+</div>
+</div></article>
+
+<section id="contact" class="cta-section" aria-labelledby="contact-heading">
+<div class="container">
+<div class="contact-grid">
+<div class="form-card reveal">
+<h3>Let's Work Together</h3>
+<form id="contactForm" novalidate>
+<div class="form-row"><label for="name">Full Name *</label><input type="text" id="name" name="name" placeholder="John Doe" required></div>
+<div class="form-row"><label for="email">Email Address *</label><input type="email" id="email" name="email" placeholder="john@example.com" required></div>
+<div class="form-row"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="+91 00000 00000"></div>
+<div class="form-row"><label for="subject">Subject *</label><select id="subject" name="subject" required><option value="" disabled selected>Select an inquiry type</option><option value="General Inquiry">General Inquiry</option><option value="Project Request">Project Request</option><option value="Collaboration">Collaboration</option><option value="Freelance Work">Freelance Work</option><option value="Other">Other</option></select></div>
+<div class="form-row"><label for="budget">Budget Range</label><select id="budget" name="budget"><option value="" disabled selected>Select your budget</option><option value="Under $500">Under $500</option><option value="$500 - $1,500">$500 - $1,500</option><option value="$1,500 - $5,000">$1,500 - $5,000</option><option value="$5,000 - $15,000">$5,000 - $15,000</option><option value="Above $15,000">Above $15,000</option></select></div>
+<div class="form-row"><label for="message">Project Details *</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project, goals, and timeline..." required></textarea></div>
+<button class="btn btn-primary" type="submit">Send Message <span class="arrow">&rarr;</span></button>
+<p class="form-note" id="formStatus">Your message will be sent directly to my email &mdash; I'll respond within 24 hours.</p>
+</form>
+</div>
+<div class="contact-info">
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="36" height="26" rx="3"/><path d="M6 14l18 11 18-11"/></svg></div>
+<div><strong>Email</strong><a href="mailto:parmarshiv1101@gmail.com" title="Send email to Shiv Parmar">parmarshiv1101@gmail.com</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5"/><path d="M16 21v15"/><circle cx="16" cy="15" r="2.5" fill="currentColor" stroke="none"/><path d="M24 21v15"/><path d="M24 27c0-4 2-6 5-6s5 2 5 6v9"/></svg></div>
+<div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/shiv-parmar/" target="_blank" rel="noopener noreferrer" title="Connect with Shiv Parmar on LinkedIn">linkedin.com/in/shiv-parmar</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="currentColor" stroke="none" aria-hidden="true"><path d="M24 4C12.95 4 4 12.95 4 24c0 8.84 5.74 16.34 13.7 18.98 1 .18 1.37-.44 1.37-.98v-3.46c-5.57 1.22-6.74-2.68-6.74-2.68-.91-2.31-2.22-2.93-2.22-2.93-1.81-1.24.14-1.21.14-1.21 2 .14 3.06 2.06 3.06 2.06 1.78 3.05 4.67 2.16 5.81 1.65.18-1.29.7-2.16 1.27-2.66-4.45-.5-9.12-2.22-9.12-9.9 0-2.19.78-3.98 2.06-5.38-.2-.5-.9-2.52.2-5.25 0 0 1.68-.54 5.5 2.06a19.16 19.16 0 0 1 10 0c3.82-2.6 5.5-2.06 5.5-2.06 1.1 2.73.4 4.75.2 5.25 1.28 1.4 2.06 3.19 2.06 5.38 0 7.7-4.68 9.39-9.14 9.88.72.62 1.36 1.85 1.36 3.73v5.54c0 .55.37 1.17 1.38.98C38.27 40.34 44 32.84 44 24 44 12.95 35.05 4 24 4Z"/></svg></div>
+<div><strong>GitHub</strong><a href="https://github.com/shivparmar1101/shiv-parmar-portfolio" target="_blank" rel="noopener noreferrer" title="View Shiv Parmar's Portfolio on GitHub">github.com/shivparmar1101</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8h-2a3 3 0 0 0-3 3v2c0 14 10 24 24 24h2a3 3 0 0 0 3-3v-3l-5-3-3 2a18 18 0 0 1-9-9l2-3-3-5z"/></svg></div>
+<div><strong>Phone</strong><a href="tel:+917359411663" title="Call Shiv Parmar">+91 73594 11663</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44S40 30 40 20a16 16 0 1 0-32 0c0 10 16 24 16 24Z"/><circle cx="24" cy="20" r="5"/></svg></div>
+<div><strong>Location</strong><span>Available Worldwide &middot; Remote-ready</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../includes.js?v=e8193bf0" defer></script><script src="../particle-bg.js?v=4f692920" defer></script><script src="../script.js?v=58e33b2a" defer></script><script src="../spatial-tilt.js?v=94b6438b" defer></script>
+</body>
+</html>
