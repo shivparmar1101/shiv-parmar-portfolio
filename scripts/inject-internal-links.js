@@ -71,11 +71,25 @@ function buildBlock(related) {
 
 function inject(html, block) {
   if (html.includes(MARKER)) {
-    // Refresh existing block content (between marker and closing div)
+    // Refresh existing block content (between marker and closing div).
+    // Links present in the old block but NOT in the freshly computed set are
+    // preserved (e.g. priority links added by boost-links to top-impression
+    // posts) so a refresh never silently drops them.
     const start = html.indexOf(MARKER);
     const endIdx = html.indexOf('</div>', html.indexOf('</nav>', start));
     if (endIdx !== -1) {
-      return html.slice(0, start) + block + html.slice(endIdx + 6);
+      const oldBlock = html.slice(start, endIdx);
+      const newSlugs = new Set(
+        [...block.matchAll(/href="(?:\.\.\/|\/)?blog\/([a-zA-Z0-9-]+)"/g)].map(m => m[1])
+      );
+      const keep = [...oldBlock.matchAll(/<a href="(?:\.\.\/|\/)?blog\/([a-zA-Z0-9-]+)"[^>]*>[\s\S]*?<\/a>/g)]
+        .filter(m => !newSlugs.has(m[1]))
+        .map(m => m[0]);
+      let merged = block;
+      if (keep.length) {
+        merged = block.replace('</nav>', `      ${keep.join('\n      ')}\n  </nav>`);
+      }
+      return html.slice(0, start) + merged + html.slice(endIdx + 6);
     }
     return html;
   }
