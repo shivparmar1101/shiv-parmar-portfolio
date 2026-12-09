@@ -1,15 +1,35 @@
 /**
- * Track Keyword Rankings
- * Checks Google Search Console data and tracks keyword positions
+ * Track Keyword Rankings — real positions from the Search Console API.
+ *
+ * Reads the tracked keyword list below, pulls query+page rows from the
+ * Search Analytics API (last 90 days so rare money keywords still show up),
+ * and fills currentPosition / previousPosition / status for every keyword.
+ * Also writes seo-data/gsc-query-pages.json (impressions >= 5) so CTR work
+ * can see which page ranks for which query.
+ *
+ * Auth: GSC_SERVICE_ACCOUNT (service account JSON, raw or base64) — same
+ * secret as gsc-indexing.js. Without it the script still runs and marks
+ * every keyword "pending" (old behaviour).
+ *
+ * Run: node scripts/track-keywords.js
  */
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const { looksLikeQuestion } = require('./question-query.js');
 
 const ROOT_DIR = path.join(__dirname, '..');
 const DATA_DIR = path.join(ROOT_DIR, 'seo-data');
 const REPORT_DIR = path.join(ROOT_DIR, 'reports');
+
+const SITE_URL = (process.env.GSC_SITE_URL || 'https://shiv-parmar-portfolio.netlify.app/').replace(/\/*$/, '/');
+const LOOKBACK_DAYS = Math.max(7, parseInt(process.env.GSC_KEYWORD_DAYS || '90', 10));
+
+const SCOPES = 'https://www.googleapis.com/auth/webmasters.readonly';
+const TOKEN_URL = 'https://oauth2.googleapis.com/token';
+const SA_URL = 'https://www.googleapis.com/webmasters/v3';
+const SEARCH_ANALYTICS = `${SA_URL}/sites/${encodeURIComponent(SITE_URL)}/searchAnalytics/query`;
 
 // Keywords to track
 const KEYWORDS = [
@@ -19,27 +39,27 @@ const KEYWORDS = [
   { keyword: 'hire woocommerce developer', category: 'primary', target: 20 },
   { keyword: 'freelance wordpress developer', category: 'primary', target: 15 },
   { keyword: 'hire web developer', category: 'primary', target: 20 },
-  
+
   // Secondary
   { keyword: 'custom wordpress theme', category: 'secondary', target: 20 },
   { keyword: 'wordpress plugin development', category: 'secondary', target: 25 },
   { keyword: 'woocommerce store setup', category: 'secondary', target: 25 },
   { keyword: 'wordpress speed optimization', category: 'secondary', target: 20 },
   { keyword: 'wordpress seo', category: 'secondary', target: 30 },
-  
+
   // Long-tail
   { keyword: 'hire wordpress developer for ecommerce', category: 'longtail', target: 15 },
   { keyword: 'wordpress developer for small business', category: 'longtail', target: 20 },
   { keyword: 'hire woocommerce expert', category: 'longtail', target: 20 },
   { keyword: 'wordpress developer remote hire', category: 'longtail', target: 25 },
   { keyword: 'custom wordpress plugin developer', category: 'longtail', target: 25 },
-  
+
   // Geographic
   { keyword: 'hire wordpress developer india', category: 'geographic', target: 20 },
   { keyword: 'hire wordpress developer usa', category: 'geographic', target: 30 },
   { keyword: 'hire wordpress developer uk', category: 'geographic', target: 30 },
   { keyword: 'hire wordpress developer australia', category: 'geographic', target: 30 },
-  
+
   // Trending
   { keyword: 'wordpress ai integration', category: 'trending', target: 25 },
   { keyword: 'headless wordpress', category: 'trending', target: 25 },
@@ -56,56 +76,207 @@ const KEYWORDS = [
   { keyword: 'how to connect claude to wordpress', category: 'question', target: 15 },
 ];
 
-function trackKeywords() {
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function loadServiceAccount() {
+  const raw = process.env.GSC_SERVICE_ACCOUNT;
+  if (!raw || !raw.trim()) return null;
+  let text = raw.trim();
+  if (!text.startsWith('{')) {
+    try { text = Buffer.from(text, 'base64').toString('utf8'); } catch (e) { /* assume JSON */ }
+  }
+  const sa = JSON.parse(text);
+  if (!sa.client_email || !sa.private_key) throw new Error('missing client_email/private_key');
+  return sa;
+}
+
+const b64url = s => Buffer.from(s).toString('base64').replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
+
+function createAssertion(sa) {
+  const now = Math.floor(Date.now() / 1000);
+  const header = b64url(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+  const claims = b64url(JSON.stringify({ iss: sa.client_email, scope: SCOPES, aud: TOKEN_URL, iat: now, exp: now + 3600 }));
+  const unsigned = `${header}.${claims}`;
+  const sign = crypto.createSign('RSA-SHA256');
+  sign.update(unsigned);
+  const sig = sign.sign(sa.private_key.replace(/\\n/g, '\n')).toString('base64')
+    .replace(/=/g, '').replace(/\+/g, '-').replace(/\//g, '_');
+  return `${unsigned}.${sig}`;
+}
+
+async function getAccessToken(sa) {
+  const res = await fetch(TOKEN_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({
+      grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer',
+      assertion: createAssertion(sa),
+    }).toString(),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data.access_token) {
+    throw new Error(`token request failed: HTTP ${res.status} ${data.error_description || data.error || ''}`.trim());
+  }
+  return data.access_token;
+}
+
+/** All query+page rows for the lookback window (paged, rowLimit 25000 max). */
+async function fetchQueryRows(token) {
+  const endDate = new Date();
+  const startDate = new Date(Date.now() - LOOKBACK_DAYS * 86400000);
+  const fmt = d => d.toISOString().slice(0, 10);
+  const rows = [];
+  let startRow = 0;
+  for (;;) {
+    const res = await fetch(SEARCH_ANALYTICS, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({
+        startDate: fmt(startDate),
+        endDate: fmt(endDate),
+        dimensions: ['query', 'page'],
+        rowLimit: 25000,
+        startRow,
+      }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(`searchAnalytics HTTP ${res.status} ${JSON.stringify(data).slice(0, 300)}`);
+    const batch = data.rows || [];
+    rows.push(...batch);
+    if (batch.length < 25000) break;
+    startRow += batch.length;
+    await sleep(300);
+  }
+  return rows;
+}
+
+const norm = s => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+/** Best matching GSC row for a tracked keyword (query contains kw, or kw contains query). */
+function matchKeyword(rows, keyword) {
+  const kw = norm(keyword);
+  let best = null;
+  for (const r of rows) {
+    const q = norm(r.keys && r.keys[0]);
+    if (!q) continue;
+    if (!(q.includes(kw) || kw.includes(q))) continue;
+    // Prefer rows with more impressions when several match.
+    if (!best || (r.impressions || 0) > (best.impressions || 0)) best = r;
+  }
+  return best;
+}
+
+function loadPreviousHistory() {
+  try {
+    const p = path.join(DATA_DIR, 'keyword-history.json');
+    return JSON.parse(fs.readFileSync(p, 'utf8'));
+  } catch (e) {
+    return null;
+  }
+}
+
+async function trackKeywords() {
   console.log('=== Keyword Tracking Started ===');
-  
+  const previousData = loadPreviousHistory();
+
+  let rows = null;
+  let apiError = null;
+  let sa = null;
+  try { sa = loadServiceAccount(); } catch (e) { apiError = e.message; }
+  if (sa && !apiError) {
+    try {
+      console.log(`Fetching Search Analytics (${LOOKBACK_DAYS} days) as ${sa.client_email}...`);
+      const token = await getAccessToken(sa);
+      rows = await fetchQueryRows(token);
+      console.log(`Got ${rows.length} query+page rows.`);
+    } catch (e) {
+      apiError = e.message;
+      console.error(`GSC API error: ${e.message}`);
+    }
+  } else if (!sa && !apiError) {
+    console.log('GSC_SERVICE_ACCOUNT not set - keywords marked pending (no positions).');
+  }
+
   const results = {
     date: new Date().toISOString(),
     keywords: KEYWORDS,
+    source: rows ? `gsc:${LOOKBACK_DAYS}d` : 'manual',
+    apiError,
     summary: {
       total: KEYWORDS.length,
       top10: 0,
       top20: 0,
       top50: 0,
       below50: 0,
+      notFound: 0,
     },
     recommendations: [],
   };
 
-  // Load previous data if exists
-  const previousDataPath = path.join(DATA_DIR, 'keyword-history.json');
-  let previousData = null;
-  if (fs.existsSync(previousDataPath)) {
-    previousData = JSON.parse(fs.readFileSync(previousDataPath, 'utf8'));
+  results.keywords = KEYWORDS.map(kw => {
+    const prevPos = previousData && Array.isArray(previousData.keywords)
+      ? (previousData.keywords.find(p => p.keyword === kw.keyword) || {}).currentPosition
+      : null;
+    const row = rows ? matchKeyword(rows, kw.keyword) : null;
+    const pos = row && row.position ? Math.round(row.position * 10) / 10 : null;
+    const status = !rows ? 'pending' : (pos === null ? 'not-ranked' : 'ok');
+    const change = pos !== null && prevPos !== null ? Math.round((prevPos - pos) * 10) / 10 : null; // positive = improved
+    return {
+      ...kw,
+      isQuestion: looksLikeQuestion(kw.keyword),
+      currentPosition: pos,
+      previousPosition: prevPos,
+      change,
+      impressions: row ? row.impressions : 0,
+      clicks: row ? row.clicks : 0,
+      status,
+      lastChecked: new Date().toISOString(),
+    };
+  });
+
+  // Summary buckets
+  results.keywords.forEach(kw => {
+    if (kw.currentPosition === null) { results.summary.notFound++; return; }
+    if (kw.currentPosition <= 10) results.summary.top10++;
+    else if (kw.currentPosition <= 20) results.summary.top20++;
+    else if (kw.currentPosition <= 50) results.summary.top50++;
+    else results.summary.below50++;
+  });
+
+  // Query -> page map for CTR work (queries with impressions >= 5)
+  if (rows) {
+    const qmap = rows
+      .filter(r => (r.impressions || 0) >= 5)
+      .map(r => ({
+        query: r.keys[0],
+        page: r.keys[1],
+        impressions: r.impressions,
+        clicks: r.clicks,
+        position: Math.round(r.position * 10) / 10,
+      }))
+      .sort((a, b) => b.impressions - a.impressions);
+    fs.mkdirSync(DATA_DIR, { recursive: true });
+    fs.writeFileSync(path.join(DATA_DIR, 'gsc-query-pages.json'),
+      JSON.stringify({ generatedAt: new Date().toISOString(), days: LOOKBACK_DAYS, rows: qmap }, null, 2));
+    console.log(`Query->page map: ${qmap.length} queries (>=5 impressions) -> seo-data/gsc-query-pages.json`);
   }
 
-  // For each keyword, we would normally check Google Search Console
-  // Since we can't do that directly in GitHub Actions without API,
-  // we'll create a tracking structure that can be updated manually
-  // or via GSC API when configured
-
-  results.keywords = KEYWORDS.map(kw => ({
-    ...kw,
-    isQuestion: looksLikeQuestion(kw.keyword),
-    currentPosition: null, // To be filled via GSC API or manual input
-    previousPosition: previousData ? 
-      previousData.keywords.find(p => p.keyword === kw.keyword)?.currentPosition : null,
-    change: null,
-    status: 'pending',
-    lastChecked: new Date().toISOString(),
-  }));
-
-  // How many tracked keywords are question queries (AEO coverage)
-  results.summary.questions = results.keywords.filter(kw => kw.isQuestion).length;
-
-  // Generate recommendations
+  // Recommendations: page-1-adjacent keywords worth a CTR/title push, and gap keywords
   results.keywords.forEach(kw => {
-    if (kw.currentPosition && kw.currentPosition > kw.target) {
+    if (kw.currentPosition !== null && kw.currentPosition > kw.target) {
       results.recommendations.push({
         keyword: kw.keyword,
         current: kw.currentPosition,
         target: kw.target,
         action: `Improve ranking for "${kw.keyword}" - currently at position ${kw.currentPosition}, target ${kw.target}`,
+      });
+    }
+    if (kw.currentPosition !== null && kw.currentPosition >= 11 && kw.currentPosition <= 20) {
+      results.recommendations.push({
+        keyword: kw.keyword,
+        current: kw.currentPosition,
+        target: kw.target,
+        action: `On page 2 - "${kw.keyword}" is close: strengthen title/internals/links to reach top 10`,
       });
     }
   });
@@ -115,68 +286,63 @@ function trackKeywords() {
 
 function generateReport(results) {
   const timestamp = new Date().toISOString().split('T')[0];
-  
-  const report = {
+
+  return {
     date: timestamp,
     totalKeywords: results.summary.total,
+    source: results.source,
+    apiError: results.apiError || null,
     keywords: results.keywords,
     recommendations: results.recommendations,
     nextSteps: [
-      'Check Google Search Console for actual rankings',
-      'Update keyword positions in seo-data/keyword-history.json',
+      results.source.startsWith('gsc:') ? 'Positions refreshed from GSC API' : 'Set GSC_SERVICE_ACCOUNT to fetch real positions',
       'Create content for keywords ranking 11-20',
       'Optimize content for keywords ranking 21-50',
+      'Use seo-data/gsc-query-pages.json for title/meta CTR work',
     ],
   };
-
-  return report;
 }
 
-function main() {
-  const results = trackKeywords();
+async function main() {
+  const results = await trackKeywords();
   const report = generateReport(results);
-  
-  // Ensure directories exist
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
-  }
-  if (!fs.existsSync(REPORT_DIR)) {
-    fs.mkdirSync(REPORT_DIR, { recursive: true });
-  }
 
-  // Save keyword history
-  const historyPath = path.join(DATA_DIR, 'keyword-history.json');
-  fs.writeFileSync(historyPath, JSON.stringify(results, null, 2));
-  
-  // Save report
-  const reportPath = path.join(REPORT_DIR, `keyword-tracking-${report.date}.json`);
-  fs.writeFileSync(reportPath, JSON.stringify(report, null, 2));
-  
-  // Print summary
+  fs.mkdirSync(DATA_DIR, { recursive: true });
+  fs.mkdirSync(REPORT_DIR, { recursive: true });
+
+  fs.writeFileSync(path.join(DATA_DIR, 'keyword-history.json'), JSON.stringify(results, null, 2));
+  fs.writeFileSync(path.join(REPORT_DIR, `keyword-tracking-${report.date}.json`), JSON.stringify(report, null, 2));
+
   console.log('');
   console.log('=== Keyword Tracking Summary ===');
-  console.log(`Total keywords tracked: ${results.summary.total}`);
-  console.log('');
-  console.log('Keywords by category:');
-  
-  const categories = {};
-  results.keywords.forEach(kw => {
-    if (!categories[kw.category]) categories[kw.category] = [];
-    categories[kw.category].push(kw.keyword);
-  });
-  
-  Object.entries(categories).forEach(([category, keywords]) => {
-    console.log(`  ${category}: ${keywords.length}`);
-  });
-  
-  console.log('');
-  console.log('Next steps:');
-  console.log('1. Check Google Search Console for actual rankings');
-  console.log('2. Update seo-data/keyword-history.json with positions');
-  console.log('3. Create content for trending keywords');
-  
+  console.log(`Total: ${results.summary.total} | top10: ${results.summary.top10} | top20: ${results.summary.top20} | top50: ${results.summary.top50} | below50: ${results.summary.below50} | not ranked: ${results.summary.notFound}`);
+  console.log(`Source: ${results.source}`);
+
+  const ranked = results.keywords.filter(k => k.currentPosition !== null)
+    .sort((a, b) => a.currentPosition - b.currentPosition);
+  if (ranked.length) {
+    console.log('');
+    console.log('Ranked keywords:');
+    ranked.forEach(k => {
+      const dir = k.change > 0 ? ` (+${k.change})` : k.change < 0 ? ` (${k.change})` : '';
+      console.log(`  #${k.currentPosition} imp=${k.impressions}${dir}  ${k.keyword}`);
+    });
+  }
+  if (results.recommendations.length) {
+    console.log('');
+    console.log('Recommendations:');
+    results.recommendations.slice(0, 10).forEach(r => console.log(`  - ${r.action}`));
+  }
+
   console.log('');
   console.log('=== Tracking Complete ===');
 }
 
-main();
+if (require.main === module) {
+  main().catch(err => {
+    console.error('Fatal:', err.message || err);
+    process.exit(1);
+  });
+}
+
+module.exports = { KEYWORDS, matchKeyword };

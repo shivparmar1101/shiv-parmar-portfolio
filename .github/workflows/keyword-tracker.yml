@@ -1,4 +1,6 @@
-# Keyword Tracker - With Report Upload
+# Keyword Tracker — real positions from the Search Console API.
+# Runs scripts/track-keywords.js (query+page rows, last 90 days) and commits
+# seo-data/keyword-history.json so ranking trends stay visible in the repo.
 name: Keyword Tracker
 
 on:
@@ -6,37 +8,67 @@ on:
     - cron: '0 7 * * 1'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: keyword-tracker
+  cancel-in-progress: false
+
 jobs:
   keyword-tracking:
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 10
+
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-      
-      - name: Run Keyword Check
-        run: |
-          mkdir -p reports
-          echo "# Keyword Tracking Report" > reports/KEYWORD-REPORT.md
-          echo "**Date:** $(date)" >> reports/KEYWORD-REPORT.md
-          echo "" >> reports/KEYWORD-REPORT.md
-          echo "## Keywords Tracked:" >> reports/KEYWORD-REPORT.md
-          echo "1. hire wordpress developer" >> reports/KEYWORD-REPORT.md
-          echo "2. wordpress developer for hire" >> reports/KEYWORD-REPORT.md
-          echo "3. hire woocommerce developer" >> reports/KEYWORD-REPORT.md
-          echo "4. freelance wordpress developer" >> reports/KEYWORD-REPORT.md
-          echo "5. hire web developer" >> reports/KEYWORD-REPORT.md
-          echo "" >> reports/KEYWORD-REPORT.md
-          echo "## Status: ✅ Completed" >> reports/KEYWORD-REPORT.md
-      
-      - name: Upload Report
+
+      - name: Run keyword tracking (GSC API)
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          GSC_SITE_URL: https://shiv-parmar-portfolio.netlify.app/
+          GSC_KEYWORD_DAYS: '90'
+        run: node scripts/track-keywords.js
+
+      - name: Upload report
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: keyword-report-${{ github.run_number }}
-          path: reports/
-          retention-days: 30
+          path: |
+            seo-data/keyword-history.json
+            seo-data/gsc-query-pages.json
+            reports/keyword-tracking-*.json
+          retention-days: 90
+          if-no-files-found: ignore
+
+      - name: Commit keyword history
+        if: always()
+        continue-on-error: true
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+
+          git add -f seo-data/keyword-history.json seo-data/gsc-query-pages.json
+          if git diff --cached --quiet; then
+            echo "keyword history unchanged - nothing to commit"
+            exit 0
+          fi
+
+          git commit -m "SEO: refresh keyword positions from GSC"
+
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              echo "Keyword history committed"
+              exit 0
+            fi
+            echo "push attempt $i failed - retrying in 20s"
+            sleep 20
+          done
+          echo "::warning::Could not push keyword history (push race) - run succeeded anyway"
