@@ -152,16 +152,26 @@ async function fetchQueryRows(token) {
 
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
-/** Best matching GSC row for a tracked keyword (query contains kw, or kw contains query). */
+/** Best matching GSC row for a tracked keyword.
+ *  Scoring: exact query = 3, query contains the full keyword = 2,
+ *  keyword contains a >= (words-1)-word query = 1 (near match only).
+ *  Ties broken by impressions so broad one-word queries never override
+ *  a real match (that produced the "everything at #22" artifact). */
 function matchKeyword(rows, keyword) {
   const kw = norm(keyword);
+  const kwWords = kw.split(' ').length;
   let best = null;
+  let bestScore = -1;
   for (const r of rows) {
     const q = norm(r.keys && r.keys[0]);
     if (!q) continue;
-    if (!(q.includes(kw) || kw.includes(q))) continue;
-    // Prefer rows with more impressions when several match.
-    if (!best || (r.impressions || 0) > (best.impressions || 0)) best = r;
+    let score = 0;
+    if (q === kw) score = 3;
+    else if (q.includes(kw)) score = 2;
+    else if (kw.includes(q) && q.split(' ').length >= Math.max(2, kwWords - 1)) score = 1;
+    if (!score) continue;
+    const total = score * 1000000 + (r.impressions || 0);
+    if (total > bestScore) { best = r; bestScore = total; }
   }
   return best;
 }
