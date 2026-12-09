@@ -261,6 +261,10 @@ function loadGscOpportunities() {
     try {
       const data = JSON.parse(fs.readFileSync(p, 'utf8'));
       const rows = Array.isArray(data.rows) ? data.rows : [];
+      if (data.coveragePct !== null && data.coveragePct !== undefined && data.coveragePct < 95) {
+        console.warn(`  gsc ${file}: covers ${data.coveragePct}% of the ${data.days}-day window - ` +
+          `opportunity topics are drawn from the visible slice`);
+      }
       const ranked = rows
         .filter(r => r && r.query && (r.impressions || 0) >= 2)
         .filter(r => !junk.test(r.query))

@@ -120,8 +120,8 @@ async function getAccessToken(sa) {
   return data.access_token;
 }
 
-/** All query+page rows for the lookback window (paged, rowLimit 25000 max). */
-async function fetchQueryRows(token) {
+/** Rows for the lookback window at a given dimension combo (paged). */
+async function fetchRows(token, dimensions) {
   const endDate = new Date();
   const startDate = new Date(Date.now() - LOOKBACK_DAYS * 86400000);
   const fmt = d => d.toISOString().slice(0, 10);
@@ -134,7 +134,7 @@ async function fetchQueryRows(token) {
       body: JSON.stringify({
         startDate: fmt(startDate),
         endDate: fmt(endDate),
-        dimensions: ['query', 'page'],
+        dimensions,
         rowLimit: 25000,
         startRow,
       }),
@@ -148,6 +148,24 @@ async function fetchQueryRows(token) {
     await sleep(300);
   }
   return rows;
+}
+
+/**
+ * Both dimension combos, so we can see which one is actually complete.
+ *
+ * Google does not document how much of a property's traffic survives a given
+ * dimension combination - measured here, ['query','page'] returned only 15% of
+ * the window's real impressions while ['query'] covered far more. Asking for
+ * both and comparing each against the untotaled site total means keyword
+ * positions are always computed from the fuller set instead of whichever one
+ * happens to be wired up.
+ */
+async function fetchBothCombos(token) {
+  const [queryOnly, queryPage] = await Promise.all([
+    fetchRows(token, ['query']).catch(e => { console.warn(`  query-only fetch failed: ${e.message}`); return null; }),
+    fetchRows(token, ['query', 'page']).catch(e => { console.warn(`  query+page fetch failed: ${e.message}`); return null; }),
+  ]);
+  return { queryOnly, queryPage };
 }
 
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -219,7 +237,8 @@ async function trackKeywords() {
   console.log('=== Keyword Tracking Started ===');
   const previousData = loadPreviousHistory();
 
-  let rows = null;
+  let rows = null;            // rows used for keyword position matching (fullest combo)
+  let queryPageRows = null;   // query+page rows used only for the page map
   let apiError = null;
   let sa = null;
   let windowTotals = null; // site totals for the same window (no dimensions)
@@ -228,24 +247,33 @@ async function trackKeywords() {
     try {
       console.log(`Fetching Search Analytics (${LOOKBACK_DAYS} days) as ${sa.client_email}...`);
       const token = await getAccessToken(sa);
-      rows = await fetchQueryRows(token);
-      console.log(`Got ${rows.length} query+page rows.`);
-      // Sanity: the breakdown must account for the window's real totals.
-      try {
-        const totals = await fetchWindowTotals(token);
-        windowTotals = totals;
-        const sum = rows.reduce((s, r) => s + (r.impressions || 0), 0);
-        const share = totals.impressions ? Math.round((sum / totals.impressions) * 100) : 100;
-        console.log(`Breakdown vs totals: ${sum} / ${totals.impressions} impressions (${share}%), ` +
-          `${rows.reduce((s, r) => s + (r.clicks || 0), 0)} / ${totals.clicks} clicks`);
-        if (totals.impressions > 0 && share < 95) {
-          console.warn(`WARNING: the query+page breakdown only covers ${share}% of the window's ` +
-            `${totals.impressions} impressions. Keyword positions and GSC opportunity topics are ` +
-            `incomplete - treat "not ranked" results as unproven, not as absent.`);
-        }
-      } catch (e) {
+      const combos = await fetchBothCombos(token);
+      // Totals first: they are the yardstick every combo is measured against.
+      windowTotals = await fetchWindowTotals(token).catch(e => {
         console.warn(`  totals cross-check failed: ${e.message}`);
-      }
+        return null;
+      });
+      const sumImp = rs => (rs || []).reduce((s, r) => s + (r.impressions || 0), 0);
+      const sumClicks = rs => (rs || []).reduce((s, r) => s + (r.clicks || 0), 0);
+      const coverage = rs => (windowTotals && windowTotals.impressions
+        ? Math.round((sumImp(rs) / windowTotals.impressions) * 1000) / 10
+        : null);
+      const covQuery = coverage(combos.queryOnly);
+      const covQueryPage = coverage(combos.queryPage);
+      console.log(`Coverage: query-only ${sumImp(combos.queryOnly)} imp / ` +
+        `${(combos.queryOnly || []).length} rows = ${covQuery}% | ` +
+        `query+page ${sumImp(combos.queryPage)} imp / ${(combos.queryPage || []).length} rows = ${covQueryPage}% ` +
+        `(window totals ${windowTotals ? windowTotals.impressions : '?'} imp, ` +
+        `${windowTotals ? windowTotals.clicks : '?'} clicks)`);
+      // Keyword positions come from the fullest set; the page map keeps
+      // query+page because only that combo knows which URL a query landed on.
+      const full = (covQueryPage ?? -1) > (covQuery ?? -1) ? combos.queryPage : combos.queryOnly;
+      if (!full || !full.length) throw new Error('both dimension combos returned no rows');
+      rows = full;
+      queryPageRows = combos.queryPage || null;
+      console.log(`Got ${rows.length} rows for matching (from ` +
+        `${full === combos.queryPage ? 'query+page' : 'query-only'}), ` +
+        `${queryPageRows ? queryPageRows.length : 0} for the page map.`);
     } catch (e) {
       apiError = e.message;
       console.error(`GSC API error: ${e.message}`);
@@ -300,20 +328,36 @@ async function trackKeywords() {
     else results.summary.below50++;
   });
 
-  // Query -> page map for CTR work (queries with impressions >= 5)
+  // Query dumps for CTR work and for the title planner's GSC source.
   if (rows) {
-    const allQueries = rows
-      .map(r => ({
-        query: r.keys[0],
-        page: r.keys[1],
-        impressions: r.impressions,
-        clicks: r.clicks,
-        position: Math.round(r.position * 10) / 10,
-      }))
-      .sort((a, b) => b.impressions - a.impressions);
     fs.mkdirSync(DATA_DIR, { recursive: true });
+    const toRow = r => ({
+      query: r.keys[0],
+      page: r.keys[1] || null,
+      impressions: r.impressions,
+      clicks: r.clicks,
+      position: Math.round(r.position * 10) / 10,
+    });
+    // The page map only comes from the query+page combo; when that combo is
+    // the thinner one, pages are looked up from it while the demand numbers
+    // stay on the fuller query-only set.
+    const pageByKey = new Map();
+    (queryPageRows || rows).forEach(r => {
+      const prev = pageByKey.get(r.keys[0]);
+      if (!prev || (r.impressions || 0) > prev.impressions) pageByKey.set(r.keys[0], toRow(r));
+    });
+    const allQueries = rows
+      .map(r => {
+        const row = toRow(r);
+        if (!row.page) {
+          const hit = pageByKey.get(row.query);
+          if (hit) row.page = hit.page;
+        }
+        return row;
+      })
+      .sort((a, b) => b.impressions - a.impressions);
     // Full dump: every query the site appeared for — used to eyeball which
-    // real queries map to the tracked keywords. `coverage` says how much of
+    // real queries map to the tracked keywords. `coveragePct` says how much of
     // the window's real traffic this breakdown accounts for; consumers (the
     // title planner's GSC opportunity source) read it so a partial dump is
     // never mistaken for a complete picture.
@@ -335,8 +379,9 @@ async function trackKeywords() {
     console.log(`Query->page map: ${qmap.length} queries (>=5 impressions) -> seo-data/gsc-query-pages.json` +
       (coverage !== null ? ` [coverage ${coverage}%]` : ''));
     if (coverage !== null && coverage < 95) {
-      console.warn(`WARNING: query dump covers only ${coverage}% of the ${LOOKBACK_DAYS}-day window. ` +
-        `GSC opportunity topics in the title planner come from a partial view.`);
+      console.warn(`WARNING: query dump covers only ${coverage}% of the ${LOOKBACK_DAYS}-day window ` +
+        `(${windowTotals.impressions} real impressions). Opportunity topics and "not ranked" ` +
+        `verdicts are drawn from the visible slice only.`);
     }
   }
 
