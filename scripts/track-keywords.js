@@ -153,22 +153,26 @@ async function fetchQueryRows(token) {
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
 /** Best matching GSC row for a tracked keyword.
- *  Scoring: exact query = 3, query contains the full keyword = 2,
- *  keyword contains a >= (words-1)-word query = 1 (near match only).
- *  Ties broken by impressions so broad one-word queries never override
- *  a real match (that produced the "everything at #22" artifact). */
+ *  Score: exact query = 3, query contains the full keyword phrase = 2,
+ *  token overlap >= 50% of the keyword (min 2 query tokens) = 1.
+ *  Ties break toward more impressions so a broad query never overrides
+ *  a precise match. Single-token queries never match (the "#22 artifact"). */
 function matchKeyword(rows, keyword) {
   const kw = norm(keyword);
-  const kwWords = kw.split(' ').length;
+  const kwTokens = new Set(kw.split(' ').filter(Boolean));
   let best = null;
   let bestScore = -1;
   for (const r of rows) {
     const q = norm(r.keys && r.keys[0]);
     if (!q) continue;
+    const qTokens = q.split(' ').filter(Boolean);
     let score = 0;
     if (q === kw) score = 3;
     else if (q.includes(kw)) score = 2;
-    else if (kw.includes(q) && q.split(' ').length >= Math.max(2, kwWords - 1)) score = 1;
+    else if (qTokens.length >= 2) {
+      const shared = qTokens.filter(t => kwTokens.has(t)).length;
+      if (shared / kwTokens.size >= 0.5) score = 1;
+    }
     if (!score) continue;
     const total = score * 1000000 + (r.impressions || 0);
     if (total > bestScore) { best = r; bestScore = total; }
@@ -255,8 +259,7 @@ async function trackKeywords() {
 
   // Query -> page map for CTR work (queries with impressions >= 5)
   if (rows) {
-    const qmap = rows
-      .filter(r => (r.impressions || 0) >= 5)
+    const allQueries = rows
       .map(r => ({
         query: r.keys[0],
         page: r.keys[1],
@@ -266,6 +269,11 @@ async function trackKeywords() {
       }))
       .sort((a, b) => b.impressions - a.impressions);
     fs.mkdirSync(DATA_DIR, { recursive: true });
+    // Full dump: every query the site appeared for — used to eyeball which
+    // real queries map to the tracked keywords.
+    fs.writeFileSync(path.join(DATA_DIR, 'gsc-all-queries.json'),
+      JSON.stringify({ generatedAt: new Date().toISOString(), days: LOOKBACK_DAYS, rows: allQueries }, null, 2));
+    const qmap = allQueries.filter(r => r.impressions >= 5);
     fs.writeFileSync(path.join(DATA_DIR, 'gsc-query-pages.json'),
       JSON.stringify({ generatedAt: new Date().toISOString(), days: LOOKBACK_DAYS, rows: qmap }, null, 2));
     console.log(`Query->page map: ${qmap.length} queries (>=5 impressions) -> seo-data/gsc-query-pages.json`);
