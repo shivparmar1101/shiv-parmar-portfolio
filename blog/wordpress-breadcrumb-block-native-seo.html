@@ -436,7 +436,7 @@ function add_native_breadcrumb_schema() {
         'itemListElement' => $list_items,
     );
 
-    echo '<script type="application/ld+json">' . wp_json_encode( $schema_data, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT ) . '</script>' . "\n";
+    echo '&lt;script type="application/ld+json"&gt;' . wp_json_encode( $schema_data, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT ) . '&lt;/script&gt;' . "\n";
 }
 add_action( 'wp_head', 'add_native_breadcrumb_schema' );
 </code></pre>
