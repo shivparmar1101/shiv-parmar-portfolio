@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-08T17:33:19.737Z",
+  "generatedAt": "2026-12-09T06:21:14.076Z",
   "siteUrl": "https://shiv-parmar-portfolio.netlify.app/",
   "days": 7,
   "ranges": {
     "current": {
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-05"
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-06"
     },
     "previous": {
-      "startDate": "2026-11-22",
-      "endDate": "2026-11-28"
+      "startDate": "2026-11-23",
+      "endDate": "2026-11-29"
     }
   },
   "current": {
     "totals": {
-      "clicks": 1,
-      "impressions": 2030
+      "clicks": 2,
+      "impressions": 2033
     },
-    "ctr": 0.04926108374384236,
-    "avgPosition": 38.46995073891625
+    "ctr": 0.0983767830791933,
+    "avgPosition": 38.27053615346778
   },
   "previous": {
     "totals": {
       "clicks": 4,
-      "impressions": 1436
+      "impressions": 1465
     },
-    "ctr": 0.2785515320334262,
-    "avgPosition": 38.200557103064064
+    "ctr": 0.27303754266211605,
+    "avgPosition": 37.657337883959045
   },
   "topQueries": [
     {
@@ -37,6 +37,15 @@
       "impressions": 5,
       "ctr": 0,
       "position": 67.8
+    },
+    {
+      "keys": [
+        "ai crawlers wordpress"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 65
     },
     {
       "keys": [
@@ -70,9 +79,9 @@
         "bespoke woocommerce site build"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 13.6
+      "position": 14
     },
     {
       "keys": [
@@ -85,12 +94,21 @@
     },
     {
       "keys": [
+        "block styling"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 17
+    },
+    {
+      "keys": [
         "chatgpt seo wordpress"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 44
+      "position": 43
     },
     {
       "keys": [
@@ -106,9 +124,9 @@
         "cloudflare cms"
       ],
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 4,
       "ctr": 0,
-      "position": 12.125
+      "position": 14.75
     },
     {
       "keys": [
@@ -160,9 +178,9 @@
         "evaluate the e-commerce platforms company woocommerce on product strategy and development"
       ],
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 6,
       "ctr": 0,
-      "position": 7.2
+      "position": 10.333333333333334
     },
     {
       "keys": [
@@ -180,34 +198,16 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0,
-      "position": 5.5
+      "position": 5.375
     },
     {
       "keys": [
-        "evaluate the public relations company wp engine on wordpress engine matt mullenweg/automatic conflict"
+        "how do i put my logo, brand colours and my own domain on a hosted checkout page so australian customers don't think it's a third-party site?"
       ],
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 7
-    },
-    {
-      "keys": [
-        "how to add schema code in wordpress"
-      ],
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 89.83333333333333
-    },
-    {
-      "keys": [
-        "how to add schema to wordpress"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 49
+      "position": 8
     }
   ],
   "topPages": [
@@ -218,7 +218,16 @@
       "clicks": 1,
       "impressions": 75,
       "ctr": 0.013333333333333334,
-      "position": 19.346666666666668
+      "position": 19.28
+    },
+    {
+      "keys": [
+        "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-migration-guide-local-to-production"
+      ],
+      "clicks": 1,
+      "impressions": 134,
+      "ctr": 0.007462686567164179,
+      "position": 36.23134328358209
     },
     {
       "keys": [
@@ -261,9 +270,9 @@
         "https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide"
       ],
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 12,
       "ctr": 0,
-      "position": 36.38461538461539
+      "position": 29.833333333333332
     },
     {
       "keys": [
@@ -272,7 +281,7 @@
       "clicks": 0,
       "impressions": 85,
       "ctr": 0,
-      "position": 35.8235294117647
+      "position": 35.77647058823529
     },
     {
       "keys": [
@@ -288,9 +297,9 @@
         "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 21,
       "ctr": 0,
-      "position": 47.90909090909091
+      "position": 49.285714285714285
     },
     {
       "keys": [
@@ -324,9 +333,9 @@
         "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress"
       ],
       "clicks": 0,
-      "impressions": 79,
+      "impressions": 81,
       "ctr": 0,
-      "position": 57.67088607594937
+      "position": 56.74074074074074
     },
     {
       "keys": [
@@ -335,16 +344,16 @@
       "clicks": 0,
       "impressions": 96,
       "ctr": 0,
-      "position": 31.90625
+      "position": 32.41666666666667
     },
     {
       "keys": [
         "https://shiv-parmar-portfolio.netlify.app/blog/bricksforge-critical-vulnerability-fix-guide"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 39.333333333333336
+      "position": 36.2
     },
     {
       "keys": [
@@ -360,36 +369,27 @@
         "https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor"
       ],
       "clicks": 0,
-      "impressions": 58,
+      "impressions": 59,
       "ctr": 0,
-      "position": 38.10344827586207
+      "position": 37.610169491525426
     },
     {
       "keys": [
         "https://shiv-parmar-portfolio.netlify.app/blog/building-scalable-e-commerce-sites-with-woocommerce"
       ],
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 27,
       "ctr": 0,
-      "position": 41.875
+      "position": 41.925925925925924
     },
     {
       "keys": [
         "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 23,
       "ctr": 0,
-      "position": 56.18181818181818
-    },
-    {
-      "keys": [
-        "https://shiv-parmar-portfolio.netlify.app/blog/cloudflare-explains-its-migration-to-emdash-cms"
-      ],
-      "clicks": 0,
-      "impressions": 34,
-      "ctr": 0,
-      "position": 27.264705882352942
+      "position": 55.30434782608695
     }
   ]
 }
