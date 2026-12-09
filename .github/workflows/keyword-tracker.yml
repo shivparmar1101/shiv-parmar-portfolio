@@ -44,6 +44,7 @@ jobs:
           path: |
             seo-data/keyword-history.json
             seo-data/gsc-query-pages.json
+            seo-data/gsc-all-queries.json
             reports/keyword-tracking-*.json
           retention-days: 90
           if-no-files-found: ignore
@@ -55,7 +56,7 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          git add -f seo-data/keyword-history.json seo-data/gsc-query-pages.json
+          git add -f seo-data/keyword-history.json seo-data/gsc-query-pages.json seo-data/gsc-all-queries.json
           if git diff --cached --quiet; then
             echo "keyword history unchanged - nothing to commit"
             exit 0

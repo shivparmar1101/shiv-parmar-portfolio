@@ -154,9 +154,10 @@ const norm = s => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
 /** Best matching GSC row for a tracked keyword.
  *  Score: exact query = 3, query contains the full keyword phrase = 2,
- *  token overlap >= 50% of the keyword (min 2 query tokens) = 1.
- *  Ties break toward more impressions so a broad query never overrides
- *  a precise match. Single-token queries never match (the "#22 artifact"). */
+ *  unique token overlap >= 60% of the keyword (min 2 query tokens) = 1.
+ *  Ties break toward more impressions. Unique tokens only — duplicate words
+ *  in a query ("...wordpress on wordpress sued") must not inflate overlap,
+ *  and 60% keeps unrelated "how to ..." queries from cross-matching. */
 function matchKeyword(rows, keyword) {
   const kw = norm(keyword);
   const kwTokens = new Set(kw.split(' ').filter(Boolean));
@@ -165,13 +166,14 @@ function matchKeyword(rows, keyword) {
   for (const r of rows) {
     const q = norm(r.keys && r.keys[0]);
     if (!q) continue;
-    const qTokens = q.split(' ').filter(Boolean);
+    const qTokens = new Set(q.split(' ').filter(Boolean));
     let score = 0;
     if (q === kw) score = 3;
     else if (q.includes(kw)) score = 2;
-    else if (qTokens.length >= 2) {
-      const shared = qTokens.filter(t => kwTokens.has(t)).length;
-      if (shared / kwTokens.size >= 0.5) score = 1;
+    else if (qTokens.size >= 2) {
+      let shared = 0;
+      for (const t of qTokens) if (kwTokens.has(t)) shared++;
+      if (shared / kwTokens.size >= 0.6) score = 1;
     }
     if (!score) continue;
     const total = score * 1000000 + (r.impressions || 0);
