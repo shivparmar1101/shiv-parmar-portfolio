@@ -161,11 +161,16 @@ async function fetchRows(token, dimensions) {
  * happens to be wired up.
  */
 async function fetchBothCombos(token) {
-  const [queryOnly, queryPage] = await Promise.all([
+  const [queryOnly, queryPage, byDate] = await Promise.all([
     fetchRows(token, ['query']).catch(e => { console.warn(`  query-only fetch failed: ${e.message}`); return null; }),
     fetchRows(token, ['query', 'page']).catch(e => { console.warn(`  query+page fetch failed: ${e.message}`); return null; }),
+    // ['date'] is the control: it has no privacy suppression, so if its sum
+    // matches the untotaled total while ['query'] does not, the gap is
+    // Google withholding query data (an "(other)" bucket we can never see)
+    // rather than a bug on our side.
+    fetchRows(token, ['date']).catch(e => { console.warn(`  date fetch failed: ${e.message}`); return null; }),
   ]);
-  return { queryOnly, queryPage };
+  return { queryOnly, queryPage, byDate };
 }
 
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -260,11 +265,20 @@ async function trackKeywords() {
         : null);
       const covQuery = coverage(combos.queryOnly);
       const covQueryPage = coverage(combos.queryPage);
-      console.log(`Coverage: query-only ${sumImp(combos.queryOnly)} imp / ` +
-        `${(combos.queryOnly || []).length} rows = ${covQuery}% | ` +
+      const covDate = coverage(combos.byDate);
+      console.log(`Coverage vs ${windowTotals ? windowTotals.impressions : '?'} imp window total: ` +
+        `date ${sumImp(combos.byDate)} imp / ${(combos.byDate || []).length} rows = ${covDate}% | ` +
+        `query-only ${sumImp(combos.queryOnly)} imp / ${(combos.queryOnly || []).length} rows = ${covQuery}% | ` +
         `query+page ${sumImp(combos.queryPage)} imp / ${(combos.queryPage || []).length} rows = ${covQueryPage}% ` +
-        `(window totals ${windowTotals ? windowTotals.impressions : '?'} imp, ` +
-        `${windowTotals ? windowTotals.clicks : '?'} clicks)`);
+        `(${windowTotals ? windowTotals.clicks : '?'} clicks total)`);
+      if (covDate !== null && covDate < 95) {
+        console.warn('NOTE: even the date dimension misses traffic, so the totals row itself may be ' +
+          'broader than any dimension breakdown (Discover / AI surfaces often report no dimension).');
+      } else if (covDate !== null && covQuery !== null && covQuery < 50) {
+        console.warn('Google exposes only ' + covQuery + '% of impressions at query level - the rest is ' +
+          'an "(other)" bucket the API never returns. Keyword positions are a real but partial sample: ' +
+          'a found position is true, a "not ranked" verdict is NOT proof of zero impressions.');
+      }
       // Keyword positions come from the fullest set; the page map keeps
       // query+page because only that combo knows which URL a query landed on.
       const full = (covQueryPage ?? -1) > (covQuery ?? -1) ? combos.queryPage : combos.queryOnly;
