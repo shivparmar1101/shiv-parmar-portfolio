@@ -224,6 +224,76 @@ const WP_RE = /\b(wordpress|woocommerce|gutenberg|elementor|divi|wp)\b|website b
 // original press") - require an actual WordPress signal for a topic to qualify.
 const WP_TOPIC_RE = /\b(wordpress|woocommerce|wp|elementor|divi)\b|gutenberg\s+(block|editor|theme|plugin|site|website|pattern|template|style)|website builder|\bseo\b|\bhosting\b|\bcms\b/i;
 
+// Core subject of a query: brand words ("wordpress", "woocommerce", "wp") and
+// question scaffolding are dropped, then the longest remaining word is stemmed
+// so "crawlers" / "crawler" collapse. Two GSC queries with the same head term
+// are one topic - without this the plan would schedule "schema markup wordpress"
+// and "how to add schema code in wordpress" as two separate posts in one month.
+function gscHeadTerm(topic) {
+  const stop = new Set([
+    'the', 'a', 'an', 'for', 'of', 'to', 'in', 'on', 'and', 'or', 'how', 'what',
+    'is', 'are', 'with', 'your', 'you', 'wordpress', 'woocommerce', 'wp', 'site',
+    'best', 'guide', 'use', 'using', 'can', 'does', 'do', 'get', 'set', 'new',
+  ]);
+  const stem = w => w.replace(/ies$/, 'y').replace(/(s|es)$/, '').replace(/(ing|ed)$/, '');
+  const words = normalize(topic).split(' ')
+    .filter(w => w.length > 2 && !stop.has(w))
+    .map(stem);
+  if (!words.length) return normalize(topic);
+  // Longest wins (ties keep the earlier, i.e. more topical, word).
+  return words.reduce((a, b) => (b.length > a.length ? b : a));
+}
+
+// 6th source: the site's OWN Search Console data. Queries that already show
+// impressions but rank poorly (position 11+) are proven demand a dedicated,
+// better-targeted post can win - and they come from the same audience that
+// already visits the site. Junk rows (site: scans, AI-eval queries, brand
+// searches) are filtered out, and WP_TOPIC_RE (above) gates this source so
+// off-topic GSC noise never enters the plan.
+function loadGscOpportunities() {
+  const out = [];
+  const junk = /site:|openai_api_key|sk-proj|evaluate the|shiv parmar/i;
+  const seenNorm = new Set();
+  const seenHead = new Set();
+  for (const file of ['gsc-all-queries.json', 'gsc-query-pages.json']) {
+    const p = path.join(ROOT, 'seo-data', file);
+    if (!fs.existsSync(p)) continue;
+    try {
+      const data = JSON.parse(fs.readFileSync(p, 'utf8'));
+      const rows = Array.isArray(data.rows) ? data.rows : [];
+      const ranked = rows
+        .filter(r => r && r.query && (r.impressions || 0) >= 2)
+        .filter(r => !junk.test(r.query))
+        .filter(r => WP_TOPIC_RE.test(r.query))
+        // Gaps first (poor position = a new post can move the needle), then demand.
+        .sort((a, b) => {
+          const gapA = (a.position || 99) >= 11 ? 0 : 1;
+          const gapB = (b.position || 99) >= 11 ? 0 : 1;
+          return gapA - gapB || (b.impressions || 0) - (a.impressions || 0);
+        });
+      for (const r of ranked) {
+        const topic = String(r.query).trim();
+        const norm = normalize(topic);
+        if (!norm || seenNorm.has(norm)) continue;
+        const head = gscHeadTerm(topic);
+        if (seenHead.has(head)) continue;
+        seenNorm.add(norm);
+        seenHead.add(head);
+        out.push({
+          topic,
+          source: 'gsc-opportunity',
+          detail: `own GSC data: ${r.impressions} impressions, position ${r.position}`,
+        });
+        if (out.length >= 15) break;
+      }
+      if (out.length) break; // the fuller dump wins; fall back to the >=5 impressions map
+    } catch (e) {
+      console.warn(`  gsc ${file}: ${e.message}`);
+    }
+  }
+  return out;
+}
+
 async function fetchTrendsDaily() {
   const geos = ['US', 'IN', 'GB'];
   const found = [];
@@ -635,6 +705,7 @@ async function main() {
     fetchAutocomplete(),
   ]);
   const evergreen = evergreenTopics();
+  const gsc = loadGscOpportunities();
 
   const pool = [];
   const seenTopics = new Set();
@@ -646,6 +717,7 @@ async function main() {
       pool.push(item);
     }
   };
+  addAll(gsc);
   addAll(trends);
   addAll(related);
   addAll(news);
@@ -656,12 +728,14 @@ async function main() {
   for (const p of pool) bySource[p.source] = (bySource[p.source] || 0) + 1;
   console.log(`Candidates: ${pool.length} (${Object.entries(bySource).map(([k, v]) => `${k}=${v}`).join(', ')})`);
 
-  // Pick topics: trend sources first, then news, autocomplete and finally the pool.
-  // Cap how many near-identical topics from one source get in, so the month stays varied.
-  const priority = { 'google-trends': 0, 'google-news': 1, autocomplete: 2, evergreen: 3 };
+  // Pick topics: own GSC opportunity data first (proven demand from visitors
+  // who already see the site), then trend sources, news, autocomplete and
+  // finally the pool. Cap how many near-identical topics from one source get
+  // in, so the month stays varied.
+  const priority = { 'gsc-opportunity': 0, 'google-trends': 1, 'google-news': 2, autocomplete: 3, evergreen: 4 };
   // A month built only of headlines would read like an alert feed, so the freshest
   // sources are capped and autocomplete / evergreen topics fill the rest.
-  const CAPS = { 'google-trends': 6, 'google-news': NEWS_STORY_CAP };
+  const CAPS = { 'gsc-opportunity': 10, 'google-trends': 6, 'google-news': NEWS_STORY_CAP };
   const ordered = pool.slice().sort((a, b) => priority[a.source] - priority[b.source]);
 
   const chosen = [];

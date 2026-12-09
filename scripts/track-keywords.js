@@ -152,6 +152,30 @@ async function fetchQueryRows(token) {
 
 const norm = s => String(s || '').toLowerCase().replace(/\s+/g, ' ').trim();
 
+/**
+ * Site totals for the same window, requested with NO dimensions.
+ *
+ * The query+page breakdown and the untotaled site total must agree; when they
+ * do not, the breakdown is silently incomplete (partial data, a suppressed
+ * dimension combination, an API quirk) and every downstream report - keyword
+ * positions, the opportunity source for the title planner - is built on wrong
+ * numbers. GSC has no way to say "this is partial", so we compare instead.
+ */
+async function fetchWindowTotals(token) {
+  const endDate = new Date();
+  const startDate = new Date(Date.now() - LOOKBACK_DAYS * 86400000);
+  const fmt = d => d.toISOString().slice(0, 10);
+  const res = await fetch(SEARCH_ANALYTICS, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json; charset=utf-8' },
+    body: JSON.stringify({ startDate: fmt(startDate), endDate: fmt(endDate), rowLimit: 1 }),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(`searchAnalytics totals HTTP ${res.status} ${JSON.stringify(data).slice(0, 300)}`);
+  const row = (data.rows || [])[0] || {};
+  return { impressions: row.impressions || 0, clicks: row.clicks || 0 };
+}
+
 /** Best matching GSC row for a tracked keyword.
  *  Score: exact query = 3, query contains the full keyword phrase = 2,
  *  unique token overlap >= 60% of the keyword (min 2 query tokens) = 1.
@@ -198,6 +222,7 @@ async function trackKeywords() {
   let rows = null;
   let apiError = null;
   let sa = null;
+  let windowTotals = null; // site totals for the same window (no dimensions)
   try { sa = loadServiceAccount(); } catch (e) { apiError = e.message; }
   if (sa && !apiError) {
     try {
@@ -205,6 +230,22 @@ async function trackKeywords() {
       const token = await getAccessToken(sa);
       rows = await fetchQueryRows(token);
       console.log(`Got ${rows.length} query+page rows.`);
+      // Sanity: the breakdown must account for the window's real totals.
+      try {
+        const totals = await fetchWindowTotals(token);
+        windowTotals = totals;
+        const sum = rows.reduce((s, r) => s + (r.impressions || 0), 0);
+        const share = totals.impressions ? Math.round((sum / totals.impressions) * 100) : 100;
+        console.log(`Breakdown vs totals: ${sum} / ${totals.impressions} impressions (${share}%), ` +
+          `${rows.reduce((s, r) => s + (r.clicks || 0), 0)} / ${totals.clicks} clicks`);
+        if (totals.impressions > 0 && share < 95) {
+          console.warn(`WARNING: the query+page breakdown only covers ${share}% of the window's ` +
+            `${totals.impressions} impressions. Keyword positions and GSC opportunity topics are ` +
+            `incomplete - treat "not ranked" results as unproven, not as absent.`);
+        }
+      } catch (e) {
+        console.warn(`  totals cross-check failed: ${e.message}`);
+      }
     } catch (e) {
       apiError = e.message;
       console.error(`GSC API error: ${e.message}`);
@@ -272,13 +313,31 @@ async function trackKeywords() {
       .sort((a, b) => b.impressions - a.impressions);
     fs.mkdirSync(DATA_DIR, { recursive: true });
     // Full dump: every query the site appeared for — used to eyeball which
-    // real queries map to the tracked keywords.
+    // real queries map to the tracked keywords. `coverage` says how much of
+    // the window's real traffic this breakdown accounts for; consumers (the
+    // title planner's GSC opportunity source) read it so a partial dump is
+    // never mistaken for a complete picture.
+    const coveredImpressions = allQueries.reduce((s, r) => s + (r.impressions || 0), 0);
+    const coverage = windowTotals && windowTotals.impressions
+      ? Math.round((coveredImpressions / windowTotals.impressions) * 1000) / 10
+      : null;
+    const dumpMeta = {
+      generatedAt: new Date().toISOString(),
+      days: LOOKBACK_DAYS,
+      coveragePct: coverage,
+      windowTotals: windowTotals || null,
+    };
     fs.writeFileSync(path.join(DATA_DIR, 'gsc-all-queries.json'),
-      JSON.stringify({ generatedAt: new Date().toISOString(), days: LOOKBACK_DAYS, rows: allQueries }, null, 2));
+      JSON.stringify({ ...dumpMeta, rows: allQueries }, null, 2));
     const qmap = allQueries.filter(r => r.impressions >= 5);
     fs.writeFileSync(path.join(DATA_DIR, 'gsc-query-pages.json'),
-      JSON.stringify({ generatedAt: new Date().toISOString(), days: LOOKBACK_DAYS, rows: qmap }, null, 2));
-    console.log(`Query->page map: ${qmap.length} queries (>=5 impressions) -> seo-data/gsc-query-pages.json`);
+      JSON.stringify({ ...dumpMeta, rows: qmap }, null, 2));
+    console.log(`Query->page map: ${qmap.length} queries (>=5 impressions) -> seo-data/gsc-query-pages.json` +
+      (coverage !== null ? ` [coverage ${coverage}%]` : ''));
+    if (coverage !== null && coverage < 95) {
+      console.warn(`WARNING: query dump covers only ${coverage}% of the ${LOOKBACK_DAYS}-day window. ` +
+        `GSC opportunity topics in the title planner come from a partial view.`);
+    }
   }
 
   // Recommendations: page-1-adjacent keywords worth a CTR/title push, and gap keywords
