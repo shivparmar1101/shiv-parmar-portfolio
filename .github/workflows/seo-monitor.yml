@@ -40,6 +40,14 @@ jobs:
           GSC_SITE_URL: https://shiv-parmar-portfolio.netlify.app/
         run: node scripts/gsc-performance.js --days=${{ github.event.inputs.days || '7' }}
 
+      - name: Track growth goal (1k impressions / 10-15 clicks per day)
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          GSC_SITE_URL: https://shiv-parmar-portfolio.netlify.app/
+          GOAL_IMPRESSIONS: '1000'
+          GOAL_CLICKS: '12.5'
+        run: node scripts/growth-goal.js
+
       - name: Upload report
         if: always()
         uses: actions/upload-artifact@v4
@@ -48,6 +56,7 @@ jobs:
           path: |
             reports/SEO-REPORT.md
             seo-data/gsc-performance.json
+            seo-data/growth-goal.json
           retention-days: 30
           if-no-files-found: ignore
 
@@ -58,7 +67,7 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          git add -f reports/SEO-REPORT.md seo-data/gsc-performance.json
+          git add -f reports/SEO-REPORT.md seo-data/gsc-performance.json seo-data/growth-goal.json
           if git diff --cached --quiet; then
             echo "Report unchanged - nothing to commit"
             exit 0
