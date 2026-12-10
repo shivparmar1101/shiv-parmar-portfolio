@@ -68,8 +68,16 @@ jobs:
           git add rss.xml blog/
           if [ -n "$(git status --porcelain)" ]; then
             git commit -m "SEO: refresh RSS + enhancements + syndication state"
-            git push
-            echo "Committed SEO distribution updates"
+            # other workflows and local pushes race us - rebase and retry
+            for i in 1 2 3 4; do
+              if git push; then
+                echo "Committed SEO distribution updates"
+                break
+              fi
+              if [ "$i" = 4 ]; then echo "push failed after 4 attempts"; exit 1; fi
+              git pull --rebase origin main
+              sleep $((i * 5))
+            done
           else
             echo "No changes"
           fi
