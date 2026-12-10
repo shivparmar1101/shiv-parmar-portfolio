@@ -8,3 +8,20 @@
 /category/ /category 301!
 /contact  /contact.html  200
 /projects /projects.html 200
+
+# Consolidate .html duplicates onto the canonical extensionless URL.
+# Google last crawled 3 posts in Aug 2026 while they still declared a .html
+# canonical, so it treats the extensionless sitemap URL as "alternate page".
+# 606 internal links are already extensionless, so nothing internal redirects.
+# The rules above (extensionless -> .html) are 200 rewrites, not redirects,
+# so /about.html -> /about -> serves content: no loop.
+/blog/*.html  /blog/:splat  301
+/about.html     /about      301
+/services.html  /services   301
+/work.html      /work       301
+/skills.html    /skills     301
+/experience.html /experience 301
+/blog.html      /blog       301
+/category.html  /category   301
+/contact.html   /contact    301
+/projects.html  /projects   301
