@@ -13,13 +13,10 @@
 # Google last crawled 3 posts in Aug 2026 while they still declared a .html
 # canonical, so it treats the extensionless sitemap URL as "alternate page".
 # 606 internal links are already extensionless, so nothing internal redirects.
+# NOTE: Netlify does NOT match a literal suffix after a splat (/blog/*.html
+# never fires), but it DOES match a placeholder + suffix (/blog/:page.html).
 # The trailing "!" is required: blog/x.html exists as a real file, and Netlify
 # serves the file over an unforced redirect (shadowing).
 # Only blog posts get this rule - the top-level pages have a reverse rewrite
 # (/about -> /about.html 200), so forcing those could loop.
-/blog/*.html  /blog/:splat  301!
-
-# --- TEMP CANARY TESTS (remove after verification) ---
-/canary-simple   /about  301!
-/x1/*.html       /about  301!
-/x2/:page.html   /about  301!
+/blog/:page.html  /blog/:page  301!
