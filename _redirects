@@ -18,3 +18,8 @@
 # Only blog posts get this rule - the top-level pages have a reverse rewrite
 # (/about -> /about.html 200), so forcing those could loop.
 /blog/*.html  /blog/:splat  301!
+
+# --- TEMP CANARY TESTS (remove after verification) ---
+/canary-simple   /about  301!
+/x1/*.html       /about  301!
+/x2/:page.html   /about  301!
