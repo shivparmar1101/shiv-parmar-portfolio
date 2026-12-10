@@ -24,7 +24,8 @@ concurrency:
 jobs:
   distribute:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Dev.to's post rate limit (2 per 5 min) makes a 3-post run sleep ~10 min
+    timeout-minutes: 35
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -61,7 +62,7 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           # syndicated.json only exists after first successful Dev.to run
-          [ -f seo-data/syndicated.json ] && git add seo-data/syndicated.json
+          [ -f seo-data/syndicated.json ] && git add -f seo-data/syndicated.json
           git add rss.xml blog/
           if [ -n "$(git status --porcelain)" ]; then
             git commit -m "SEO: refresh RSS + enhancements + syndication state"

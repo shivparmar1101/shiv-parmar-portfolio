@@ -127,13 +127,21 @@ function postToDevto(key, article) {
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 
+// Dev.to throttles hard: two posts per ~5-minute window, answered with a
+// 429 "try again in 300 seconds". Wait out a full window and retry once;
+// if it still refuses, leave the post for the next daily run.
+const RATE_WAIT = 310000;
+
 async function postWithRetry(key, article) {
   let r = await postToDevto(key, article);
-  // 429 = rate limit (new accounts are throttled hard), 422 = title used in the
-  // last 5 minutes. Both are transient: wait once and try again.
-  if (r.status === 429 || (r.status === 422 && /already been used|rate/i.test(r.body || ''))) {
-    console.log(`    retry after ${r.status} (${(r.body || '').slice(0, 60)})`);
-    await sleep(45000);
+  if (r.status === 429) {
+    console.log(`    rate limited - waiting ${RATE_WAIT / 1000}s`);
+    await sleep(RATE_WAIT);
+    r = await postToDevto(key, article);
+    if (r.status === 429) return { ...r, giveUp: true };
+  } else if (r.status === 422 && /already been used/i.test(r.body || '')) {
+    // Same title posted in the last 5 minutes (leftover from an earlier run).
+    await sleep(60000);
     r = await postToDevto(key, article);
   }
   return r;
@@ -190,7 +198,10 @@ async function main() {
       if (!state.devto.includes(slug)) state.devto.push(slug);
       state.lastRun = new Date().toISOString();
       saveState(state);
-      await sleep(8000); // stay under Dev.to's per-account post rate limit
+      await sleep(RATE_WAIT); // keep inside Dev.to's rolling post window
+    } else if (r.giveUp) {
+      console.log('    still rate limited - remaining posts left for the next run');
+      break;
     }
   }
   if (!DRY) console.log(`Syndicated set size: ${(loadState().devto || []).length}`);
