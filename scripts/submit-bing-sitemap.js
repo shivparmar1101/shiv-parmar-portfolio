@@ -20,12 +20,19 @@ const SITE_URL = (process.env.BING_SITE_URL || process.env.GSC_SITE_URL || 'http
 const SITEMAP_URL = SITE_URL + 'sitemap.xml';
 const DRY = process.argv.includes('--dry-run');
 
+/**
+ * Bing retired the SubmitSitemap / GetSitemaps JSON routes (HTTP 404 as of
+ * 2026-12, alongside the SOAP/POX retirement). The supported path is now
+ * SubmitUrlBatch: hand Bing the sitemap URL and it fetches + parses it,
+ * discovering every URL inside. Quota is 10 URLs/day per domain, so we spend
+ * exactly 1 (the sitemap itself).
+ */
 function submitSitemap(apiKey) {
-  const payload = JSON.stringify({ siteUrl: SITE_URL, sitemapUrl: SITEMAP_URL });
+  const payload = JSON.stringify({ siteUrl: SITE_URL, urlList: [SITEMAP_URL] });
   return new Promise(resolve => {
     const options = {
       hostname: 'ssl.bing.com',
-      path: '/webmaster/api.svc/json/SubmitSitemap?apikey=' + encodeURIComponent(apiKey),
+      path: '/webmaster/api.svc/json/SubmitUrlBatch?apikey=' + encodeURIComponent(apiKey),
       method: 'POST',
       headers: {
         'Content-Type': 'application/json; charset=utf-8',
@@ -63,7 +70,7 @@ async function main() {
     console.log('SUCCESS: sitemap submitted to Bing');
     process.exit(0);
   }
-  console.log('WARN: Bing did not return success (check API key + site verified in Bing Webmaster)');
+  console.log('WARN: Bing did not accept the batch (quota exhausted, or site not verified)');
   process.exit(0); // don't fail the build for a third-party API hiccup
 }
 

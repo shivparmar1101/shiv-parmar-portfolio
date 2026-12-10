@@ -125,6 +125,20 @@ function postToDevto(key, article) {
   });
 }
 
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+async function postWithRetry(key, article) {
+  let r = await postToDevto(key, article);
+  // 429 = rate limit (new accounts are throttled hard), 422 = title used in the
+  // last 5 minutes. Both are transient: wait once and try again.
+  if (r.status === 429 || (r.status === 422 && /already been used|rate/i.test(r.body || ''))) {
+    console.log(`    retry after ${r.status} (${(r.body || '').slice(0, 60)})`);
+    await sleep(45000);
+    r = await postToDevto(key, article);
+  }
+  return r;
+}
+
 function getPending() {
   const state = loadState();
   const done = new Set(state.devto || []);
@@ -170,12 +184,13 @@ async function main() {
       console.log(`DRY: would post "${title}" (${body.length} chars, tags: ${article.tags.join(',')})`);
       continue;
     }
-    const r = await postToDevto(key.trim(), article);
+    const r = await postWithRetry(key.trim(), article);
     console.log(`  ${slug}: HTTP ${r.status} ${r.url || r.body}`);
     if (r.status === 201 || r.status === 200) {
       if (!state.devto.includes(slug)) state.devto.push(slug);
       state.lastRun = new Date().toISOString();
       saveState(state);
+      await sleep(8000); // stay under Dev.to's per-account post rate limit
     }
   }
   if (!DRY) console.log(`Syndicated set size: ${(loadState().devto || []).length}`);
