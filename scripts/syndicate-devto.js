@@ -102,6 +102,9 @@ function postToDevto(key, article) {
       headers: {
         'Content-Type': 'application/json',
         'api-key': key,
+        // Fastly/Varnish in front of dev.to returns an empty 403 to requests
+        // with no User-Agent. Without this the syndicator "works" but posts nothing.
+        'User-Agent': 'shiv-parmar-portfolio-syndicator',
         'Content-Length': Buffer.byteLength(payload)
       },
       timeout: 30000
