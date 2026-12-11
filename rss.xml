@@ -6,10 +6,18 @@
     <atom:link href="https://shiv-parmar-portfolio.netlify.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on WordPress, WooCommerce, plugin development and performance optimization by Shiv Parmar, professional WordPress developer.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:05:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:48:05 GMT</lastBuildDate>
     <generator>Shiv Parmar RSS Generator</generator>
     <item>
-      <title>Using Theme Generators to Scaffold Custom WP Themes | Shiv Parmar</title>
+      <title>Architecting Modern Full Site Editing WordPress | Shiv Parmar</title>
+      <link>https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes</link>
+      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Elevate your WordPress theme development skills. Discover how to architect fast, scalable Full Site Editing (FSE) themes using modern, block-based best practices.</description>
+      <category>wordpress theme development</category>
+    </item>
+    <item>
+      <title>Using Theme Generators to Scaffold Custom WP | Shiv Parmar</title>
       <link>https://shiv-parmar-portfolio.netlify.app/blog/using-theme-generators-to-scaffold-custom-wp-themes</link>
       <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/using-theme-generators-to-scaffold-custom-wp-themes</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -399,14 +407,6 @@
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <description>Optimize your site for AI search with this step-by-step guide to implementing FAQ schema in WordPress. Win rich snippets and boost visibility today.</description>
       <category>FAQ schema</category>
-    </item>
-    <item>
-      <title>Answer Engine Optimization: AEO Guide 2026 | Shiv Parmar</title>
-      <link>https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide</link>
-      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Master Answer Engine Optimization in 2026: proven AEO strategies to optimize your content, win AI search answers and drive high-intent traffic to your site.</description>
-      <category>AEO</category>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Architecting Modern Full Site Editing WordPress | Shiv Parmar</title>
+<meta name="description" content="Elevate your WordPress theme development skills. Discover how to architect fast, scalable Full Site Editing (FSE) themes using modern, block-based best practices.">
+<meta name="keywords" content="wordpress theme development, WordPress, WordPress guide">
+<meta name="author" content="Shiv Parmar">
+<meta name="google-site-verification" content="3bq_-xDevPWEZSADvcEB-ykrDgizyDWLNgEPQA1pOrc" />
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Architecting Modern Full Site Editing WordPress Themes">
+<meta property="og:description" content="Elevate your WordPress theme development skills. Discover how to architect fast, scalable Full Site Editing (FSE) themes using modern, block-based best practices.">
+<meta property="og:url" content="https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes">
+<meta property="og:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/architecting-modern-full-site-editing-wordpress-themes-hero.svg">
+<meta property="og:image:alt" content="Architecting Modern Full Site Editing WordPress Themes - WordPress development guide by Shiv Parmar">
+<meta property="og:site_name" content="Shiv Parmar - WordPress Developer Portfolio">
+<meta property="og:locale" content="en_US">
+<meta property="article:author" content="https://www.linkedin.com/in/shiv-parmar/">
+<meta property="article:published_time" content="2026-12-11">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Architecting Modern Full Site Editing WordPress Themes">
+<meta name="twitter:description" content="Elevate your WordPress theme development skills. Discover how to architect fast, scalable Full Site Editing (FSE) themes using modern, block-based best practices.">
+<meta name="twitter:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/architecting-modern-full-site-editing-wordpress-themes-hero.svg">
+<meta name="twitter:image:alt" content="Architecting Modern Full Site Editing WordPress Themes - WordPress development guide by Shiv Parmar">
+<meta name="twitter:creator" content="@shivparmar1101">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Architecting Modern Full Site Editing WordPress Themes",
+  "description": "Elevate your WordPress theme development skills. Discover how to architect fast, scalable Full Site Editing (FSE) themes using modern, block-based best practices.",
+  "author": { "@type": "Person", "name": "Shiv Parmar", "url": "https://www.linkedin.com/in/shiv-parmar/" },
+  "publisher": { "@type": "Organization", "name": "Shiv Parmar - WordPress Developer", "url": "https://shiv-parmar-portfolio.netlify.app/" },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/blog/architecting-modern-full-site-editing-wordpress-themes-hero.svg",
+  "mainEntityOfPage": "https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes"
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=43f486a0">
+<link rel="stylesheet" href="../liquid-glass.css?v=3d312df0">
+<style>
+article{padding:0}
+.breadcrumb{font-size:13px;color:var(--text-muted);margin-bottom:16px;font-family:var(--font-mono)}
+.breadcrumb a{color:var(--accent);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb span{margin:0 6px;opacity:0.5}
+.date{font-family:var(--font-mono);font-size:13px;color:var(--text-muted);margin-bottom:12px}
+h1{font-family:var(--font-primary);font-size:clamp(28px,4vw,40px);font-weight:800;line-height:1.2;margin-bottom:24px;color:var(--text-primary)}
+.toc{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:24px;margin:0 0 32px}
+.toc h3{font-size:16px;font-weight:700;margin:0 0 12px;color:var(--text-primary)}
+.toc ul{list-style:none;padding:0;margin:0}
+.toc li{margin-bottom:8px}
+.toc a{font-size:14px;color:var(--text-secondary);text-decoration:none;font-family:var(--font-primary)}
+.toc a:hover{color:var(--accent)}
+.content{font-size:16px;color:var(--text-primary);font-family:var(--font-primary)}
+.content h2{font-size:22px;font-weight:700;margin:40px 0 16px;color:var(--text-primary)}
+.content h3{font-size:18px;font-weight:600;margin:32px 0 12px;color:var(--text-primary)}
+.content p{margin-bottom:16px;color:var(--text-secondary)}
+.content ul,.content ol{margin:0 0 16px 24px;color:var(--text-secondary)}
+.content li{margin-bottom:8px}
+.content code{font-family:var(--font-mono);background:var(--bg-glass-strong);padding:2px 8px;border-radius:6px;font-size:14px}
+.content pre{background:#0d0d0d;color:#c7d2fe;padding:20px;border-radius:var(--radius-lg);overflow-x:auto;margin:0 0 24px;font-size:14px;line-height:1.6;border:1px solid var(--border-glass)}
+.content pre code{background:none;padding:0;color:inherit}
+.content blockquote{border-left:4px solid var(--accent);padding:10px 0 10px 15px;margin:20px 0;font-style:italic;color:var(--text-primary);background:var(--accent-glow-soft);border-radius:0px 15px 15px 0}
+.content table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass)}
+.content thead th{background:var(--bg-glass-strong);padding:12px 15px;text-align:left;color:var(--text-primary);font-weight:700;border:1px solid var(--border-glass);border-bottom:2px solid var(--accent)}
+.content th,.content td{padding:12px 15px;border:1px solid var(--border-glass)}
+.content th{background:var(--bg-glass-strong);color:var(--text-primary);font-weight:700}
+.content td{color:var(--text-secondary)}
+.content tbody tr:nth-child(even){background:var(--bg-glass)}
+.content tbody tr:hover{background:var(--bg-glass-hover)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px;padding:24px 0;border-top:1px solid var(--border-glass)}
+.tag{font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--accent-glow-soft);color:var(--accent)}
+.author-box{display:flex;gap:20px;align-items:flex-start;padding:24px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);margin-top:32px}
+.author-box img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);flex-shrink:0}
+.author-box .author-info h4{font-size:16px;font-weight:700;margin:0 0 4px;color:var(--text-primary)}
+.author-box .author-info p{font-size:14px;color:var(--text-secondary);margin:0 0 8px}
+.author-social{display:flex;gap:12px;flex-wrap:wrap}
+.author-social a{font-size:13px;color:var(--accent);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.author-social a:hover{text-decoration:underline}
+.hero-img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--radius-lg);margin-top:20px;margin-bottom:32px;border:1px solid var(--border-glass)}
+.related-blogs{margin-top:40px;padding-top:32px;border-top:1px solid var(--border-glass)}
+.related-blogs h3{font-size:20px;font-weight:700;margin:0 0 20px;color:var(--text-primary)}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.related-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:20px;transition:all 0.3s}
+.related-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.related-card .date{font-size:12px;margin-bottom:8px}
+.related-card h4{font-size:15px;font-weight:600;margin:0;line-height:1.4}
+.related-card h4 a{color:var(--text-primary);text-decoration:none}
+.related-card h4 a:hover{color:var(--accent)}
+.cta-section{padding:80px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.form-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-xl);padding:32px}
+.form-card h3{font-size:24px;font-weight:800;margin:0 0 24px;color:var(--text-primary)}
+.form-row{margin-bottom:16px}
+.form-row label{display:block;font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:6px}
+.form-row input,.form-row select,.form-row textarea{width:100%;padding:12px 16px;background:var(--bg-glass-strong);border:1px solid var(--border-glass);border-radius:var(--radius-md);color:var(--text-primary);font-size:14px;font-family:var(--font-primary)}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--accent)}
+.form-row textarea{resize:vertical;min-height:100px}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;border:none;cursor:pointer;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.4)}
+.form-note{font-size:12px;color:var(--text-muted);margin-top:12px;text-align:center}
+.contact-info{display:flex;flex-direction:column;gap:16px}
+.contact-card{display:flex;gap:16px;align-items:center;padding:20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);transition:all 0.3s}
+.contact-card:hover{border-color:var(--accent)}
+.contact-icon{width:48px;height:48px;flex-shrink:0;color:var(--accent)}
+.contact-svg{width:100%;height:100%}
+.contact-card strong{display:block;font-size:14px;color:var(--text-primary);margin-bottom:4px}
+.contact-card a,.contact-card span{font-size:13px;color:var(--text-secondary);text-decoration:none;word-break:break-all}
+.contact-card a:hover{color:var(--accent)}
+@media(max-width:640px){article{padding:0}h1{font-size:24px}.author-box{flex-direction:column;align-items:center;text-align:center}.contact-grid{grid-template-columns:1fr}.related-grid{grid-template-columns:1fr}}
+</style>
+  <!-- AUTO_PERSON_SCHEMA -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shiv Parmar",
+  "url": "https://shiv-parmar-portfolio.netlify.app/",
+  "jobTitle": "WordPress Developer",
+  "email": "mailto:parmarshiv1101@gmail.com",
+  "telephone": "+91-73594-11663",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/shiv-parmar-wordpress-developer.jpg",
+  "sameAs": [
+    "https://www.linkedin.com/in/shiv-parmar/",
+    "https://github.com/shivparmar1101",
+    "https://twitter.com/shivparmar1101"
+  ],
+  "knowsAbout": [
+    "WordPress",
+    "WooCommerce",
+    "PHP",
+    "JavaScript",
+    "WordPress Performance",
+    "WordPress Security"
+  ],
+  "description": "WordPress developer with 4+ years of experience building custom themes, WooCommerce stores, plugins and REST API integrations. Available worldwide."
+}
+  </script>
+  <link rel="alternate" type="application/rss+xml" title="Shiv Parmar - WordPress Blog RSS" href="/rss.xml">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+/* table-normalize */
+.content table,table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass,rgba(255,255,255,.1));font-family:var(--font-primary)}
+.content thead th,table thead th{background:var(--bg-glass-strong,rgba(255,255,255,.08));padding:12px 15px;color:var(--text-primary,#f0f0f5);font-weight:700;border:1px solid var(--border-glass,rgba(255,255,255,.1));border-bottom:2px solid var(--accent,#c9a84c)}
+.content th,.content td,table th,table td{padding:12px 15px;border:1px solid var(--border-glass,rgba(255,255,255,.1))}
+.content th,table th{color:var(--text-primary,#f0f0f5);font-weight:700;background:var(--bg-glass-strong,rgba(255,255,255,.08))}
+.content td,table td{color:var(--text-secondary,#a0a3b5)}
+.content tbody tr:nth-child(even),table tbody tr:nth-child(even){background:var(--bg-glass,rgba(255,255,255,.03))}
+.content tbody tr:hover,table tbody tr:hover{background:var(--bg-glass-hover,rgba(255,255,255,.06))}
+</style>
+</head>
+<body>
+<div class="liquid-glass-bg" aria-hidden="true">
+<div class="liquid-blob liquid-blob-1"></div><div class="liquid-blob liquid-blob-2"></div>
+<div class="liquid-blob liquid-blob-3"></div><div class="liquid-blob liquid-blob-4"></div>
+</div>
+<div id="particle-hero" class="particle-canvas-fullpage"></div>
+<div id="site-header">
+<noscript>
+<header><div class="container nav"><a class="logo" href="../">shiv<span class="dot">.</span>parmar</a><nav class="nav-links"><a href="../about">About</a><a href="../services">Services</a><a href="../work">Work</a><a href="../skills">Skills</a><a href="../experience">Experience</a><a href="../blog" class="active">Blog</a><a href="../contact">Contact</a></nav><div class="nav-right"><a class="nav-cta" href="../contact">Hire Me</a></div></div></header>
+</noscript>
+</div>
+<article><div class="container">
+<img decoding="async" loading="eager" fetchpriority="high" src="../images/blog/architecting-modern-full-site-editing-wordpress-themes-hero.svg" alt="Architecting Modern Full Site Editing WordPress Themes - WordPress development guide by Shiv Parmar" class="hero-img">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../">Home</a><span>/</span><a href="../blog">Blog</a><span>/</span>Architecting Modern Full Site Editing WordPress Themes
+</nav>
+<div class="date">2026-12-11 &middot; 13 min read</div>
+<h1>Architecting Modern Full Site Editing WordPress Themes</h1>
+<div class="toc" id="toc">
+<h3>Table of Contents</h3>
+<ul id="tocList">
+<li><a href="#section-0" title="What is Full Site Editing (FSE) in Modern WordPress Theme Development?">What is Full Site Editing (FSE) in Modern WordPress Theme Development?</a></li>
+<li><a href="#section-1" title="Why Modern Block Theme Architecture Matters in 2026">Why Modern Block Theme Architecture Matters in 2026</a></li>
+<li><a href="#section-2" title="Step-by-Step Guide: Architecting an Enterprise-Grade FSE Theme">Step-by-Step Guide: Architecting an Enterprise-Grade FSE Theme</a></li>
+<li><a href="#section-3" title="Best Practices for Engineering Scalable FSE Themes">Best Practices for Engineering Scalable FSE Themes</a></li>
+<li><a href="#section-4" title="Common Mistakes to Avoid in Modern WordPress Theme Development">Common Mistakes to Avoid in Modern WordPress Theme Development</a></li>
+<li><a href="#section-5" title="Conclusion">Conclusion</a></li>
+</ul>
+</div>
+<div class="content">
+
+<!-- AUTO_INTERNAL_LINKS -->
+<div class="related-inline" style="margin:0 0 28px;padding:16px 20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-left:3px solid var(--accent);border-radius:var(--radius-md)">
+  <p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)">Related reading</p>
+  <nav class="related-inline-links" aria-label="Related posts" style="display:flex;flex-direction:column;gap:6px">
+      <a href="../blog/how-to-become-a-modern-wordpress-developer" title="How to Become a Modern WordPress Developer">How to Become a Modern WordPress Developer</a>
+      <a href="../blog/auditing-and-customizing-free-wordpress-themes-safely" title="Auditing and Customizing Free WordPress Themes">Auditing and Customizing Free WordPress Themes</a>
+      <a href="../blog/essential-wordpress-plugin-architecture-and-best-practices" title="WordPress Plugin Architecture Best Practices">WordPress Plugin Architecture Best Practices</a>
+      <a href="../blog/how-theme-detectors-analyze-wordpress-site-styling" title="How Theme Detectors Analyze WordPress Site">How Theme Detectors Analyze WordPress Site</a>
+  </nav>
+</div>
+<p>For more than a decade, traditional <strong>wordpress theme development</strong> relied on a familiar, rigid paradigm: an assortment of PHP template files, an expansive <code>functions.php</code> script, and custom template tags stitched together to render dynamic markup. Developers spent countless hours wrapping custom queries in PHP loops, enqueueing sprawling stylesheets, and building brittle theme-options panels to give site managers a semblance of design control. That architecture, while pioneering in its era, created an unsustainable divide between what developers wrote and what content creators experienced in the administrative dashboard.</p>
+
+<p>The maturation of Full Site Editing (FSE) has fundamentally rewritten the rules of the platform. By transitioning from imperative PHP templating to a declarative, block-based architecture powered by JSON configuration and semantic HTML markup, modern WordPress themes operate more like modern design systems than legacy software skins. Instead of fighting against the core editor or relying on heavy third-party page builders, developers can now deliver lightweight, lightning-fast, and deeply integrated digital experiences directly within native core mechanics.</p>
+
+<p>Whether you are refactoring enterprise client sites or building a bespoke product for the commercial market, mastering block theme architecture is no longer optional—it is the modern standard. This comprehensive <strong>WordPress guide</strong> covers the mental models, architectural standards, structural decisions, and technical implementations required to engineer scalable, high-performance Full Site Editing themes.</p>
+
+<h2 id="section-0">What is Full Site Editing (FSE) in Modern WordPress Theme Development?</h2>
+
+<p>Full Site Editing represents a complete structural overhaul of how a theme interfaces with WordPress. In a classic theme, the template hierarchy utilizes PHP files (such as <code>header.php</code>, <code>single.php</code>, and <code>footer.php</code>) to output raw HTML and dynamic content via server-side execution. In contrast, an FSE theme—formally referred to as a <em>Block Theme</em>—constructs layout, typography, color palettes, and component structures entirely out of modular blocks.</p>
+
+<p>At the center of this architecture is <code>theme.json</code>, a centralized configuration file that acts as the single source of truth for the entire design system. Through <code>theme.json</code>, developers declare global CSS variables, enable or restrict editor features, specify spacing scales, enforce fluid typography, and assign default styles to specific core blocks. Templates and template parts are no longer PHP scripts; they are flat HTML files containing block-grammar markup (HTML comments storing block attributes and metadata).</p>
+
+<p>This architectural shift shifts server overhead from dynamic rendering to structured parsing. The server processes block markup natively, handles asset loading conditionally based on which blocks actually exist on a given page, and generates a unified, optimized CSS stylesheet directly from design tokens.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Architectural Dimension</th>
+      <th>Classic PHP Themes</th>
+      <th>Modern FSE Block Themes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Primary Configuration</td>
+      <td><code>functions.php</code>, Customizer API</td>
+      <td><code>theme.json</code> (Declarative Schema)</td>
+    </tr>
+    <tr>
+      <td>Template File Format</td>
+      <td>PHP (<code>index.php</code>, <code>page.php</code>)</td>
+      <td>HTML Block Grammar (<code>index.html</code>)</td>
+    </tr>
+    <tr>
+      <td>Styling Mechanism</td>
+      <td>Monolithic CSS stylesheets</td>
+      <td>Engine-generated CSS custom properties</td>
+    </tr>
+    <tr>
+      <td>Asset Enqueueing</td>
+      <td>Manual <code>wp_enqueue_scripts</code> hooks</td>
+      <td>Per-block conditional loading by core</td>
+    </tr>
+    <tr>
+      <td>User Customization</td>
+      <td>Options panels, Customizer, widgets</td>
+      <td>Native Site Editor, Block Patterns, Styles</td>
+    </tr>
+    <tr>
+      <td>Layout Assembly</td>
+      <td>Hardcoded PHP structural tags</td>
+      <td>Template Parts, Patterns, Layout blocks</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="section-1">Why Modern Block Theme Architecture Matters in 2026</h2>
+
+<p>The web development ecosystem in 2026 demands relentless optimization, rock-solid accessibility, and effortless maintainability. The historical trade-off in <strong>WordPress</strong> was clear: ease of authoring typically came at the expense of front-end performance, while high-performance builds required complex, decoupled headless setups. Modern Full Site Editing eliminates this false dichotomy.</p>
+
+<p>First, block themes deliver unprecedented front-end performance out of the box. Because core parses individual blocks within templates, WordPress only enqueues the CSS and JavaScript required for the specific blocks present in the rendered document. This native code-splitting slashes total page weight, eliminates unused CSS, and helps sites consistently achieve near-perfect Core Web Vitals scores without aggressive, fragile caching layers.</p>
+
+<p>Second, FSE solves design token governance. In complex team environments, maintaining strict brand consistency has traditionally been fraught with difficulty. With modern block architecture, developers use <code>theme.json</code> to establish precise design boundaries: locking down color palettes, defining restricted font pairings, and restricting spacing increments. Designers and developers maintain complete control over the systemic foundation, while non-technical site managers gain the freedom to rearrange templates and author content without breaking brand integrity.</p>
+
+<p>Finally, investing in modern block architecture drastically reduces technical debt. The era of piling monolithic shortcode plugins, complex page builders, and nested child-theme overrides onto an installation is unsustainable. By aligning with core web standards and native WordPress APIs, themes built with block architecture are forward-compatible, resilient against major platform updates, and significantly cheaper to maintain over multi-year lifecycles.</p>
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Expert Help Available<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(20px,3vw,28px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Need Help Implementing This on Your WordPress Site?</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">I help businesses implement wordpress theme development with clean code and best practices. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Help%20Request" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress help">Schedule a Meeting <span>&rarr;</span></a>
+</div>
+
+
+<h2 id="section-2">Step-by-Step Guide: Architecting an Enterprise-Grade FSE Theme</h2>
+
+<p>Building an FSE theme requires an intentional, step-by-step methodology. Rather than scaffolding dozens of PHP files, modern <strong>wordpress theme development</strong> focuses on clean directory structure, strict JSON schemas, semantic template markup, and modular block pattern assembly.</p>
+
+<h3>Step 1: Establishing the Minimalist File Structure</h3>
+
+<p>A pure block theme can run on remarkably few files. Unlike classic themes that require complex template hierarchies, a block theme demands only a handful of essential components to register with the core engine.</p>
+
+<p>The standard modern file structure is organized as follows:</p>
+
+<pre><code>my-modern-theme/
+├── assets/
+│   ├── fonts/
+│   └── images/
+├── parts/
+│   ├── header.html
+│   └── footer.html
+├── patterns/
+│   ├── hero-banner.php
+│   └── query-grid.php
+├── templates/
+│   ├── 404.html
+│   ├── archive.html
+│   ├── index.html
+│   ├── page.html
+│   └── single.html
+├── functions.php
+├── style.css
+└── theme.json
+</code></pre>
+
+<p>The <code>style.css</code> file no longer needs thousands of lines of layout rules. Instead, it serves primarily as the metadata manifest for the theme:</p>
+
+<pre><code>/*
+Theme Name: Lumina Enterprise
+Theme URI: https://example.com/lumina
+Author: Modern Architecture Lab
+Author URI: https://example.com
+Description: A modern, high-performance Full Site Editing theme built for enterprise scale.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.7
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: lumina-enterprise
+*/
+</code></pre>
+
+<p>Notice that <code>index.php</code> is conspicuously absent. In a pure block theme, the presence of <code>templates/index.html</code> informs WordPress that the theme relies completely on the block engine, bypassing the classic PHP template loader entirely.</p>
+
+<h3>Step 2: Mastering the theme.json Schema and Design Tokens</h3>
+
+<p>The <code>theme.json</code> file is the nervous system of an FSE build. It defines the global configuration, CSS custom property generation, editor behavior, and block-level styles. Using schema validation is critical for auto-completion, linting, and preventing catastrophic syntax errors.</p>
+
+<p>The configuration file is divided into three primary keys: <code>$schema</code>, <code>settings</code>, and <code>styles</code>. Here is an architectural blueprint utilizing the latest version schema:</p>
+
+<pre><code>{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "840px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "custom": false,
+      "customDuotone": false,
+      "palette": [
+        {
+          "slug": "base",
+          "color": "#FFFFFF",
+          "name": "Base Background"
+        },
+        {
+          "slug": "contrast",
+          "color": "#111827",
+          "name": "Contrast Dark"
+        },
+        {
+          "slug": "primary",
+          "color": "#2563EB",
+          "name": "Primary Accent"
+        },
+        {
+          "slug": "secondary",
+          "color": "#475569",
+          "name": "Secondary Neutral"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif",
+          "name": "System UI",
+          "slug": "system"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "sm",
+          "size": "0.875rem",
+          "name": "Small"
+        },
+        {
+          "slug": "md",
+          "size": "1rem",
+          "name": "Medium"
+        },
+        {
+          "slug": "lg",
+          "size": "clamp(1.25rem, 2vw + 1rem, 1.75rem)",
+          "name": "Large"
+        },
+        {
+          "slug": "xl",
+          "size": "clamp(2rem, 4vw + 1rem, 3.25rem)",
+          "name": "Extra Large"
+        }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "em", "rem", "%", "vh", "vw"],
+      "spacingScale": {
+        "operator": "*",
+        "increment": 1.5,
+        "steps": 6,
+        "mediumStep": 1.5,
+        "unit": "rem"
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--base)",
+      "text": "var(--wp--preset--color--contrast)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--system)",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--primary)"
+        },
+        ":hover": {
+          "typography": {
+            "textDecoration": "underline"
+          }
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontWeight": "700",
+          "lineHeight": "1.2"
+        }
+      }
+    },
+    "blocks": {
+      "core/button": {
+        "border": {
+          "radius": "4px"
+        },
+        "typography": {
+          "fontWeight": "600"
+        }
+      }
+    }
+  }
+}
+</code></pre>
+
+<p>By defining <code>"appearanceTools": true</code>, you activate essential UI controls in the editor interface (such as borders, margins, padding, and line heights) without manually declaring each feature. Setting <code>"useRootPaddingAwareAlignments": true</code> ensures that full-width blocks extend gracefully to the edge of the viewport while regular content preserves defined internal gutter spacing.</p>
+
+<h3>Step 3: Constructing Semantic Templates and Template Parts</h3>
+
+<p>Templates within modern <strong>WordPress</strong> themes are pure block-markup files housed in the <code>/templates</code> and <code>/parts</code> folders. These files use native HTML syntax interwoven with block delimiter comments containing JSON metadata.</p>
+
+<p>Consider the architecture of a production-ready single post template (<code>templates/single.html</code>):</p>
+
+<pre><code><!-- wp:template-part {"slug":"header","tagName":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+  <!-- wp:group {"tagName":"article","layout":{"type":"default"}} -->
+  <article class="wp-block-group">
+    <!-- wp:post-title {"level":1,"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|40"}}}} /-->
+
+    <!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap"},"style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} -->
+    <div class="wp-block-group">
+      <!-- wp:post-author {"showAvatar":true,"avatarSize":48} /-->
+      <!-- wp:post-date /-->
+      <!-- wp:post-terms {"term":"category"} /-->
+    </div>
+    <!-- /wp:group -->
+
+    <!-- wp:post-featured-image {"aspectRatio":"16/9","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|50"}}}} /-->
+
+    <!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+
+    <!-- wp:post-terms {"term":"post_tag","separator":", "} /-->
+  </article>
+  <!-- /wp:group -->
+
+  <!-- wp:comments {"style":{"spacing":{"margin":{"top":"var:preset|spacing|60"}}}} -->
+  <div class="wp-block-comments">
+    <!-- wp:comments-title /-->
+    <!-- wp:comment-template -->
+      <!-- wp:comment-author-name /-->
+      <!-- wp:comment-date /-->
+      <!-- wp:comment-content /-->
+      <!-- wp:comment-reply-link /-->
+    <!-- /wp:comment-template -->
+    <!-- wp:comments-pagination /-->
+    <!-- wp:post-comments-form /-->
+  </div>
+  <!-- /wp:comments -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","area":"footer"} /-->
+</code></pre>
+
+<p>In this structure, notice the semantic parameters: <code>{"tagName":"main"}</code> instructs the core engine to render a valid <code>&lt;main&gt;</code> element rather than a generic <code>&lt;div&gt;</code>. The layout parameters automatically map to the boundaries declared in <code>theme.json</code>, avoiding the necessity of manual layout wrapper classes.</p>
+
+<h3>Step 4: Engineering Modular Layouts via Block Patterns</h3>
+
+<p>While templates define broad layout contracts, block patterns are the engine of modular page construction. Rather than forcing clients to build complex multi-column sections from scratch, themes should supply robust, production-tested block patterns.</p>
+
+<p>In modern themes, patterns live in the <code>/patterns</code> directory. If they contain dynamic PHP logic or localized strings, declare them as PHP files with pattern header metadata. Here is an example of an accessible, production-ready call-to-action pattern (<code>patterns/cta-split.php</code>):</p>
+
+<pre><code>&lt;?php
+/**
+ * Title: Split Call to Action
+ * Slug: lumina/cta-split
+ * Categories: call-to-action, featured
+ * Description: Two-column responsive banner featuring a headline, paragraph, and dual call-to-action buttons.
+ * Keywords: banner, cta, promotion
+ */
+?&gt;
+&lt;!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}}},"backgroundColor":"contrast","textColor":"base","layout":{"type":"constrained"}} --&gt;
+&lt;div class="wp-block-group alignfull has-base-color has-contrast-background-color has-text-color has-background"&gt;
+  &lt;!-- wp:columns {"verticalAlignment":"center","align":"wide"} --&gt;
+  &lt;div class="wp-block-columns alignwide are-vertically-aligned-center"&gt;
+    &lt;!-- wp:column {"verticalAlignment":"center","width":"60%"} --&gt;
+    &lt;div class="wp-block-column is-vertically-aligned-center" style="flex-basis:60%"&gt;
+      &lt;!-- wp:heading {"level":2,"fontSize":"xl"} --&gt;
+      &lt;h2 class="wp-block-heading has-xl-font-size"&gt;&lt;?php esc_html_e( 'Scale Your Enterprise Infrastructure with Lumina', 'lumina-enterprise' ); ?&gt;&lt;/h2&gt;
+      &lt;!-- /wp:heading --&gt;
+      &lt;!-- wp:paragraph {"fontSize":"md"} --&gt;
+      &lt;p class="has-md-font-size"&gt;&lt;?php esc_html_e( 'Eliminate architectural bottlenecks and achieve sub-second load times natively with modern block architecture.', 'lumina-enterprise' ); ?&gt;&lt;/p&gt;
+      &lt;!-- /wp:paragraph --&gt;
+    &lt;/div&gt;
+    &lt;!-- /wp:column --&gt;
+
+    &lt;!-- wp:column {"verticalAlignment":"center","width":"40%"} --&gt;
+    &lt;div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"&gt;
+      &lt;!-- wp:buttons {"layout":{"type":"flex","justifyContent":"right"}} --&gt;
+      &lt;div class="wp-block-buttons"&gt;
+        &lt;!-- wp:button {"backgroundColor":"primary","textColor":"base"} --&gt;
+        &lt;div class="wp-block-button"&gt;&lt;a class="wp-block-button__link has-base-color has-primary-background-color has-text-color has-background wp-element-button"&gt;&lt;?php esc_html_e( 'Request Consultation', 'lumina-enterprise' ); ?&gt;&lt;/a&gt;&lt;/div&gt;
+        &lt;!-- /wp:button --&gt;
+      &lt;/div&gt;
+      &lt;!-- /wp:buttons --&gt;
+    &lt;/div&gt;
+    &lt;!-- /wp:column --&gt;
+  &lt;/div&gt;
+  &lt;!-- /wp:columns --&gt;
+&lt;/div&gt;
+&lt;!-- /wp:group --&gt;
+</code></pre>
+
+<p>Files located within <code>/patterns</code> that contain valid file header metadata are automatically registered by WordPress upon theme activation. There is no longer a need to run repetitive <code>register_block_pattern</code> routines in <code>functions.php</code>.</p>
+
+<h3>Step 5: Streamlining functions.php for Block Architecture</h3>
+
+<p>In a modern FSE theme, <code>functions.php</code> shrinks dramatically. Its purpose shifts from defining global styles and template logic to registering specific system capabilities, custom block styles, and localized backend behaviors.</p>
+
+<p>Here is an example of an architectural, clean <code>functions.php</code> implementation:</p>
+
+<pre><code>&lt;?php
+/**
+ * Lumina Enterprise Engine Setup
+ *
+ * @package Lumina_Enterprise
+ */
+
+declare(strict_types=1);
+
+namespace Lumina\Theme;
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit; // Direct access exit.
+}
+
+/**
+ * Configure theme support features.
+ */
+function setup(): void {
+    // Add default title tag support for SEO.
+    add_theme_support( 'title-tag' );
+
+    // Enable responsive embedded content (e.g., YouTube, Vimeo).
+    add_theme_support( 'responsive-embeds' );
+
+    // Enqueue core editor base styles for accurate back-end matching.
+    add_theme_support( 'editor-styles' );
+    add_editor_style( 'style.css' );
+
+    // Register modern pattern categories.
+    register_block_pattern_category(
+        'lumina-page-layouts',
+        array( 'label' =&gt; __( 'Lumina: Full Page Layouts', 'lumina-enterprise' ) )
+    );
+}
+add_action( 'after_setup_theme', __NAMESPACE__ . '\\setup' );
+
+/**
+ * Register bespoke block styles.
+ */
+function register_block_styles(): void {
+    register_block_style(
+        'core/list',
+        array(
+            'name'         =&gt; 'checked-list',
+            'label'        =&gt; __( 'Checked List', 'lumina-enterprise' ),
+            'inline_style' =&gt; '
+                ul.is-style-checked-list {
+                    list-style-type: none;
+                    padding-left: 0;
+                }
+                ul.is-style-checked-list li {
+                    position: relative;
+                    padding-left: 1.75rem;
+                    margin-bottom: 0.5rem;
+                }
+                ul.is-style-checked-list li::before {
+                    content: "✓";
+                    position: absolute;
+                    left: 0;
+                    color: var(--wp--preset--color--primary);
+                    font-weight: bold;
+                }
+            ',
+        )
+    );
+}
+add_action( 'init', __NAMESPACE__ . '\\register_block_styles' );
+</code></pre>
+
+<h2 id="section-3">Best Practices for Engineering Scalable FSE Themes</h2>
+
+<p>Achieving architectural excellence requires adhering to foundational principles that prioritize performance, code cleanliness, and editor maintainability.</p>
+
+<h3>1. Enforce Strict CSS Containment Through theme.json</h3>
+<p>The cardinal rule of modern <strong>wordpress theme development</strong> is to exhaust the declarative capabilities of <code>theme.json</code> before writing a single line of custom CSS. When developers bypass <code>theme.json</code> to write bespoke CSS classes in external files, they break synchronization between the Site Editor and the public-facing site. Use <code>theme.json</code>'s nested <code>blocks</code> property to style core elements directly, ensuring both environments render identically without duplicating code.</p>
+
+<h3>2. Lock Down Critical Templates and Patterns</h3>
+<p>Enterprise themes frequently fail because users inadvertently break carefully engineered layouts. Use pattern locking features to protect core structures. With attribute flags such as <code>"templateLock": "contentOnly"</code>, content creators can modify images, headings, and paragraphs without modifying the surrounding columns, wrappers, or parent flex containers.</p>
+
+<h3>3. Use Fluid Spacing and Fluid Typography</h3>
+<p>Avoid hardcoding static pixel breakpoints inside template files. By enabling native fluid typography in <code>theme.json</code>, WordPress calculates CSS <code>clamp()</code> functions automatically. This yields fluid scaling across mobile, tablet, desktop, and ultra-wide displays without requiring a sprawl of manual <code>@media</code> queries.</p>
+
+<h3>4. Adopt the Block Bindings API for Dynamic Data</h3>
+<p>Whenever you need to render dynamic meta fields (such as Custom Post Types or custom fields), avoid dropping back into PHP templates. The native Block Bindings API allows you to bind core blocks directly to custom meta fields within block markup, allowing post attributes to be displayed using standard paragraph or heading blocks while remaining completely editable in the block flow.</p>
+
+<h2 id="section-4">Common Mistakes to Avoid in Modern WordPress Theme Development</h2>
+
+<p>Transitioning from classic development to the block paradigm introduces several common architectural pitfalls. Avoiding these antipatterns ensures your codebase remains maintainable, performant, and compliant with modern standards.</p>
+
+<h3>1. Writing Monolithic CSS Overrides with !important</h3>
+<p>The most pervasive mistake among classic developers approaching FSE is attempting to force layouts via heavy external CSS files littered with <code>!important</code> declarations. WordPress calculates block styles dynamically with specific CSS variable mappings. If you override these styles with brute-force CSS, you break the Site Editor's ability to manipulate styles dynamically and render the theme interface completely unresponsive to design variations.</p>
+
+<h3>2. Hardcoding Static URLs and Content in HTML Templates</h3>
+<p>Because templates are written in HTML, developers sometimes mistakenly hardcode absolute URLs to demo images or specific internal pages. Once imported into a staging or production environment with a different domain, these links fail. Always utilize dynamic core blocks such as <code>core/site-logo</code>, <code>core/navigation</code>, and <code>core/post-featured-image</code> rather than hardcoded HTML anchors or absolute paths.</p>
+
+<h3>3. Over-Engineering with Unnecessary Custom Blocks</h3>
+<p>Before launching a complex build pipeline to compile custom React blocks with <code>@wordpress/create-block</code>, determine whether the component can be composed out of core blocks. In over 80% of use cases, a combination of Group, Columns, Cover, and Stack blocks wrapped into a registered Block Pattern accomplishes the design goal with zero custom JavaScript, zero compilation overhead, and zero ongoing maintenance cost.</p>
+
+<h3>4. Omitting Fallback Templates</h3>
+<p>Modern WordPress utilizes an intuitive fallback hierarchy for block templates. If a user deletes a customized template in the Site Editor, the platform immediately falls back to the template file provided by your theme's <code>/templates</code> directory. If your theme fails to provide standard fallbacks—such as <code>index.html</code>, <code>archive.html</code>, and <code>404.html</code>—the site can fall back to core defaults, leading to unstyled output and broken layout structures.</p>
+
+<h3>5. Neglecting Style Variations</h3>
+<p>A major feature of modern block themes is the ability to offer multiple design aesthetics within a single codebase. By placing alternative JSON configurations inside a <code>/styles</code> directory (e.g., <code>/styles/dark.json</code>, <code>/styles/vibrant.json</code>), you supply complete visual alternate themes with different palettes and typography without duplicating a single template file. Failing to utilize style variations leaves one of the most powerful features of <strong>WordPress</strong> block architecture untapped.</p>
+
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0 32px">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Open to work<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(22px,3vw,32px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Hire a WordPress Developer Who Delivers Results</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">From custom themes to WooCommerce stores, I build WordPress sites that perform. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Project%20Inquiry" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress projects">Get Free Quote <span>&rarr;</span></a>
+</div>
+
+<h2 id="section-5">Conclusion</h2>
+<p>Embracing Full Site Editing represents a fundamental shift in how we approach modern <strong>wordpress theme development</strong>. By moving away from rigid PHP template hierarchies toward unified, block-based paradigms powered by <code>theme.json</code> and semantic block markup, developers can build faster, cleaner, and significantly more maintainable websites. As demonstrated throughout this <strong>WordPress guide</strong>, architecting modern themes is no longer merely about styling content—it is about establishing a scalable design system that grants end users complete creative autonomy without compromising code integrity or performance.</p>
+<p>As the <strong>WordPress</strong> ecosystem continues to mature, adopting a modern FSE architecture ensures your projects remain future-proof, accessible, and optimized for Core Web Vitals right out of the box. Treating full site editing as a deliberate engineering discipline rather than an afterthought will consistently set your digital products apart in an increasingly competitive web landscape.</p>
+<p>Ready to modernize your web presence or launch a custom block theme tailored to your brand's exact specifications? Shiv Parmar is available for <strong>WordPress</strong> development work worldwide, helping agencies, enterprises, and creators build resilient, high-converting digital experiences. Get in touch today to discuss how we can bring your next vision to life.</p>
+</div>
+
+<div class="tags">
+<a href="/blog" class="tag">wordpress theme development</a>
+<a href="/blog" class="tag">WordPress</a>
+<a href="/blog" class="tag">WordPress guide</a>
+</div>
+
+<!-- AUTO_AUTHOR_BOX -->
+<div class="author-box">
+<img decoding="async" loading="lazy" src="../images/shiv-parmar-wordpress-developer.jpg" alt="Shiv Parmar - WordPress Developer" title="Shiv Parmar - WordPress Developer">
+<div class="author-info">
+<h4>Shiv Parmar</h4>
+<p>WordPress Developer with global experience. Specializing in custom themes, WooCommerce, and high-performance WordPress sites.</p>
+<div class="author-social">
+<a href="https://linkedin.com/in/shiv-parmar" target="_blank" rel="noopener" title="Connect with Shiv Parmar on LinkedIn">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+LinkedIn</a>
+<a href="https://github.com/shivparmar1101" target="_blank" rel="noopener" title="View Shiv Parmar's GitHub Profile">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+GitHub</a>
+<a href="mailto:parmarshiv1101@gmail.com" title="Email Shiv Parmar">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+Email</a>
+</div>
+</div>
+</div>
+
+<div class="related-blogs">
+<h3>Related Posts</h3>
+<div class="related-grid" id="relatedBlogs">
+<div class="related-card">
+<div class="date">2026-12-10 &middot; 8 min read</div>
+<h4><a href="../blog/using-theme-generators-to-scaffold-custom-wp-themes" title="Using Theme Generators to Scaffold Custom WP">Using Theme Generators to Scaffold Custom WP</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-08 &middot; 8 min read</div>
+<h4><a href="../blog/auditing-and-customizing-free-wordpress-themes-safely" title="Auditing and Customizing Free WordPress Themes">Auditing and Customizing Free WordPress Themes</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-07 &middot; 8 min read</div>
+<h4><a href="../blog/how-theme-detectors-analyze-wordpress-site-styling" title="How Theme Detectors Analyze WordPress Site">How Theme Detectors Analyze WordPress Site</a></h4>
+</div>
+</div>
+</div>
+</div></article>
+
+<section id="contact" class="cta-section" aria-labelledby="contact-heading">
+<div class="container">
+<div class="contact-grid">
+<div class="form-card reveal">
+<h3>Let's Work Together</h3>
+<form id="contactForm" novalidate>
+<div class="form-row"><label for="name">Full Name *</label><input type="text" id="name" name="name" placeholder="John Doe" required></div>
+<div class="form-row"><label for="email">Email Address *</label><input type="email" id="email" name="email" placeholder="john@example.com" required></div>
+<div class="form-row"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="+91 00000 00000"></div>
+<div class="form-row"><label for="subject">Subject *</label><select id="subject" name="subject" required><option value="" disabled selected>Select an inquiry type</option><option value="General Inquiry">General Inquiry</option><option value="Project Request">Project Request</option><option value="Collaboration">Collaboration</option><option value="Freelance Work">Freelance Work</option><option value="Other">Other</option></select></div>
+<div class="form-row"><label for="budget">Budget Range</label><select id="budget" name="budget"><option value="" disabled selected>Select your budget</option><option value="Under $500">Under $500</option><option value="$500 - $1,500">$500 - $1,500</option><option value="$1,500 - $5,000">$1,500 - $5,000</option><option value="$5,000 - $15,000">$5,000 - $15,000</option><option value="Above $15,000">Above $15,000</option></select></div>
+<div class="form-row"><label for="message">Project Details *</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project, goals, and timeline..." required></textarea></div>
+<button class="btn btn-primary" type="submit">Send Message <span class="arrow">&rarr;</span></button>
+<p class="form-note" id="formStatus">Your message will be sent directly to my email &mdash; I'll respond within 24 hours.</p>
+</form>
+</div>
+<div class="contact-info">
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="36" height="26" rx="3"/><path d="M6 14l18 11 18-11"/></svg></div>
+<div><strong>Email</strong><a href="mailto:parmarshiv1101@gmail.com" title="Send email to Shiv Parmar">parmarshiv1101@gmail.com</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5"/><path d="M16 21v15"/><circle cx="16" cy="15" r="2.5" fill="currentColor" stroke="none"/><path d="M24 21v15"/><path d="M24 27c0-4 2-6 5-6s5 2 5 6v9"/></svg></div>
+<div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/shiv-parmar/" target="_blank" rel="noopener noreferrer" title="Connect with Shiv Parmar on LinkedIn">linkedin.com/in/shiv-parmar</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="currentColor" stroke="none" aria-hidden="true"><path d="M24 4C12.95 4 4 12.95 4 24c0 8.84 5.74 16.34 13.7 18.98 1 .18 1.37-.44 1.37-.98v-3.46c-5.57 1.22-6.74-2.68-6.74-2.68-.91-2.31-2.22-2.93-2.22-2.93-1.81-1.24.14-1.21.14-1.21 2 .14 3.06 2.06 3.06 2.06 1.78 3.05 4.67 2.16 5.81 1.65.18-1.29.7-2.16 1.27-2.66-4.45-.5-9.12-2.22-9.12-9.9 0-2.19.78-3.98 2.06-5.38-.2-.5-.9-2.52.2-5.25 0 0 1.68-.54 5.5 2.06a19.16 19.16 0 0 1 10 0c3.82-2.6 5.5-2.06 5.5-2.06 1.1 2.73.4 4.75.2 5.25 1.28 1.4 2.06 3.19 2.06 5.38 0 7.7-4.68 9.39-9.14 9.88.72.62 1.36 1.85 1.36 3.73v5.54c0 .55.37 1.17 1.38.98C38.27 40.34 44 32.84 44 24 44 12.95 35.05 4 24 4Z"/></svg></div>
+<div><strong>GitHub</strong><a href="https://github.com/shivparmar1101/shiv-parmar-portfolio" target="_blank" rel="noopener noreferrer" title="View Shiv Parmar's Portfolio on GitHub">github.com/shivparmar1101</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8h-2a3 3 0 0 0-3 3v2c0 14 10 24 24 24h2a3 3 0 0 0 3-3v-3l-5-3-3 2a18 18 0 0 1-9-9l2-3-3-5z"/></svg></div>
+<div><strong>Phone</strong><a href="tel:+917359411663" title="Call Shiv Parmar">+91 73594 11663</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44S40 30 40 20a16 16 0 1 0-32 0c0 10 16 24 16 24Z"/><circle cx="24" cy="20" r="5"/></svg></div>
+<div><strong>Location</strong><span>Available Worldwide &middot; Remote-ready</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../includes.js?v=e8193bf0" defer></script><script src="../particle-bg.js?v=4f692920" defer></script><script src="../script.js?v=58e33b2a" defer></script><script src="../spatial-tilt.js?v=94b6438b" defer></script>
+</body>
+</html>
