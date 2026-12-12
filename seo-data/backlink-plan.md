@@ -9,6 +9,12 @@ Goal (6 months): 20-30 quality referring domains. Relevance > quantity.
 
 ## Execution log
 
+- **2026-12-12 — Traffic diagnosis + outreach pack**
+  - GSC: 4 clicks / 2,072 impr (7d), avg pos 38, CTR 0.19%. Technical audit = 0 issues → bottleneck is authority + deep rankings, not on-page.
+  - Indexing: 14 stale URLs pushed via `gh workflow run request-indexing.yml` (run 48940718343, success). 3 ".html" canonical mismatches verified already fixed live (301s in `_redirects`, extensionless canonicals serving 200).
+  - Content: quick-answer blocks + query-matched FAQs added to `block-ai-crawlers-wordpress` (86 impr) and `how-to-add-schema-markup-to-wordpress` (142 impr); title/CTR rewrite on `manage-wordpress-with-chatgpt-mcp-plugin-2026` (pos 7, 0 clicks).
+  - **New: `seo-data/outreach-pack.md`** — verbatim profile copy (NAP-consistent) + form-ready pitches for WP Buffs (§3a) and Torque (§3b), both guidelines verified live 2026-12-12.
+  - Tracker: Torque + WP Buffs → `ready`; LinkedIn/Dev.to notes point at outreach pack §1.
 - **2026-11-19 — URL audit (all 23 tracker URLs HEAD-checked)**
   - Dead: Kinsta `write-for-kinsta` (404, program retired) → `rejected`
   - Wrong URL + closed: Themeisle → correct is `/blog/write-for-us/`, page says "not accepting for now" → `rejected`
