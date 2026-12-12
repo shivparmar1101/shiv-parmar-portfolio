@@ -6,10 +6,18 @@
     <atom:link href="https://shiv-parmar-portfolio.netlify.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on WordPress, WooCommerce, plugin development and performance optimization by Shiv Parmar, professional WordPress developer.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:40:01 GMT</lastBuildDate>
     <generator>Shiv Parmar RSS Generator</generator>
     <item>
-      <title>Architecting Modern Full Site Editing WordPress | Shiv Parmar</title>
+      <title>Active Zero-Day Flaw Found in WP Rocket Plugin | Shiv Parmar</title>
+      <link>https://shiv-parmar-portfolio.netlify.app/blog/active-zero-day-flaw-found-in-wp-rocket-plugin</link>
+      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/active-zero-day-flaw-found-in-wp-rocket-plugin</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A critical zero-day WP Rocket WordPress plugin flaw is under active attack. Learn how this vulnerability impacts your site and the immediate steps needed to stay secure.</description>
+      <category>WP Rocket WordPress plugin flaw is under active attack</category>
+    </item>
+    <item>
+      <title>Architecting Modern Full Site Editing | Shiv Parmar</title>
       <link>https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes</link>
       <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
@@ -399,14 +407,6 @@
       <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
       <description>Get your WordPress posts cited in ChatGPT, Gemini and AI Overviews — a step-by-step workflow for schema, content structure and authority signals.</description>
       <category>ChatGPT SEO</category>
-    </item>
-    <item>
-      <title>FAQ Schema for AI Search: WordPress Guide | Shiv Parmar</title>
-      <link>https://shiv-parmar-portfolio.netlify.app/blog/faq-schema-ai-search-wordpress-guide</link>
-      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/faq-schema-ai-search-wordpress-guide</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Optimize your site for AI search with this step-by-step guide to implementing FAQ schema in WordPress. Win rich snippets and boost visibility today.</description>
-      <category>FAQ schema</category>
     </item>
   </channel>
 </rss>
