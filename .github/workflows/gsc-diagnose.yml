@@ -9,6 +9,14 @@ on:
         description: 'Window length in days (7-28, split in half for A/B compare)'
         required: false
         default: '14'
+      start:
+        description: 'Drilldown mode: start date YYYY-MM-DD (requires end)'
+        required: false
+        default: ''
+      end:
+        description: 'Drilldown mode: end date YYYY-MM-DD (requires start)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -30,7 +38,14 @@ jobs:
         env:
           GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
           GSC_SITE_URL: https://shiv-parmar-portfolio.netlify.app/
-        run: node scripts/gsc-diagnose.js --days=${{ github.event.inputs.days || '14' }} --lag=2
+          INPUT_START: ${{ github.event.inputs.start }}
+          INPUT_END: ${{ github.event.inputs.end }}
+        run: |
+          if [ -n "$INPUT_START" ] && [ -n "$INPUT_END" ]; then
+            node scripts/gsc-diagnose.js --start="$INPUT_START" --end="$INPUT_END"
+          else
+            node scripts/gsc-diagnose.js --days=${{ github.event.inputs.days || '14' }} --lag=2
+          fi
 
       - name: Upload report
         if: always()

@@ -29,6 +29,13 @@ const argNum = (name, dflt) => {
 };
 const DAYS = Math.max(7, Math.min(28, argNum('days', 14)));
 const LAG = Math.max(1, argNum('lag', 3));
+const argStr = name => {
+  const a = args.find(x => x.startsWith(`--${name}=`));
+  return a ? a.split('=').slice(1).join('=') : null;
+};
+// Drilldown mode: --start=YYYY-MM-DD --end=YYYY-MM-DD → top pages + queries for that exact range
+const DRILL_START = argStr('start');
+const DRILL_END = argStr('end');
 
 function loadServiceAccount() {
   const raw = process.env.GSC_SERVICE_ACCOUNT;
@@ -90,6 +97,25 @@ async function main() {
   const sa = loadServiceAccount();
   if (!sa) { console.log('GSC_SERVICE_ACCOUNT not set - skipping'); return; }
   const token = await getAccessToken(sa);
+
+  if (DRILL_START && DRILL_END) {
+    console.log(`Drilldown: ${DRILL_START}..${DRILL_END}`);
+    const daily = await query(token, { startDate: DRILL_START, endDate: DRILL_END, dimensions: ['date'], rowLimit: 100 });
+    const pages = await query(token, { startDate: DRILL_START, endDate: DRILL_END, dimensions: ['page'], rowLimit: 200 });
+    const queries = await query(token, { startDate: DRILL_START, endDate: DRILL_END, dimensions: ['query'], rowLimit: 500 });
+    const out = {
+      generatedAt: new Date().toISOString(),
+      mode: 'drilldown',
+      range: { startDate: DRILL_START, endDate: DRILL_END },
+      daily: daily.map(r => ({ date: r.keys[0], clicks: r.clicks || 0, impressions: r.impressions || 0, position: Math.round((r.position || 0) * 10) / 10 })),
+      pages: pages.map(r => ({ page: r.keys[0].replace(SITE_URL, '/'), impressions: r.impressions || 0, clicks: r.clicks || 0, position: Math.round((r.position || 0) * 10) / 10 })).sort((a, b) => b.impressions - a.impressions),
+      queries: queries.map(r => ({ query: r.keys[0], impressions: r.impressions || 0, clicks: r.clicks || 0, position: Math.round((r.position || 0) * 10) / 10 })).sort((a, b) => b.impressions - a.impressions),
+      queryCoveragePct: queries.length ? Math.round((queries.reduce((s, r) => s + (r.impressions || 0), 0) / Math.max(1, daily.reduce((s, r) => s + (r.impressions || 0), 0))) * 100) : 0,
+    };
+    fs.writeFileSync(OUT_PATH, JSON.stringify(out, null, 2));
+    console.log(`Wrote ${OUT_PATH} | pages:${out.pages.length} queries:${out.queries.length} coverage:${out.queryCoveragePct}%`);
+    return;
+  }
 
   const end = dayOffset(new Date(), -LAG);
   const start = dayOffset(end, -(DAYS - 1));
