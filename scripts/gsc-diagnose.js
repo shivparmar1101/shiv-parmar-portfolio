@@ -102,7 +102,7 @@ async function main() {
     console.log(`Drilldown: ${DRILL_START}..${DRILL_END}`);
     const daily = await query(token, { startDate: DRILL_START, endDate: DRILL_END, dimensions: ['date'], rowLimit: 100 });
     const pages = await query(token, { startDate: DRILL_START, endDate: DRILL_END, dimensions: ['page'], rowLimit: 200 });
-    const queries = await query(token, { startDate: DRILL_START, endDate: DRILL_END, dimensions: ['query'], rowLimit: 500 });
+    const queries = await query(token, { startDate: DRILL_START, endDate: DRILL_END, dimensions: ['query'], rowLimit: 25000 });
     const out = {
       generatedAt: new Date().toISOString(),
       mode: 'drilldown',
@@ -111,6 +111,8 @@ async function main() {
       pages: pages.map(r => ({ page: r.keys[0].replace(SITE_URL, '/'), impressions: r.impressions || 0, clicks: r.clicks || 0, position: Math.round((r.position || 0) * 10) / 10 })).sort((a, b) => b.impressions - a.impressions),
       queries: queries.map(r => ({ query: r.keys[0], impressions: r.impressions || 0, clicks: r.clicks || 0, position: Math.round((r.position || 0) * 10) / 10 })).sort((a, b) => b.impressions - a.impressions),
       queryCoveragePct: queries.length ? Math.round((queries.reduce((s, r) => s + (r.impressions || 0), 0) / Math.max(1, daily.reduce((s, r) => s + (r.impressions || 0), 0))) * 100) : 0,
+      uniqueQueries: queries.length,
+      queriesWithOneImpression: queries.filter(r => (r.impressions || 0) === 1).length,
     };
     fs.writeFileSync(OUT_PATH, JSON.stringify(out, null, 2));
     console.log(`Wrote ${OUT_PATH} | pages:${out.pages.length} queries:${out.queries.length} coverage:${out.queryCoveragePct}%`);
@@ -135,8 +137,8 @@ async function main() {
 
   const pagesA = await query(token, { startDate: windowA.startDate, endDate: windowA.endDate, dimensions: ['page'], rowLimit: 500 });
   const pagesB = await query(token, { startDate: windowB.startDate, endDate: windowB.endDate, dimensions: ['page'], rowLimit: 500 });
-  const queriesA = await query(token, { startDate: windowA.startDate, endDate: windowA.endDate, dimensions: ['query'], rowLimit: 2000 });
-  const queriesB = await query(token, { startDate: windowB.startDate, endDate: windowB.endDate, dimensions: ['query'], rowLimit: 2000 });
+  const queriesA = await query(token, { startDate: windowA.startDate, endDate: windowA.endDate, dimensions: ['query'], rowLimit: 25000 });
+  const queriesB = await query(token, { startDate: windowB.startDate, endDate: windowB.endDate, dimensions: ['query'], rowLimit: 25000 });
 
   const toMap = (rows, key) => {
     const m = new Map();
@@ -171,6 +173,13 @@ async function main() {
     siteUrl: SITE_URL,
     ranges: { full, windowA, windowB },
     totals: { a: totalA, b: totalB, deltaImpressions: totalB.impressions - totalA.impressions, deltaClicks: totalB.clicks - totalA.clicks },
+    queryStats: {
+      aUnique: queriesA.length, bUnique: queriesB.length,
+      aOneImpression: queriesA.filter(r => (r.impressions || 0) === 1).length,
+      bOneImpression: queriesB.filter(r => (r.impressions || 0) === 1).length,
+      aCoveragePct: Math.round((queriesA.reduce((s, r) => s + (r.impressions || 0), 0) / Math.max(1, totalA.impressions)) * 100),
+      bCoveragePct: Math.round((queriesB.reduce((s, r) => s + (r.impressions || 0), 0) / Math.max(1, totalB.impressions)) * 100),
+    },
     daily: daily.map(r => ({ date: r.keys[0], clicks: r.clicks || 0, impressions: r.impressions || 0, position: Math.round((r.position || 0) * 10) / 10 })).sort((x, y) => x.date.localeCompare(y.date)),
     pageDiff: pageDiff.slice(0, 40),
     queryDiff: queryDiff.slice(0, 60),
