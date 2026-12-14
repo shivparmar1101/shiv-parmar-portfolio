@@ -6,8 +6,16 @@
     <atom:link href="https://shiv-parmar-portfolio.netlify.app/rss.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on WordPress, WooCommerce, plugin development and performance optimization by Shiv Parmar, professional WordPress developer.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:46:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:11:43 GMT</lastBuildDate>
     <generator>Shiv Parmar RSS Generator</generator>
+    <item>
+      <title>Rank Math Plugin Compromised to Backdoor WordPress | Shiv Parmar</title>
+      <link>https://shiv-parmar-portfolio.netlify.app/blog/rank-math-plugin-compromised-to-backdoor-wordpress-sites</link>
+      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/rank-math-plugin-compromised-to-backdoor-wordpress-sites</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Security alert: Popular WordPress SEO plugin Rank Math compromised to backdoor websites. Discover how this exploit works and how to protect your site now.</description>
+      <category>WordPress SEO plugin Rank Math compromised to backdoor websites</category>
+    </item>
     <item>
       <title>WP2Shell Vulnerabilities Actively Exploited | Shiv Parmar</title>
       <link>https://shiv-parmar-portfolio.netlify.app/blog/wp2shell-vulnerabilities-actively-exploited-in-the-wild</link>
@@ -399,14 +407,6 @@
       <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
       <description>Prepare WooCommerce for AI shopping agents — reasoning loops, structured product data and tool APIs so agents can search, compare and buy from your store.</description>
       <category>agentic commerce</category>
-    </item>
-    <item>
-      <title>Zero-Click Search Optimization for WordPress | Shiv Parmar</title>
-      <link>https://shiv-parmar-portfolio.netlify.app/blog/zero-click-searches-wordpress-ai-strategy</link>
-      <guid isPermaLink="true">https://shiv-parmar-portfolio.netlify.app/blog/zero-click-searches-wordpress-ai-strategy</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Losing traffic to zero-click searches? WordPress SEO strategies for the AI era — build authority and win visibility when Google answers without a click.</description>
-      <category>zero-click</category>
     </item>
   </channel>
 </rss>
