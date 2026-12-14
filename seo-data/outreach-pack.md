@@ -102,6 +102,31 @@ don't count it toward the 20-30 referring-domain goal.
 **Never** copy-paste raw HTML into Medium by hand — that skips the canonical and creates a
 duplicate-content problem. Always use the import tool.
 
+### 2b. Hashnode — free RSS importer route (chosen 2026-12-14)
+
+Hashnode's GraphQL API went **paid on 2026-05-13** (Pro, $5/seat/month) — so no free API
+automation. The free route is the **RSS Importer**, and our feed now supports it:
+
+- `rss.xml` carries **`<content:encoded>` full post content** (added 2026-12-14,
+  `scripts/generate-rss.js`) — same element WordPress feeds use, which Hashnode's importer reads
+- Feed: `https://shiv-parmar-portfolio.netlify.app/rss.xml` (50 latest posts)
+
+**Setup (once, ~5 min):**
+1. Log in to Hashnode → Dashboard → **Import** → **RSS Importer**
+2. RSS feed URL: `https://shiv-parmar-portfolio.netlify.app/rss.xml`
+3. Tag containing post body: **`content:encoded`**
+4. Click Import → posts land as drafts
+
+**Per batch (2 min):**
+1. Open each draft → check formatting and the **"Originally published at"** field
+   (= `https://shiv-parmar-portfolio.netlify.app/blog/<slug>`) — never publish without it
+2. Publish → mark `earned` in tracker
+3. Profile → website field = `https://shiv-parmar-portfolio.netlify.app`
+
+**Priority order: dev.to (automated, dofollow) → Hashnode (free RSS, dev audience) → Medium
+(free import, nofollow).** Upgrade to Hashnode Pro only if weekly volume justifies $5/mo —
+then extend `scripts/syndicate-devto.js` with a GraphQL stage.
+
 ---
 
 ## 3. Phase 2 — guest pitches (form-fill ready)
