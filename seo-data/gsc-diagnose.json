@@ -1,11 +1,65 @@
 {
-  "generatedAt": "2026-12-14T04:49:36.059Z",
-  "mode": "drilldown",
-  "range": {
-    "startDate": "2026-12-03",
-    "endDate": "2026-12-04"
+  "generatedAt": "2026-12-14T04:51:11.244Z",
+  "siteUrl": "https://shiv-parmar-portfolio.netlify.app/",
+  "ranges": {
+    "full": {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-12"
+    },
+    "windowA": {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05"
+    },
+    "windowB": {
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-12"
+    }
+  },
+  "totals": {
+    "a": {
+      "clicks": 1,
+      "impressions": 2050
+    },
+    "b": {
+      "clicks": 3,
+      "impressions": 520
+    },
+    "deltaImpressions": -1530,
+    "deltaClicks": 2
+  },
+  "queryStats": {
+    "aUnique": 55,
+    "bUnique": 63,
+    "aOneImpression": 29,
+    "bOneImpression": 31,
+    "aCoveragePct": 7,
+    "bCoveragePct": 32
   },
   "daily": [
+    {
+      "date": "2026-11-29",
+      "clicks": 0,
+      "impressions": 70,
+      "position": 29.4
+    },
+    {
+      "date": "2026-11-30",
+      "clicks": 0,
+      "impressions": 71,
+      "position": 27.3
+    },
+    {
+      "date": "2026-12-01",
+      "clicks": 0,
+      "impressions": 73,
+      "position": 25.9
+    },
+    {
+      "date": "2026-12-02",
+      "clicks": 1,
+      "impressions": 102,
+      "position": 27.5
+    },
     {
       "date": "2026-12-03",
       "clicks": 0,
@@ -17,539 +71,1412 @@
       "clicks": 0,
       "impressions": 469,
       "position": 40.2
-    }
-  ],
-  "pages": [
-    {
-      "page": "/blog/wordpress-migration-guide-local-to-production",
-      "impressions": 127,
-      "clicks": 0,
-      "position": 37.6
     },
     {
-      "page": "/blog/woocommerce-shipping-zones-setup-guide",
+      "date": "2026-12-05",
+      "clicks": 0,
       "impressions": 84,
-      "clicks": 0,
-      "position": 40.6
+      "position": 33.5
     },
     {
-      "page": "/blog/best-wordpress-migration-plugins-2026-tested",
-      "impressions": 83,
-      "clicks": 0,
-      "position": 42.9
-    },
-    {
-      "page": "/blog/wordpress-database-backup-strategies",
-      "impressions": 81,
-      "clicks": 0,
-      "position": 34.2
-    },
-    {
-      "page": "/blog/best-wordpress-plugins-2026-top-30-ranked",
-      "impressions": 80,
-      "clicks": 0,
-      "position": 33.8
-    },
-    {
-      "page": "/blog/block-level-css-wordpress-7-style-blocks",
-      "impressions": 75,
-      "clicks": 0,
-      "position": 37.2
-    },
-    {
-      "page": "/blog/best-ai-plugins-wordpress-2026-tested",
+      "date": "2026-12-06",
+      "clicks": 1,
       "impressions": 73,
-      "clicks": 0,
-      "position": 40.4
+      "position": 24.2
     },
     {
-      "page": "/blog/wordpress-breadcrumb-block-native-seo",
-      "impressions": 64,
-      "clicks": 0,
-      "position": 36
+      "date": "2026-12-07",
+      "clicks": 2,
+      "impressions": 126,
+      "position": 29.9
     },
     {
-      "page": "/blog/mastering-core-wordpress-development-concepts",
-      "impressions": 61,
+      "date": "2026-12-08",
       "clicks": 0,
-      "position": 53.8
+      "impressions": 57,
+      "position": 23
     },
     {
-      "page": "/blog/block-ai-crawlers-wordpress",
-      "impressions": 58,
+      "date": "2026-12-09",
       "clicks": 0,
-      "position": 58.7
+      "impressions": 82,
+      "position": 24.4
     },
     {
-      "page": "/blog/woocommerce-product-variation-best-practices",
-      "impressions": 58,
+      "date": "2026-12-10",
       "clicks": 0,
-      "position": 22.2
+      "impressions": 77,
+      "position": 40
     },
     {
-      "page": "/blog/building-custom-react-blocks-for-the-gutenberg-editor",
-      "impressions": 55,
+      "date": "2026-12-11",
       "clicks": 0,
-      "position": 38.3
+      "impressions": 66,
+      "position": 31.1
     },
     {
-      "page": "/blog/how-to-create-wordpress-mega-menu",
-      "impressions": 54,
+      "date": "2026-12-12",
       "clicks": 0,
-      "position": 42.1
-    },
-    {
-      "page": "/blog/how-to-build-custom-woocommerce-extensions",
-      "impressions": 51,
-      "clicks": 0,
-      "position": 41
-    },
-    {
-      "page": "/blog/new-wordpress-security-initiative-targets-plugins-and-themes",
-      "impressions": 43,
-      "clicks": 0,
-      "position": 43.9
-    },
-    {
-      "page": "/blog/how-to-add-schema-markup-to-wordpress",
-      "impressions": 41,
-      "clicks": 0,
-      "position": 45.3
-    },
-    {
-      "page": "/blog/modern-woocommerce-development-strategies-for-2026",
-      "impressions": 40,
-      "clicks": 0,
-      "position": 35.8
-    },
-    {
-      "page": "/blog/wordpress-7-1-ai-client-streaming-embeddings",
-      "impressions": 38,
-      "clicks": 0,
-      "position": 36.8
-    },
-    {
-      "page": "/blog/wordpress-rest-api-authentication-methods",
-      "impressions": 32,
-      "clicks": 0,
-      "position": 41.8
-    },
-    {
-      "page": "/blog/core-web-vitals-2026-wordpress-checklist",
-      "impressions": 30,
-      "clicks": 0,
-      "position": 61.2
-    },
-    {
-      "page": "/blog/developing-custom-block-themes-for-woocommerce",
-      "impressions": 29,
-      "clicks": 0,
-      "position": 21.3
-    },
-    {
-      "page": "/blog/wordpress-core-web-vitals-inp-optimization-guide-2026",
-      "impressions": 26,
-      "clicks": 0,
-      "position": 51
-    },
-    {
-      "page": "/blog/best-wordpress-booking-plugins-2026-tested",
-      "impressions": 23,
-      "clicks": 0,
-      "position": 43.3
-    },
-    {
-      "page": "/blog/woocommerce-product-filter-setup-guide",
-      "impressions": 23,
-      "clicks": 0,
-      "position": 21.8
-    },
-    {
-      "page": "/blog/woocommerce-inventory-management-best-practices",
-      "impressions": 21,
-      "clicks": 0,
-      "position": 38.8
-    },
-    {
-      "page": "/blog/wordpress-caching-plugins-compared-2026",
-      "impressions": 21,
-      "clicks": 0,
-      "position": 43
-    },
-    {
-      "page": "/blog/wordpress-speculative-loading-7-1-guide",
-      "impressions": 21,
-      "clicks": 0,
-      "position": 50.2
-    },
-    {
-      "page": "/blog/programmatically-customizing-woocommerce-memberships",
-      "impressions": 19,
-      "clicks": 0,
-      "position": 22.5
-    },
-    {
-      "page": "/blog/wordpress-command-palette-master-ctrl-k",
-      "impressions": 18,
-      "clicks": 0,
-      "position": 50.3
-    },
-    {
-      "page": "/blog/wordpress-gutenberg-block-development",
-      "impressions": 18,
-      "clicks": 0,
-      "position": 26.2
-    },
-    {
-      "page": "/blog/rank-math-seo-plugin-vulnerability-exposes-sites-to-backdoors",
-      "impressions": 17,
-      "clicks": 0,
-      "position": 41.1
-    },
-    {
-      "page": "/blog/chatgpt-seo-get-wordpress-cited-by-ai",
-      "impressions": 15,
-      "clicks": 0,
-      "position": 62.1
-    },
-    {
-      "page": "/blog/best-wordpress-caching-plugins-2026-compared",
-      "impressions": 14,
-      "clicks": 0,
-      "position": 55.7
-    },
-    {
-      "page": "/blog/customizing-checkout-logos-in-woocommerce-themes",
-      "impressions": 14,
-      "clicks": 0,
-      "position": 44.6
-    },
-    {
-      "page": "/blog/best-wordpress-themes-2026-speed-design-compared",
-      "impressions": 12,
-      "clicks": 0,
-      "position": 50.4
-    },
-    {
-      "page": "/blog/zero-click-searches-wordpress-ai-strategy",
-      "impressions": 12,
-      "clicks": 0,
-      "position": 57.5
-    },
-    {
-      "page": "/blog/building-scalable-e-commerce-sites-with-woocommerce",
-      "impressions": 11,
-      "clicks": 0,
-      "position": 52.1
-    },
-    {
-      "page": "/blog/cloudflare-explains-its-migration-to-emdash-cms",
-      "impressions": 10,
-      "clicks": 0,
-      "position": 36
-    },
-    {
-      "page": "/blog/how-to-securely-upload-and-deploy-wordpress-plugins",
-      "impressions": 10,
-      "clicks": 0,
-      "position": 58.6
-    },
-    {
-      "page": "/blog/how-to-set-up-wordpress-staging-environment",
-      "impressions": 8,
-      "clicks": 0,
-      "position": 42.1
-    },
-    {
-      "page": "/blog/manage-wordpress-with-chatgpt-mcp-plugin-2026",
-      "impressions": 7,
-      "clicks": 0,
-      "position": 60
-    },
-    {
-      "page": "/blog/answer-engine-optimization-complete-aeo-guide",
-      "impressions": 6,
-      "clicks": 0,
-      "position": 32.5
-    },
-    {
-      "page": "/blog/woocommerce-product-bundles-setup",
-      "impressions": 6,
-      "clicks": 0,
-      "position": 26.2
-    },
-    {
-      "page": "/blog/wordpress-7-1-mary-lou-feature-breakdown",
-      "impressions": 5,
-      "clicks": 0,
-      "position": 60.2
-    },
-    {
-      "page": "/blog/how-to-install-wordpress-using-wp-cli-and-docker",
-      "impressions": 4,
-      "clicks": 0,
-      "position": 24.8
-    },
-    {
-      "page": "/blog/bricksforge-critical-vulnerability-fix-guide",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 49.7
-    },
-    {
-      "page": "/blog/how-to-speed-up-woocommerce-product-pages",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 15.3
-    },
-    {
-      "page": "/blog/woocommerce-coupon-system-complete-guide",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 36.3
-    },
-    {
-      "page": "/blog/woocommerce-payment-gateway-comparison-2026",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 53.7
-    },
-    {
-      "page": "/blog/wordpress-abilities-api-build-ai-features",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 66.7
-    },
-    {
-      "page": "/blog/wordpress-mcp-oauth-2-1-secure-ai-access",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 54.7
-    },
-    {
-      "page": "/blog/wordpress-security-headers-configuration",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 60.3
-    },
-    {
-      "page": "/blog/wordpress-view-transitions-smooth-animations",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 21.3
-    },
-    {
-      "page": "/blog/wordpress-7-0-features-what-developers-need-to-know",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 36
-    },
-    {
-      "page": "/blog/wordpress-font-manager-custom-fonts",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 21
-    },
-    {
-      "page": "/blog/wordpress-user-role-management-guide",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 78
-    },
-    {
-      "page": "/blog/wordpress-vs-wp-engine-conflict-impact-on-developers",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 57.5
-    },
-    {
-      "page": "/blog",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 74
-    },
-    {
-      "page": "/blog/ai-visibility-tracking-chatgpt-gemini",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 94
-    },
-    {
-      "page": "/blog/building-a-wordpress-rest-api-from-scratch",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 45
-    },
-    {
-      "page": "/blog/elementor-csrf-vulnerability-2-million-sites",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 78
-    },
-    {
-      "page": "/blog/how-to-add-custom-css-to-wordpress-without-plugin.html",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 8
-    },
-    {
-      "page": "/blog/how-to-create-a-wordpress-booking-system",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 14
-    },
-    {
-      "page": "/blog/how-to-debug-wordpress-like-a-pro.html",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 20
-    },
-    {
-      "page": "/blog/optimizing-wordpress-hosting-for-high-performance-sites",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 82
-    },
-    {
-      "page": "/blog/woocommerce-11-1-new-features-setup-guide-2026",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 36
-    },
-    {
-      "page": "/blog/woocommerce-cart-abandonment-recovery",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 3
-    },
-    {
-      "page": "/blog/woocommerce-mcp-connect-ai-assistants",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 74
-    },
-    {
-      "page": "/blog/wordpress-7-1-image-processing-webassembly",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 24
-    },
-    {
-      "page": "/blog/wordpress-multisite-configuration-tips",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 44
+      "impressions": 37,
+      "position": 34.6
     }
   ],
-  "queries": [
+  "pageDiff": [
     {
-      "query": "zero-click search optimization ai agent",
-      "impressions": 7,
-      "clicks": 0,
-      "position": 49.1
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-migration-guide-local-to-production",
+      "aImpressions": 131,
+      "bImpressions": 16,
+      "deltaImpressions": -115,
+      "aClicks": 0,
+      "bClicks": 1,
+      "aPosition": 36.6,
+      "bPosition": 13.8
     },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-database-backup-strategies",
+      "aImpressions": 89,
+      "bImpressions": 6,
+      "deltaImpressions": -83,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 33.2,
+      "bPosition": 33.8
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-migration-plugins-2026-tested",
+      "aImpressions": 93,
+      "bImpressions": 12,
+      "deltaImpressions": -81,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 39,
+      "bPosition": 11.1
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-plugins-2026-top-30-ranked",
+      "aImpressions": 84,
+      "bImpressions": 3,
+      "deltaImpressions": -81,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 34,
+      "bPosition": 52.3
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-shipping-zones-setup-guide",
+      "aImpressions": 98,
+      "bImpressions": 17,
+      "deltaImpressions": -81,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 39.5,
+      "bPosition": 44.6
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/best-ai-plugins-wordpress-2026-tested",
+      "aImpressions": 85,
+      "bImpressions": 8,
+      "deltaImpressions": -77,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 35.8,
+      "bPosition": 20.4
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-custom-woocommerce-extensions",
+      "aImpressions": 76,
+      "bImpressions": 1,
+      "deltaImpressions": -75,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 45.9,
+      "bPosition": 42
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-variation-best-practices",
+      "aImpressions": 75,
+      "bImpressions": 6,
+      "deltaImpressions": -69,
+      "aClicks": 1,
+      "bClicks": 0,
+      "aPosition": 19.3,
+      "bPosition": 8.8
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/mastering-core-wordpress-development-concepts",
+      "aImpressions": 65,
+      "bImpressions": 3,
+      "deltaImpressions": -62,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 51.2,
+      "bPosition": 33.7
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-breadcrumb-block-native-seo",
+      "aImpressions": 71,
+      "bImpressions": 10,
+      "deltaImpressions": -61,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 33,
+      "bPosition": 21.6
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress",
+      "aImpressions": 79,
+      "bImpressions": 21,
+      "deltaImpressions": -58,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 57.7,
+      "bPosition": 50
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks",
+      "aImpressions": 96,
+      "bImpressions": 41,
+      "deltaImpressions": -55,
+      "aClicks": 0,
+      "bClicks": 1,
+      "aPosition": 31.9,
+      "bPosition": 19.8
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-wordpress-mega-menu",
+      "aImpressions": 66,
+      "bImpressions": 16,
+      "deltaImpressions": -50,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 41.6,
+      "bPosition": 33.9
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/new-wordpress-security-initiative-targets-plugins-and-themes",
+      "aImpressions": 47,
+      "bImpressions": 3,
+      "deltaImpressions": -44,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 43.8,
+      "bPosition": 13
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings",
+      "aImpressions": 48,
+      "bImpressions": 5,
+      "deltaImpressions": -43,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 30.4,
+      "bPosition": 28.4
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor",
+      "aImpressions": 58,
+      "bImpressions": 18,
+      "deltaImpressions": -40,
+      "aClicks": 0,
+      "bClicks": 1,
+      "aPosition": 38.1,
+      "bPosition": 29.7
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/modern-woocommerce-development-strategies-for-2026",
+      "aImpressions": 56,
+      "bImpressions": 22,
+      "deltaImpressions": -34,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 27.4,
+      "bPosition": 8.7
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-rest-api-authentication-methods",
+      "aImpressions": 34,
+      "bImpressions": 1,
+      "deltaImpressions": -33,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 42.1,
+      "bPosition": 24
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/core-web-vitals-2026-wordpress-checklist",
+      "aImpressions": 31,
+      "bImpressions": 0,
+      "deltaImpressions": -31,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 59.5,
+      "bPosition": 0
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-core-web-vitals-inp-optimization-guide-2026",
+      "aImpressions": 27,
+      "bImpressions": 1,
+      "deltaImpressions": -26,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 49.4,
+      "bPosition": 7
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-filter-setup-guide",
+      "aImpressions": 27,
+      "bImpressions": 2,
+      "deltaImpressions": -25,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 22.7,
+      "bPosition": 52
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-speculative-loading-7-1-guide",
+      "aImpressions": 32,
+      "bImpressions": 7,
+      "deltaImpressions": -25,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 38.3,
+      "bPosition": 7.3
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-inventory-management-best-practices",
+      "aImpressions": 25,
+      "bImpressions": 2,
+      "deltaImpressions": -23,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 37.6,
+      "bPosition": 18
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/developing-custom-block-themes-for-woocommerce",
+      "aImpressions": 36,
+      "bImpressions": 14,
+      "deltaImpressions": -22,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 20.9,
+      "bPosition": 25.6
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-seo-plugin-vulnerability-exposes-sites-to-backdoors",
+      "aImpressions": 37,
+      "bImpressions": 15,
+      "deltaImpressions": -22,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 40.4,
+      "bPosition": 13.8
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-caching-plugins-compared-2026",
+      "aImpressions": 22,
+      "bImpressions": 0,
+      "deltaImpressions": -22,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 41.3,
+      "bPosition": 0
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared",
+      "aImpressions": 22,
+      "bImpressions": 1,
+      "deltaImpressions": -21,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 47.9,
+      "bPosition": 6
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/cloudflare-explains-its-migration-to-emdash-cms",
+      "aImpressions": 34,
+      "bImpressions": 13,
+      "deltaImpressions": -21,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 27.3,
+      "bPosition": 16.2
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-booking-plugins-2026-tested",
+      "aImpressions": 23,
+      "bImpressions": 3,
+      "deltaImpressions": -20,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 43.3,
+      "bPosition": 36.3
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/programmatically-customizing-woocommerce-memberships",
+      "aImpressions": 22,
+      "bImpressions": 2,
+      "deltaImpressions": -20,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 20.6,
+      "bPosition": 8
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai",
+      "aImpressions": 22,
+      "bImpressions": 5,
+      "deltaImpressions": -17,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 56.2,
+      "bPosition": 23.2
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-schema-markup-to-wordpress",
+      "aImpressions": 55,
+      "bImpressions": 38,
+      "deltaImpressions": -17,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 48.8,
+      "bPosition": 59.5
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-block-development",
+      "aImpressions": 19,
+      "bImpressions": 2,
+      "deltaImpressions": -17,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 25.4,
+      "bPosition": 10.5
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-command-palette-master-ctrl-k",
+      "aImpressions": 24,
+      "bImpressions": 8,
+      "deltaImpressions": -16,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 41.6,
+      "bPosition": 21.9
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/customizing-checkout-logos-in-woocommerce-themes",
+      "aImpressions": 24,
+      "bImpressions": 9,
+      "deltaImpressions": -15,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 30.5,
+      "bPosition": 15.7
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/optimizing-wordpress-hosting-for-high-performance-sites",
+      "aImpressions": 12,
+      "bImpressions": 0,
+      "deltaImpressions": -12,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 45,
+      "bPosition": 0
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-themes-2026-speed-design-compared",
+      "aImpressions": 12,
+      "bImpressions": 1,
+      "deltaImpressions": -11,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 50.4,
+      "bPosition": 89
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-set-up-wordpress-staging-environment",
+      "aImpressions": 8,
+      "bImpressions": 0,
+      "deltaImpressions": -8,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 42.1,
+      "bPosition": 0
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-bundles-setup",
+      "aImpressions": 7,
+      "bImpressions": 0,
+      "deltaImpressions": -7,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 23.7,
+      "bPosition": 0
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/zero-click-searches-wordpress-ai-strategy",
+      "aImpressions": 18,
+      "bImpressions": 11,
+      "deltaImpressions": -7,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 57.8,
+      "bPosition": 65.5
+    }
+  ],
+  "queryDiff": [
     {
       "query": "site:netlify.app sk-proj-",
-      "impressions": 5,
-      "clicks": 0,
-      "position": 2.8
+      "aImpressions": 10,
+      "bImpressions": 2,
+      "deltaImpressions": -8,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 2.7,
+      "bPosition": 3
     },
     {
-      "query": "evaluate the informational - e-commerce software providers company woocommerce on product development",
-      "impressions": 3,
-      "clicks": 0,
-      "position": 7
-    },
-    {
-      "query": "ai crawler blocker wordpress",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 64.5
-    },
-    {
-      "query": "block ai crawlers wordpress",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 67
-    },
-    {
-      "query": "chatgpt seo wordpress",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 26
-    },
-    {
-      "query": "evaluate the e-commerce platforms company woocommerce on product strategy and development",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 9.5
-    },
-    {
-      "query": "how to add schema code in wordpress",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 89
-    },
-    {
-      "query": "human-to-answer framework for aeo",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 36.5
-    },
-    {
-      "query": "woocommerce block theme",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 18
-    },
-    {
-      "query": "woocommerce scalable",
-      "impressions": 2,
-      "clicks": 0,
-      "position": 75
-    },
-    {
-      "query": "answer engine optimization tutorial",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 58
-    },
-    {
-      "query": "evaluate the e-commerce platforms company woocommerce on product management and teams",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 12
-    },
-    {
-      "query": "my main motivations: wants the simplest path to get online and start earning - simplicity over features. motivated by speed, step-by-step guidance and reassurance, and having everything in one place (domain, builder, email, ai tools) with no technical decisions. driven by early proof: not just a live site but the first inquiry, customer and revenue. sees ai as a way to remove complexity, and is reassured they can start now and improve, customize and grow later. my main pain points: little technical knowledge and low confidence, so starting feels daunting. easily overwhelmed by the number of tools, platforms and decisions, and by processes that feel too complex. jargon is intimidating and causes hesitation. fears choosing the wrong platform, plan or domain and stalls in analysis paralysis. usually short on time and budget, often building alongside a job. after launch, unsure what to do next to get traffic, customers and sales.. how do i set up an ai agent for wordpress site management?",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 8
-    },
-    {
-      "query": "openai_api_key sk-proj- site:netlify.app",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 3
-    },
-    {
-      "query": "woocommerce excelling ecommerce",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 67
+      "query": "cloudflare cms",
+      "aImpressions": 8,
+      "bImpressions": 3,
+      "deltaImpressions": -5,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 12.1,
+      "bPosition": 32
     },
     {
       "query": "woocommerce plugin development",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 51
+      "aImpressions": 5,
+      "bImpressions": 0,
+      "deltaImpressions": -5,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 58.8,
+      "bPosition": 0
+    },
+    {
+      "query": "chatgpt seo wordpress",
+      "aImpressions": 7,
+      "bImpressions": 3,
+      "deltaImpressions": -4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 44,
+      "bPosition": 26
+    },
+    {
+      "query": "openai_api_key sk-proj- site:netlify.app",
+      "aImpressions": 4,
+      "bImpressions": 0,
+      "deltaImpressions": -4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 3.3,
+      "bPosition": 0
+    },
+    {
+      "query": "woocommerce custom plugin development",
+      "aImpressions": 4,
+      "bImpressions": 0,
+      "deltaImpressions": -4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 72,
+      "bPosition": 0
+    },
+    {
+      "query": "wordpress to emdash migration",
+      "aImpressions": 4,
+      "bImpressions": 0,
+      "deltaImpressions": -4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 58.5,
+      "bPosition": 0
+    },
+    {
+      "query": "woocommerce extension development",
+      "aImpressions": 3,
+      "bImpressions": 0,
+      "deltaImpressions": -3,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 59,
+      "bPosition": 0
+    },
+    {
+      "query": "wordpress iso 27001",
+      "aImpressions": 3,
+      "bImpressions": 0,
+      "deltaImpressions": -3,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 27.7,
+      "bPosition": 0
+    },
+    {
+      "query": "evaluate the informational - e-commerce software providers company woocommerce on product development",
+      "aImpressions": 8,
+      "bImpressions": 6,
+      "deltaImpressions": -2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 5.5,
+      "bPosition": 7.7
+    },
+    {
+      "query": "how to secure wordpress when using ai automation",
+      "aImpressions": 2,
+      "bImpressions": 0,
+      "deltaImpressions": -2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 59.5,
+      "bPosition": 0
+    },
+    {
+      "query": "human-to-answer framework for aeo",
+      "aImpressions": 2,
+      "bImpressions": 0,
+      "deltaImpressions": -2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 36.5,
+      "bPosition": 0
+    },
+    {
+      "query": "woocommerce scalable",
+      "aImpressions": 2,
+      "bImpressions": 0,
+      "deltaImpressions": -2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 75,
+      "bPosition": 0
     },
     {
       "query": "wordpress ai crawler",
-      "impressions": 1,
-      "clicks": 0,
-      "position": 66
+      "aImpressions": 3,
+      "bImpressions": 1,
+      "deltaImpressions": -2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 68.7,
+      "bPosition": 66
+    },
+    {
+      "query": "wordpress hosting optimization",
+      "aImpressions": 2,
+      "bImpressions": 0,
+      "deltaImpressions": -2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 45,
+      "bPosition": 0
+    },
+    {
+      "query": "wordpress mcp chatgpt",
+      "aImpressions": 2,
+      "bImpressions": 0,
+      "deltaImpressions": -2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 2,
+      "bPosition": 0
+    },
+    {
+      "query": "ai crawler blocker wordpress",
+      "aImpressions": 5,
+      "bImpressions": 4,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 67.8,
+      "bPosition": 69.3
+    },
+    {
+      "query": "answer engine optimization aeo best practices",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 62,
+      "bPosition": 0
+    },
+    {
+      "query": "answer engine optimization tutorial",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 58,
+      "bPosition": 0
+    },
+    {
+      "query": "backup wordpress database phpmyadmin",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 49,
+      "bPosition": 0
+    },
+    {
+      "query": "cloudfare cms",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 9,
+      "bPosition": 0
+    },
+    {
+      "query": "create mega menu in wordpress",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 30,
+      "bPosition": 0
+    },
+    {
+      "query": "custom woocommerce plugins",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 76,
+      "bPosition": 0
+    },
+    {
+      "query": "evaluate the e-commerce platforms company woocommerce on product management and teams",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 12,
+      "bPosition": 0
+    },
+    {
+      "query": "evaluate the informational - e-commerce software providers company woocommerce on business plan & strategy",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 1,
+      "bPosition": 0
+    },
+    {
+      "query": "how to add schema code in wordpress",
+      "aImpressions": 6,
+      "bImpressions": 5,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 89.8,
+      "bPosition": 84
+    },
+    {
+      "query": "how to build scalable ecommerce platform",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 46,
+      "bPosition": 0
+    },
+    {
+      "query": "how to optimize wordpress with kvm",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 19,
+      "bPosition": 0
+    },
+    {
+      "query": "moderate mode",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 11,
+      "bPosition": 0
+    },
+    {
+      "query": "my main motivations: wants the simplest path to get online and start earning - simplicity over features. motivated by speed, step-by-step guidance and reassurance, and having everything in one place (domain, builder, email, ai tools) with no technical decisions. driven by early proof: not just a live site but the first inquiry, customer and revenue. sees ai as a way to remove complexity, and is reassured they can start now and improve, customize and grow later. my main pain points: little technical knowledge and low confidence, so starting feels daunting. easily overwhelmed by the number of tools, platforms and decisions, and by processes that feel too complex. jargon is intimidating and causes hesitation. fears choosing the wrong platform, plan or domain and stalls in analysis paralysis. usually short on time and budget, often building alongside a job. after launch, unsure what to do next to get traffic, customers and sales.. how do i set up an ai agent for wordpress site management?",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 8,
+      "bPosition": 0
+    },
+    {
+      "query": "optimize wordpress on synology",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 17,
+      "bPosition": 0
+    },
+    {
+      "query": "scalable ecommerce web design",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 54,
+      "bPosition": 0
+    },
+    {
+      "query": "scalable web architecture for ecommerce",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 56,
+      "bPosition": 0
+    },
+    {
+      "query": "woocommerce",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 2,
+      "bPosition": 0
+    },
+    {
+      "query": "woocommerce block theme",
+      "aImpressions": 4,
+      "bImpressions": 3,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 17.3,
+      "bPosition": 11.3
+    },
+    {
+      "query": "woocommerce checkout theme",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 16,
+      "bPosition": 0
+    },
+    {
+      "query": "wordpress ai scraping",
+      "aImpressions": 2,
+      "bImpressions": 1,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 28.5,
+      "bPosition": 25
+    },
+    {
+      "query": "wordpress mcp oauth discovery documents",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 55,
+      "bPosition": 0
+    },
+    {
+      "query": "wordpress performance hosting",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 72,
+      "bPosition": 0
+    },
+    {
+      "query": "wordpress vps optimization",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 43,
+      "bPosition": 0
+    },
+    {
+      "query": "wp db backup",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 45,
+      "bPosition": 0
+    },
+    {
+      "query": "wp hosting optimize",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 40,
+      "bPosition": 0
+    },
+    {
+      "query": "wp optimized hosting",
+      "aImpressions": 1,
+      "bImpressions": 0,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 18,
+      "bPosition": 0
+    },
+    {
+      "query": "zero-click search optimization ai agent",
+      "aImpressions": 12,
+      "bImpressions": 11,
+      "deltaImpressions": -1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 57.1,
+      "bPosition": 65.5
+    },
+    {
+      "query": "block ai crawlers wordpress",
+      "aImpressions": 4,
+      "bImpressions": 4,
+      "deltaImpressions": 0,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 66.8,
+      "bPosition": 64.3
+    },
+    {
+      "query": "emdash cms",
+      "aImpressions": 1,
+      "bImpressions": 1,
+      "deltaImpressions": 0,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 19,
+      "bPosition": 16
+    },
+    {
+      "query": "how to optimize for answer engines aeo 2026 guide",
+      "aImpressions": 1,
+      "bImpressions": 1,
+      "deltaImpressions": 0,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 49,
+      "bPosition": 94
+    },
+    {
+      "query": "shiv parmar",
+      "aImpressions": 1,
+      "bImpressions": 1,
+      "deltaImpressions": 0,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 9,
+      "bPosition": 8
+    },
+    {
+      "query": "bespoke woocommerce site build",
+      "aImpressions": 5,
+      "bImpressions": 6,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 13.6,
+      "bPosition": 15.2
+    },
+    {
+      "query": "evaluate the brand - e-commerce software providers company woocommerce on product development",
+      "aImpressions": 3,
+      "bImpressions": 4,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 5.7,
+      "bPosition": 10.8
+    },
+    {
+      "query": "woocommerce shipping zones",
+      "aImpressions": 1,
+      "bImpressions": 2,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 53,
+      "bPosition": 81
+    },
+    {
+      "query": "ai crawlers wordpress",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 65
+    },
+    {
+      "query": "answer engine optimization aeo 2025 guide",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 62
+    },
+    {
+      "query": "answer engine optimization guide",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 47
+    },
+    {
+      "query": "best wordpress sports facility booking plugins 2026",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 72
+    },
+    {
+      "query": "cloudflare emdash as successor to wordpress",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 18
+    },
+    {
+      "query": "emdash cms docs",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 26
+    },
+    {
+      "query": "evaluate the e-commerce platforms v2 company woocommerce on retail inventory management",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 6
+    },
+    {
+      "query": "how do i put my logo, brand colours and my own domain on a hosted checkout page so australian customers don't think it's a third-party site?",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 8
+    },
+    {
+      "query": "how to add schema in wordpress website",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 23
     }
   ],
-  "queryCoveragePct": 2
+  "biggestGainersPages": [
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code",
+      "aImpressions": 0,
+      "bImpressions": 17,
+      "deltaImpressions": 17,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 23.1
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-sell-premium-wordpress-plugins-independently",
+      "aImpressions": 0,
+      "bImpressions": 16,
+      "deltaImpressions": 16,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 39.7
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-securely-upload-and-deploy-wordpress-plugins",
+      "aImpressions": 15,
+      "bImpressions": 28,
+      "deltaImpressions": 13,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 51.7,
+      "bPosition": 31
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository",
+      "aImpressions": 0,
+      "bImpressions": 12,
+      "deltaImpressions": 12,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 10.9
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/how-theme-detectors-analyze-wordpress-site-styling",
+      "aImpressions": 0,
+      "bImpressions": 6,
+      "deltaImpressions": 6,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 70.8
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-login-security-2fa-brute-force",
+      "aImpressions": 0,
+      "bImpressions": 4,
+      "deltaImpressions": 4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 53.5
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 10.5
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 35
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-vs-wp-engine-conflict-impact-on-developers",
+      "aImpressions": 4,
+      "bImpressions": 6,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 36.5,
+      "bPosition": 15.2
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-font-manager-custom-fonts",
+      "aImpressions": 3,
+      "bImpressions": 5,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 16,
+      "bPosition": 7.8
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-11-1-new-features-setup-guide-2026",
+      "aImpressions": 1,
+      "bImpressions": 3,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 36,
+      "bPosition": 9
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide",
+      "aImpressions": 13,
+      "bImpressions": 15,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 36.4,
+      "bPosition": 51.1
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wp2shell-vulnerabilities-actively-exploited-in-the-wild",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 32
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-ai-content-workflow-gemini-claude",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 89
+    },
+    {
+      "page": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-3-security-release-guide",
+      "aImpressions": 0,
+      "bImpressions": 1,
+      "deltaImpressions": 1,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 2
+    }
+  ],
+  "biggestGainersQueries": [
+    {
+      "query": "wordpress upload plugin",
+      "aImpressions": 0,
+      "bImpressions": 8,
+      "deltaImpressions": 8,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 35.8
+    },
+    {
+      "query": "woocommerce excelling ecommerce",
+      "aImpressions": 2,
+      "bImpressions": 10,
+      "deltaImpressions": 8,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 65.5,
+      "bPosition": 59.9
+    },
+    {
+      "query": "how to add schema to wordpress",
+      "aImpressions": 1,
+      "bImpressions": 7,
+      "deltaImpressions": 6,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 49,
+      "bPosition": 77.3
+    },
+    {
+      "query": "wpfooter schema",
+      "aImpressions": 0,
+      "bImpressions": 5,
+      "deltaImpressions": 5,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 30.8
+    },
+    {
+      "query": "evaluate the e-commerce platforms company woocommerce on product strategy and development",
+      "aImpressions": 5,
+      "bImpressions": 10,
+      "deltaImpressions": 5,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 7.2,
+      "bPosition": 9.8
+    },
+    {
+      "query": "wordpress site analysis",
+      "aImpressions": 0,
+      "bImpressions": 4,
+      "deltaImpressions": 4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 69.3
+    },
+    {
+      "query": "schema markup wordpress",
+      "aImpressions": 0,
+      "bImpressions": 4,
+      "deltaImpressions": 4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 63.5
+    },
+    {
+      "query": "kerberos authentication for wordpress",
+      "aImpressions": 0,
+      "bImpressions": 4,
+      "deltaImpressions": 4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 53.5
+    },
+    {
+      "query": "evaluate the public relations company wp engine on wordpress engine matt mullenweg/automatic conflict",
+      "aImpressions": 1,
+      "bImpressions": 5,
+      "deltaImpressions": 4,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 7,
+      "bPosition": 8.2
+    },
+    {
+      "query": "woocommerce theme customisation",
+      "aImpressions": 0,
+      "bImpressions": 3,
+      "deltaImpressions": 3,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 53.3
+    },
+    {
+      "query": "block styling",
+      "aImpressions": 0,
+      "bImpressions": 3,
+      "deltaImpressions": 3,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 17
+    },
+    {
+      "query": "wordpress theme audit",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 35
+    },
+    {
+      "query": "wordpress plugin submit",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 8.5
+    },
+    {
+      "query": "wordpress plugin submission",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 6
+    },
+    {
+      "query": "scaling woocommerce",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 72.5
+    },
+    {
+      "query": "how to insert schema to wordpress blogpost",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 59
+    },
+    {
+      "query": "how to insert schema in wordpress",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 61
+    },
+    {
+      "query": "best llm for wordpress development",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 45
+    },
+    {
+      "query": "answer engine optimization website structure h1 faq strategy 2025 2026",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 79.5
+    },
+    {
+      "query": "answer engine optimization guide 2025",
+      "aImpressions": 0,
+      "bImpressions": 2,
+      "deltaImpressions": 2,
+      "aClicks": 0,
+      "bClicks": 0,
+      "aPosition": 0,
+      "bPosition": 64.5
+    }
+  ]
 }
