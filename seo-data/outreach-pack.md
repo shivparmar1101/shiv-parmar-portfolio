@@ -75,6 +75,33 @@ https://shiv-parmar-portfolio.netlify.app
 
 **Rules:** same name + same description + same website URL everywhere. Mark `earned` in tracker when live.
 
+### 2a. Medium vs dev.to — same workflow, different link value
+
+Verified 2026-12-14:
+
+| | dev.to | Medium |
+|---|---|---|
+| Import + canonical | API `canonical_url` / manual (already automated: `npm run seo:syndicate`) | **medium.com/p/import** → paste URL, Medium **auto-adds canonical + backdates** to original date |
+| Links inside article body | **dofollow** (only `noopener noreferrer`) — passes link equity | **nofollow** on every external link (rolled out platform-wide ~2023-24) |
+| Profile website link | `noopener me ugc` (not dofollow) | nofollow |
+| Real value | backlink equity + referral traffic + AI-citation source | referral traffic + brand/mention signals + syndication reach |
+| Duplicate-content risk | none (canonical set) | none (canonical set) |
+
+**Priority: dev.to → Hashnode → Medium.** Medium is worth doing (free reach, high-DR brand
+signal, some readers do click), but it is a *traffic/brand* play, not a *backlink* play — so
+don't count it toward the 20-30 referring-domain goal.
+
+**Medium steps (3 min per post):**
+1. Log in → `https://medium.com/p/import`
+2. Paste the **original** blog URL → Medium fetches and creates a draft with canonical set
+3. Check the draft: keep the "Originally published at …" link, fix formatting
+4. Publish → share link on LinkedIn/Reddit
+5. Profile → website field = `https://shiv-parmar-portfolio.netlify.app` (nofollow, still worth it)
+6. Republish **1 old post first**, then 1 post/week alongside dev.to
+
+**Never** copy-paste raw HTML into Medium by hand — that skips the canonical and creates a
+duplicate-content problem. Always use the import tool.
+
 ---
 
 ## 3. Phase 2 — guest pitches (form-fill ready)
