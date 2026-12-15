@@ -41,7 +41,7 @@
   "author": { "@type": "Person", "name": "Shiv Parmar", "url": "https://www.linkedin.com/in/shiv-parmar/" },
   "publisher": { "@type": "Organization", "name": "Shiv Parmar - WordPress Developer", "url": "https://shiv-parmar-portfolio.netlify.app/" },
   "datePublished": "2026-11-03",
-  "dateModified": "2026-11-03",
+  "dateModified": "2026-12-15",
   "image": "https://shiv-parmar-portfolio.netlify.app/images/blog/block-level-css-wordpress-7-style-blocks-hero.svg",
   "mainEntityOfPage": "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks"
 }
@@ -314,7 +314,7 @@ h1{font-family:var(--font-primary);font-size:clamp(28px,4vw,40px);font-weight:80
 
 <p>When entering block CSS into the Gutenberg editor's block panel, every CSS rule must be properly scoped to prevent unintended cascades. WordPress 7.0 uses the ampersand character (<code>&amp;</code>) to represent the container block's unique auto-generated class name (e.g., <code>.wp-block-group.wp-element-12345</code>).</p>
 
-<p>Consider a standard **Group Block** configured as a feature card. To add custom glassmorphism effects and modern hover transitions directly to this block instance, insert the following code into the block's Custom CSS panel:</p>
+<p>Consider a standard <strong>Group Block</strong> configured as a feature card. To add custom glassmorphism effects and modern hover transitions directly to this block instance, insert the following code into the block's Custom CSS panel:</p>
 
 <pre><code>/* Root block container target */
 & {
@@ -465,7 +465,7 @@ h2 {
 
 <h3>2. Limit inline Custom CSS to Block Variations and Components</h3>
 
-<p>Avoid scattering hundreds of custom CSS overrides across dozens of unique block instances on content pages. If you notice a particular block style being reused across multiple pages, convert that custom CSS snippet into a registered **Block Style Variation** in PHP or a custom block pattern.</p>
+<p>Avoid scattering hundreds of custom CSS overrides across dozens of unique block instances on content pages. If you notice a particular block style being reused across multiple pages, convert that custom CSS snippet into a registered <strong>Block Style Variation</strong> in PHP or a custom block pattern.</p>
 
 <pre><code>// Functions.php example: Registering a reusable block style with native CSS loading
 function theme_register_custom_block_styles() {
