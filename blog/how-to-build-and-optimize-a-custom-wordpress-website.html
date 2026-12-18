@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Build and Optimize a Custom WordPress | Shiv Parmar</title>
+<meta name="description" content="Discover how to build and optimize custom WordPress websites for peak speed and SEO. Follow our step-by-step guide to launch a high-performing site today!">
+<meta name="keywords" content="wordpress websites, WordPress, WordPress guide">
+<meta name="author" content="Shiv Parmar">
+<meta name="google-site-verification" content="3bq_-xDevPWEZSADvcEB-ykrDgizyDWLNgEPQA1pOrc" />
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-and-optimize-a-custom-wordpress-website">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Build and Optimize a Custom WordPress Website">
+<meta property="og:description" content="Discover how to build and optimize custom WordPress websites for peak speed and SEO. Follow our step-by-step guide to launch a high-performing site today!">
+<meta property="og:url" content="https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-and-optimize-a-custom-wordpress-website">
+<meta property="og:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/how-to-build-and-optimize-a-custom-wordpress-website-hero.svg">
+<meta property="og:image:alt" content="How to Build and Optimize a Custom WordPress Website - WordPress development guide by Shiv Parmar">
+<meta property="og:site_name" content="Shiv Parmar - WordPress Developer Portfolio">
+<meta property="og:locale" content="en_US">
+<meta property="article:author" content="https://www.linkedin.com/in/shiv-parmar/">
+<meta property="article:published_time" content="2026-12-18">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Build and Optimize a Custom WordPress Website">
+<meta name="twitter:description" content="Discover how to build and optimize custom WordPress websites for peak speed and SEO. Follow our step-by-step guide to launch a high-performing site today!">
+<meta name="twitter:image" content="https://shiv-parmar-portfolio.netlify.app/images/blog/how-to-build-and-optimize-a-custom-wordpress-website-hero.svg">
+<meta name="twitter:image:alt" content="How to Build and Optimize a Custom WordPress Website - WordPress development guide by Shiv Parmar">
+<meta name="twitter:creator" content="@shivparmar1101">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to Build and Optimize a Custom WordPress Website",
+  "description": "Discover how to build and optimize custom WordPress websites for peak speed and SEO. Follow our step-by-step guide to launch a high-performing site today!",
+  "author": { "@type": "Person", "name": "Shiv Parmar", "url": "https://www.linkedin.com/in/shiv-parmar/" },
+  "publisher": { "@type": "Organization", "name": "Shiv Parmar - WordPress Developer", "url": "https://shiv-parmar-portfolio.netlify.app/" },
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/blog/how-to-build-and-optimize-a-custom-wordpress-website-hero.svg",
+  "mainEntityOfPage": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-and-optimize-a-custom-wordpress-website"
+}
+</script>
+
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=3bf2b2f2">
+<link rel="stylesheet" href="../liquid-glass.css?v=3d312df0">
+<style>
+article{padding:0}
+.breadcrumb{font-size:13px;color:var(--text-muted);margin-bottom:16px;font-family:var(--font-mono)}
+.breadcrumb a{color:var(--accent);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb span{margin:0 6px;opacity:0.5}
+.date{font-family:var(--font-mono);font-size:13px;color:var(--text-muted);margin-bottom:12px}
+h1{font-family:var(--font-primary);font-size:clamp(28px,4vw,40px);font-weight:800;line-height:1.2;margin-bottom:24px;color:var(--text-primary)}
+.toc{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:24px;margin:0 0 32px}
+.toc h3{font-size:16px;font-weight:700;margin:0 0 12px;color:var(--text-primary)}
+.toc ul{list-style:none;padding:0;margin:0}
+.toc li{margin-bottom:8px}
+.toc a{font-size:14px;color:var(--text-secondary);text-decoration:none;font-family:var(--font-primary)}
+.toc a:hover{color:var(--accent)}
+.content{font-size:16px;color:var(--text-primary);font-family:var(--font-primary)}
+.content h2{font-size:22px;font-weight:700;margin:40px 0 16px;color:var(--text-primary)}
+.content h3{font-size:18px;font-weight:600;margin:32px 0 12px;color:var(--text-primary)}
+.content p{margin-bottom:16px;color:var(--text-secondary)}
+.content ul,.content ol{margin:0 0 16px 24px;color:var(--text-secondary)}
+.content li{margin-bottom:8px}
+.content code{font-family:var(--font-mono);background:var(--bg-glass-strong);padding:2px 8px;border-radius:6px;font-size:14px}
+.content pre{background:#0d0d0d;color:#c7d2fe;padding:20px;border-radius:var(--radius-lg);overflow-x:auto;margin:0 0 24px;font-size:14px;line-height:1.6;border:1px solid var(--border-glass)}
+.content pre code{background:none;padding:0;color:inherit}
+.content blockquote{border-left:4px solid var(--accent);padding:10px 0 10px 15px;margin:20px 0;font-style:italic;color:var(--text-primary);background:var(--accent-glow-soft);border-radius:0px 15px 15px 0}
+.content table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass)}
+.content thead th{background:var(--bg-glass-strong);padding:12px 15px;text-align:left;color:var(--text-primary);font-weight:700;border:1px solid var(--border-glass);border-bottom:2px solid var(--accent)}
+.content th,.content td{padding:12px 15px;border:1px solid var(--border-glass)}
+.content th{background:var(--bg-glass-strong);color:var(--text-primary);font-weight:700}
+.content td{color:var(--text-secondary)}
+.content tbody tr:nth-child(even){background:var(--bg-glass)}
+.content tbody tr:hover{background:var(--bg-glass-hover)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px;padding:24px 0;border-top:1px solid var(--border-glass)}
+.tag{font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--accent-glow-soft);color:var(--accent)}
+.author-box{display:flex;gap:20px;align-items:flex-start;padding:24px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);margin-top:32px}
+.author-box img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);flex-shrink:0}
+.author-box .author-info h4{font-size:16px;font-weight:700;margin:0 0 4px;color:var(--text-primary)}
+.author-box .author-info p{font-size:14px;color:var(--text-secondary);margin:0 0 8px}
+.author-social{display:flex;gap:12px;flex-wrap:wrap}
+.author-social a{font-size:13px;color:var(--accent);text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.author-social a:hover{text-decoration:underline}
+.hero-img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:var(--radius-lg);margin-top:20px;margin-bottom:32px;border:1px solid var(--border-glass)}
+.related-blogs{margin-top:40px;padding-top:32px;border-top:1px solid var(--border-glass)}
+.related-blogs h3{font-size:20px;font-weight:700;margin:0 0 20px;color:var(--text-primary)}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.related-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);padding:20px;transition:all 0.3s}
+.related-card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.related-card .date{font-size:12px;margin-bottom:8px}
+.related-card h4{font-size:15px;font-weight:600;margin:0;line-height:1.4}
+.related-card h4 a{color:var(--text-primary);text-decoration:none}
+.related-card h4 a:hover{color:var(--accent)}
+.cta-section{padding:80px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.form-card{background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-xl);padding:32px}
+.form-card h3{font-size:24px;font-weight:800;margin:0 0 24px;color:var(--text-primary)}
+.form-row{margin-bottom:16px}
+.form-row label{display:block;font-size:13px;font-weight:600;color:var(--text-secondary);margin-bottom:6px}
+.form-row input,.form-row select,.form-row textarea{width:100%;padding:12px 16px;background:var(--bg-glass-strong);border:1px solid var(--border-glass);border-radius:var(--radius-md);color:var(--text-primary);font-size:14px;font-family:var(--font-primary)}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--accent)}
+.form-row textarea{resize:vertical;min-height:100px}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;border:none;cursor:pointer;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,168,76,0.4)}
+.form-note{font-size:12px;color:var(--text-muted);margin-top:12px;text-align:center}
+.contact-info{display:flex;flex-direction:column;gap:16px}
+.contact-card{display:flex;gap:16px;align-items:center;padding:20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-radius:var(--radius-lg);transition:all 0.3s}
+.contact-card:hover{border-color:var(--accent)}
+.contact-icon{width:48px;height:48px;flex-shrink:0;color:var(--accent)}
+.contact-svg{width:100%;height:100%}
+.contact-card strong{display:block;font-size:14px;color:var(--text-primary);margin-bottom:4px}
+.contact-card a,.contact-card span{font-size:13px;color:var(--text-secondary);text-decoration:none;word-break:break-all}
+.contact-card a:hover{color:var(--accent)}
+@media(max-width:640px){article{padding:0}h1{font-size:24px}.author-box{flex-direction:column;align-items:center;text-align:center}.contact-grid{grid-template-columns:1fr}.related-grid{grid-template-columns:1fr}}
+</style>
+  <!-- AUTO_PERSON_SCHEMA -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shiv Parmar",
+  "url": "https://shiv-parmar-portfolio.netlify.app/",
+  "jobTitle": "WordPress Developer",
+  "email": "mailto:parmarshiv1101@gmail.com",
+  "telephone": "+91-73594-11663",
+  "image": "https://shiv-parmar-portfolio.netlify.app/images/shiv-parmar-wordpress-developer.jpg",
+  "sameAs": [
+    "https://www.linkedin.com/in/shiv-parmar/",
+    "https://github.com/shivparmar1101",
+    "https://twitter.com/shivparmar1101"
+  ],
+  "knowsAbout": [
+    "WordPress",
+    "WooCommerce",
+    "PHP",
+    "JavaScript",
+    "WordPress Performance",
+    "WordPress Security"
+  ],
+  "description": "WordPress developer with 4+ years of experience building custom themes, WooCommerce stores, plugins and REST API integrations. Available worldwide."
+}
+  </script>
+  <link rel="alternate" type="application/rss+xml" title="Shiv Parmar - WordPress Blog RSS" href="/rss.xml">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+/* table-normalize */
+.content table,table{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px;text-align:left;border:1px solid var(--border-glass,rgba(255,255,255,.1));font-family:var(--font-primary)}
+.content thead th,table thead th{background:var(--bg-glass-strong,rgba(255,255,255,.08));padding:12px 15px;color:var(--text-primary,#f0f0f5);font-weight:700;border:1px solid var(--border-glass,rgba(255,255,255,.1));border-bottom:2px solid var(--accent,#c9a84c)}
+.content th,.content td,table th,table td{padding:12px 15px;border:1px solid var(--border-glass,rgba(255,255,255,.1))}
+.content th,table th{color:var(--text-primary,#f0f0f5);font-weight:700;background:var(--bg-glass-strong,rgba(255,255,255,.08))}
+.content td,table td{color:var(--text-secondary,#a0a3b5)}
+.content tbody tr:nth-child(even),table tbody tr:nth-child(even){background:var(--bg-glass,rgba(255,255,255,.03))}
+.content tbody tr:hover,table tbody tr:hover{background:var(--bg-glass-hover,rgba(255,255,255,.06))}
+</style>
+</head>
+<body>
+<div class="liquid-glass-bg" aria-hidden="true">
+<div class="liquid-blob liquid-blob-1"></div><div class="liquid-blob liquid-blob-2"></div>
+<div class="liquid-blob liquid-blob-3"></div><div class="liquid-blob liquid-blob-4"></div>
+</div>
+<div id="particle-hero" class="particle-canvas-fullpage"></div>
+<div id="site-header">
+<noscript>
+<header><div class="container nav"><a class="logo" href="../">shiv<span class="dot">.</span>parmar</a><nav class="nav-links"><a href="../about">About</a><a href="../services">Services</a><a href="../work">Work</a><a href="../skills">Skills</a><a href="../experience">Experience</a><a href="../blog" class="active">Blog</a><a href="../contact">Contact</a></nav><div class="nav-right"><a class="nav-cta" href="../contact">Hire Me</a></div></div></header>
+</noscript>
+</div>
+<article><div class="container">
+<img decoding="async" loading="eager" fetchpriority="high" src="../images/blog/how-to-build-and-optimize-a-custom-wordpress-website-hero.svg" alt="How to Build and Optimize a Custom WordPress Website - WordPress development guide by Shiv Parmar" class="hero-img">
+<nav class="breadcrumb" aria-label="Breadcrumb">
+<a href="../">Home</a><span>/</span><a href="../blog">Blog</a><span>/</span>How to Build and Optimize a Custom WordPress Website
+</nav>
+<div class="date">2026-12-18 &middot; 13 min read</div>
+<h1>How to Build and Optimize a Custom WordPress Website</h1>
+<div class="toc" id="toc">
+<h3>Table of Contents</h3>
+<ul id="tocList">
+<li><a href="#section-0" title="What is a Custom WordPress Website?">What is a Custom WordPress Website?</a></li>
+<li><a href="#section-1" title="Why Custom WordPress Websites Matter in 2026">Why Custom WordPress Websites Matter in 2026</a></li>
+<li><a href="#section-2" title="Step-by-Step Guide to Building and Optimizing a Custom WordPress Website">Step-by-Step Guide to Building and Optimizing a Custom WordPress Website</a></li>
+<li><a href="#section-3" title="Best Practices for WordPress Performance, Security, and SEO">Best Practices for WordPress Performance, Security, and SEO</a></li>
+<li><a href="#section-4" title="Common Mistakes to Avoid">Common Mistakes to Avoid</a></li>
+<li><a href="#section-5" title="Conclusion">Conclusion</a></li>
+</ul>
+</div>
+<div class="content">
+
+<!-- AUTO_INTERNAL_LINKS -->
+<div class="related-inline" style="margin:0 0 28px;padding:16px 20px;background:var(--bg-glass);border:1px solid var(--border-glass);border-left:3px solid var(--accent);border-radius:var(--radius-md)">
+  <p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)">Related reading</p>
+  <nav class="related-inline-links" aria-label="Related posts" style="display:flex;flex-direction:column;gap:6px">
+      <a href="../blog/optimizing-wordpress-hosting-for-high-performance-sites" title="Optimize WordPress Hosting for Speed on KVM">Optimize WordPress Hosting for Speed on KVM</a>
+      <a href="../blog/auditing-and-customizing-free-wordpress-themes-safely" title="Auditing and Customizing Free WordPress Themes">Auditing and Customizing Free WordPress Themes</a>
+      <a href="../blog/building-custom-react-blocks-for-the-gutenberg-editor" title="Building Custom React Blocks for the Gutenberg">Building Custom React Blocks for the Gutenberg</a>
+      <a href="../blog/essential-wordpress-plugin-architecture-and-best-practices" title="WordPress Plugin Architecture Best Practices">WordPress Plugin Architecture Best Practices</a>
+  </nav>
+</div>
+<p>The digital landscape has little patience for slow, generic websites. For years, businesses relied on off-the-shelf themes bundled with heavyweight page builders, trading long-term performance and maintainability for quick setup. However, modern search engine algorithms, rigorous Core Web Vitals benchmarks, and sophisticated user expectations have rendered that approach obsolete. A sluggish, bloated site bleeds organic traffic and damages conversion rates.</p>
+
+<p>Building a custom WordPress website provides an antidote to digital stagnation. By architecting a bespoke theme from the ground up, writing clean templates, and streamlining your server environment, you eliminate hundreds of redundant scripts and database calls. The result is a lightning-fast, highly secure digital asset engineered specifically around your business goals, brand aesthetics, and content workflows.</p>
+
+<p>Whether you are an enterprise developer, an agency technical lead, or an ambitious site owner looking to break away from page builder constraints, this comprehensive <strong>WordPress guide</strong> offers an actionable roadmap. Below, you will explore every phase of engineering and fine-tuning custom <strong>wordpress websites</strong>—from local development and native block architecture to query tuning, edge caching, and technical search engine optimization.</p>
+
+<h2 id="section-0">What is a Custom WordPress Website?</h2>
+
+<p>A custom WordPress website is a tailored platform built using bespoke theme files, streamlined codebases, and custom functionality specifically designed for a single brand or operational use case. Unlike traditional implementations that rely on commercial multi-purpose themes (like Divi or Avada) and dozens of disconnected third-party plugins, custom <strong>WordPress</strong> builds leverage clean template hierarchies, native Block Editor (Gutenberg) components, and targeted PHP or headless architectures.</p>
+
+<p>At its core, a custom build avoids the "everything including the kitchen sink" philosophy. Off-the-shelf themes must include code for hundreds of layout variants, slider libraries, typography options, and animation scripts that your site will never use. In contrast, custom <strong>wordpress websites</strong> load only the exact markup, stylesheets, and scripts required for active templates.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Custom WordPress Website</th>
+      <th>Commercial Page Builder Theme</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Asset Overhead</strong></td>
+      <td>Only enqueues active styles and scripts (typically &lt; 100KB CSS/JS)</td>
+      <td>Loads global asset bundles, font libraries, and unused vendor scripts (&gt; 1.5MB)</td>
+    </tr>
+    <tr>
+      <td><strong>DOM Complexity</strong></td>
+      <td>Clean, semantic HTML5 with minimal nesting</td>
+      <td>Extensive wrapper <code>&lt;div&gt;</code> bloat generated by visual builder containers</td>
+    </tr>
+    <tr>
+      <td><strong>Core Web Vitals</strong></td>
+      <td>Near-perfect scores achievable out-of-the-box (LCP, INP, CLS)</td>
+      <td>Frequent struggles with Interaction to Next Paint (INP) and render delays</td>
+    </tr>
+    <tr>
+      <td><strong>Security Profile</strong></td>
+      <td>Minimal plugin dependencies; strictly defined attack surface</td>
+      <td>High vulnerability surface due to frequent third-party plugin updates</td>
+    </tr>
+    <tr>
+      <td><strong>Editorial Workflow</strong></td>
+      <td>Curated, intuitive Block Editor experience matching design guardrails</td>
+      <td>Cluttered visual editor interfaces prone to accidental layout breakage</td>
+    </tr>
+    <tr>
+      <td><strong>Lifecycle &amp; Maintenance</strong></td>
+      <td>Easier to refactor, version-control with Git, and deploy via CI/CD</td>
+      <td>Prone to breaking during major core or builder plugin version updates</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="section-1">Why Custom WordPress Websites Matter in 2026</h2>
+
+<p>The standard for technical execution on the web has shifted decisively. Search engines now evaluate site speed not merely as a minor tiebreaker, but as a fundamental metric of user satisfaction. With Google's enforcement of Interaction to Next Paint (INP) as a Core Web Vital, the sheer volume of JavaScript running on a page directly impacts organic rankings. Sites bogged down by bulky visual editors and unoptimized event listeners suffer from main-thread contention, driving users and search crawlers away.</p>
+
+<p>Furthermore, digital security continues to evolve. Monolithic installations running forty or fifty extraneous plugins are the primary vectors for supply-chain attacks, automated bot exploits, and SQL injection flaws. Custom development drastically cuts down plugin counts by replacing complex plugins with lightweight, native code snippets or core APIs. A site that runs on ten audited, purpose-built plugins is fundamentally more resilient than one relying on dozens of disparate add-ons.</p>
+
+<p>Finally, there is the reality of brand differentiation and editorial velocity. Modern teams need content publishing systems that allow copywriters and marketers to construct complex landing pages quickly without breaking brand typography, colors, or structural integrity. By building native, custom blocks within the WordPress Block Editor, developers give marketing teams maximum creative freedom within strict, design-system-approved boundaries.</p>
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Expert Help Available<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(20px,3vw,28px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Need Help Implementing This on Your WordPress Site?</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">I help businesses implement wordpress websites with clean code and best practices. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Help%20Request" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress help">Schedule a Meeting <span>&rarr;</span></a>
+</div>
+
+
+<h2 id="section-2">Step-by-Step Guide to Building and Optimizing a Custom WordPress Website</h2>
+
+<h3>Step 1: Establishing a Modern Local Development Stack</h3>
+<p>Modern WordPress engineering requires an isolated, version-controlled environment. Avoid developing directly on live hosting environments or primitive FTP setups. Instead, employ tools like Docker, DDEV, or LocalWP to mirror your production server's PHP version, MySQL configuration, and web server software (Nginx or Apache).</p>
+<p>Integrate Composer to manage external dependencies, core files, and third-party plugins as packages. Managing dependencies via a <code>composer.json</code> file ensures identical deployments across local, staging, and production servers, while keeping vendor code out of your main Git repository.</p>
+
+<h3>Step 2: Scaffolding a Lightweight Custom Theme Architecture</h3>
+<p>Begin with a minimal starter framework rather than an overcrowded parent theme. Underscores (<code>_s</code>) or custom blank canvases provide the necessary file structure without dictating CSS frameworks or design patterns. Your directory structure should remain logical and modular:</p>
+
+<pre><code>my-custom-theme/
+├── assets/
+│   ├── css/
+│   ├── js/
+│   └── images/
+├── inc/
+│   ├── custom-post-types.php
+│   ├── performance.php
+│   └── template-tags.php
+├── template-parts/
+│   ├── content-card.php
+│   └── header-navigation.php
+├── templates/
+│   └── template-case-study.php
+├── functions.php
+├── index.php
+├── single.php
+├── page.php
+└── style.css</code></pre>
+
+<p>Next, clean up WordPress core bloat right inside your theme's initialization logic. By default, WordPress injects inline emoji detection scripts, legacy embed wrappers, and generator tags into your document head. Strip these out using a dedicated <code>inc/performance.php</code> file:</p>
+
+<pre><code>&lt;?php
+/**
+ * Clean up redundant wp_head output and script bloat.
+ */
+namespace CustomTheme\Performance;
+
+function cleanup_head_assets() {
+    // Remove emojis
+    remove_action('wp_head', 'print_emoji_detection_script', 7);
+    remove_action('wp_print_styles', 'print_emoji_styles');
+    remove_action('admin_print_scripts', 'print_emoji_detection_script');
+    remove_action('admin_print_styles', 'print_emoji_styles');
+
+    // Remove legacy RSD and WLW manifest links
+    remove_action('wp_head', 'rsd_link');
+    remove_action('wp_head', 'wlwmanifest_link');
+
+    // Remove WordPress version generator meta tag
+    remove_action('wp_head', 'wp_generator');
+
+    // Remove shortlink and oEmbed discovery links
+    remove_action('wp_head', 'wp_shortlink_wp_head');
+    remove_action('wp_head', 'wp_oembed_add_discovery_links');
+    remove_action('wp_head', 'wp_oembed_add_host_js');
+}
+add_action('init', __NAMESPACE__ . '\\cleanup_head_assets');
+</code></pre>
+
+<h3>Step 3: Developing Native Gutenberg Blocks</h3>
+<p>Instead of installing heavy third-party page builders, leverage the native WordPress Block API or Advanced Custom Fields (ACF) PRO's block framework. This allows you to build custom UI components (hero sections, pricing tables, dynamic grids) that render semantic HTML and load their scoped CSS only when that block exists on the page.</p>
+<p>To register a performant native custom block with ACF, define a <code>block.json</code> file to decouple metadata from your PHP execution logic:</p>
+
+<pre><code>{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "custom/feature-grid",
+  "title": "Feature Grid",
+  "category": "layout",
+  "icon": "grid-view",
+  "description": "Displays a fast, semantic grid of core product features.",
+  "supports": {
+    "anchor": true,
+    "align": ["wide", "full"]
+  },
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "template-parts/blocks/feature-grid.php"
+  },
+  "style": "file:./feature-grid.css"
+}</code></pre>
+
+<p>Register the block inside your theme using <code>register_block_type()</code>. WordPress will automatically parse the block and enqueue <code>feature-grid.css</code> strictly on pages containing that block, preventing global stylesheet bloat:</p>
+
+<pre><code>&lt;?php
+// In functions.php or inc/blocks.php
+function register_custom_theme_blocks() {
+    register_block_type( get_template_directory() . '/blocks/feature-grid' );
+}
+add_action('init', 'register_custom_theme_blocks');
+</code></pre>
+
+<h3>Step 4: Writing Optimized Database Queries</h3>
+<p>Inefficient database queries are among the most common performance bottlenecks on WordPress websites. Using <code>query_posts()</code> or writing unindexed custom SQL introduces serious latency. Always utilize <code>WP_Query</code> with strict arguments, retrieve only the fields you need, and disable post count calculations when pagination is not required.</p>
+<p>Furthermore, high-traffic endpoints should leverage the WordPress Transients API to store expensive query responses in memory, bypassing the database altogether on repeated visits:</p>
+
+<pre><code>&lt;?php
+/**
+ * Retrieve featured portfolio items with transient caching.
+ *
+ * @return \WP_Query
+ */
+function get_cached_featured_projects() {
+    $cache_key = 'custom_featured_projects';
+    $projects  = get_transient($cache_key);
+
+    if (false === $projects) {
+        $args = [
+            'post_type'              =&gt; 'projects',
+            'posts_per_page'         =&gt; 6,
+            'post_status'            =&gt; 'publish',
+            'no_found_rows'          =&gt; true, // Disables pagination SQL_CALC_FOUND_ROWS
+            'update_post_meta_cache' =&gt; true,
+            'update_post_term_cache' =&gt; false,
+            'fields'                 =&gt; 'ids', // Fetch IDs only to keep memory lean
+        ];
+
+        $projects = new \WP_Query($args);
+
+        // Store result in cache for 12 hours
+        set_transient($cache_key, $projects, 12 * HOUR_IN_SECONDS);
+    }
+
+    return $projects;
+}
+</code></pre>
+
+<h3>Step 5: Modernizing Asset Pipelines and Front-End Loading</h3>
+<p>Modern front-end engineering demands compilation tools like Vite or esbuild to bundle, minify, and deduplicate your CSS and JavaScript files. When queuing assets in WordPress, eliminate render-blocking resources by applying <code>defer</code> or <code>async</code> attributes natively using the <code>wp_script_add_data</code> API or the <code>script_loader_tag</code> filter:</p>
+
+<pre><code>&lt;?php
+/**
+ * Enqueue production assets with non-blocking loading strategy.
+ */
+function custom_theme_enqueue_assets() {
+    $theme_version = wp_get_theme()-&gt;get('Version');
+
+    // Register primary compiled stylesheet
+    wp_enqueue_style(
+        'custom-main-style',
+        get_template_directory_uri() . '/dist/css/main.min.css',
+        [],
+        $theme_version
+    );
+
+    // Register modern ES module or deferred script
+    wp_enqueue_script(
+        'custom-app-js',
+        get_template_directory_uri() . '/dist/js/app.min.js',
+        [],
+        $theme_version,
+        [
+            'strategy'  =&gt; 'defer', // Modern WP 6.3+ deferred loading
+            'in_footer' =&gt; true,
+        ]
+    );
+}
+add_action('wp_enqueue_scripts', 'custom_theme_enqueue_assets');
+</code></pre>
+
+<p>For critical stylesheets, extract your Above-The-Fold (ATF) CSS rules and inject them directly into an inline <code>&lt;style&gt;</code> tag within the document head, loading your primary stylesheet asynchronously. This practice dramatically speeds up Largest Contentful Paint (LCP) and First Contentful Paint (FCP) metrics.</p>
+
+<h3>Step 6: Configuring Server Architecture and Persistent Caching</h3>
+<p>Code optimization is only half the battle; high-concurrency environments require an optimized server stack. Your hosting infrastructure should leverage PHP 8.2 or 8.3 with OPcache enabled, coupled with an Nginx reverse proxy or LiteSpeed web server.</p>
+<p>The single most transformative optimization for custom WordPress websites is <strong>Persistent Object Caching</strong> via Redis or Memcached. By default, WordPress performs database lookups on every single HTTP request to fetch site options, theme settings, user profiles, and post relationships. A persistent object cache retains these query outputs in system RAM across requests, reducing database hits from dozens per load to near zero.</p>
+
+<h3>Step 7: Implementing Custom Schema and Semantic SEO</h3>
+<p>Search engines crawl custom WordPress websites more efficiently when the underlying markup follows clean HTML5 semantic structures (<code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;aside&gt;</code>). Complement this structural integrity by programmatically outputting structured JSON-LD data tailored to your content models:</p>
+
+<pre><code>&lt;?php
+/**
+ * Output dynamic Article JSON-LD Schema in document head.
+ */
+function custom_output_article_schema() {
+    if (!is_singular('post')) {
+        return;
+    }
+
+    global $post;
+    $schema = [
+        '@context'         =&gt; 'https://schema.org',
+        '@type'            =&gt; 'BlogPosting',
+        'headline'         =&gt; get_the_title(),
+        'datePublished'    =&gt; get_the_date('c'),
+        'dateModified'     =&gt; get_the_modified_date('c'),
+        'mainEntityOfPage' =&gt; get_permalink(),
+        'author'           =&gt; [
+            '@type' =&gt; 'Person',
+            'name'  =&gt; get_the_author_meta('display_name', $post-&gt;post_author),
+        ],
+    ];
+
+    if (has_post_thumbnail()) {
+        $schema['image'] = wp_get_attachment_image_url(get_post_thumbnail_id(), 'full');
+    }
+
+    echo '&lt;script type="application/ld+json"&gt;' . wp_json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT) . '&lt;/script&gt;' . "\n";
+}
+add_action('wp_head', 'custom_output_article_schema');
+</code></pre>
+
+<h2 id="section-3">Best Practices for WordPress Performance, Security, and SEO</h2>
+
+<p>Executing an advanced build requires adhering to professional software development protocols. Building sustainable <strong>wordpress websites</strong> involves ongoing discipline around image handling, security isolation, and database optimization.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Discipline</th>
+      <th>Recommended Practice</th>
+      <th>Technical Impact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Media Delivery</strong></td>
+      <td>Implement next-gen WebP/AVIF formats and responsive <code>srcset</code> dimensions</td>
+      <td>Reduces initial payload by 60-80%; minimizes bandwidth usage and LCP delays</td>
+    </tr>
+    <tr>
+      <td><strong>Edge Caching</strong></td>
+      <td>Deploy full-page edge caching via Cloudflare Enterprise, Fastly, or QUIC.cloud</td>
+      <td>Delivers Time To First Byte (TTFB) under 100ms globally by serving HTML from edge PoPs</td>
+    </tr>
+    <tr>
+      <td><strong>Authentication Security</strong></td>
+      <td>Enforce Two-Factor Authentication (2FA) and relocate or rate-limit <code>wp-login.php</code></td>
+      <td>Prevents automated credential-stuffing and unauthorized admin access attempts</td>
+    </tr>
+    <tr>
+      <td><strong>API Management</strong></td>
+      <td>Disable public XML-RPC and restrict WordPress REST API access to authenticated users</td>
+      <td>Closes common DDOS amplification vectors and halts data scraping bots</td>
+    </tr>
+    <tr>
+      <td><strong>Database Hygiene</strong></td>
+      <td>Limit revisions to 3–5 per post via <code>WP_POST_REVISIONS</code>; schedule automated trash pruning</td>
+      <td>Maintains compact <code>wp_posts</code> and <code>wp_postmeta</code> tables, keeping index scans fast</td>
+    </tr>
+    <tr>
+      <td><strong>Code Versioning</strong></td>
+      <td>Maintain separate branches (dev, staging, main) and deploy via automated GitHub Actions</td>
+      <td>Eliminates direct-on-server edits, enables code reviews, and allows instant rollbacks</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Media and Font Optimization Strategies</h3>
+<p>Media assets represent the vast majority of transmitted bytes on the web. Always configure WordPress to automatically convert uploaded JPEGs and PNGs to modern formats like WebP or AVIF. Furthermore, ensure explicit <code>width</code> and <code>height</code> attributes are injected on every <code>&lt;img&gt;</code> element to reserve layout space and eliminate Cumulative Layout Shift (CLS).</p>
+<p>Self-host all web fonts instead of fetching them from external endpoints such as Google Fonts. External DNS lookups, TLS negotiations, and third-party tracking scripts degrade performance. Host fonts locally in <code>.woff2</code> format, utilize <code>font-display: swap</code>, and preload only the primary font weights in your header template.</p>
+
+<h3>Defensive Hardening Protocols</h3>
+<p>Secure your custom WordPress setup through environmental configuration before touching security plugins. In your root <code>wp-config.php</code> file, disable file editing inside the dashboard to stop compromised admin credentials from escalating into remote code execution:</p>
+
+<pre><code>// Disable dashboard theme and plugin file editor
+define( 'DISALLOW_FILE_EDIT', true );
+
+// Prevent unauthorized plugin and core updates via dashboard (enforce Git deploys)
+define( 'DISALLOW_FILE_MODS', true );
+</code></pre>
+
+<p>Pair this setting with strict file permissions on your web server: directories should remain <code>755</code>, files should be set to <code>644</code>, and your sensitive <code>wp-config.php</code> file should be restricted to <code>400</code> or <code>440</code> to prevent unauthorized reads by other system users.</p>
+
+<h2 id="section-4">Common Mistakes to Avoid</h2>
+
+<p>Even seasoned engineering teams can fall into habits that compromise their custom builds. Keep an eye out for these frequent mistakes when developing and optimizing custom <strong>wordpress websites</strong>:</p>
+
+<h3>1. Over-Engineering with Micro-Plugins for Basic PHP Tasks</h3>
+<p>A frequent error is installing third-party plugins for features that require only a few lines of PHP. Site managers often install distinct plugins to insert tracking pixels, generate custom post types, modify excerpt lengths, or add simple redirects. Each added plugin introduces code hooks, database checks, and prospective security vulnerabilities. Handle these routine updates via your custom starter theme's <code>inc/</code> folder or through a unified, version-controlled custom functionality plugin.</p>
+
+<h3>2. Neglecting Interaction to Next Paint (INP)</h3>
+<p>Many developers obsess over server-side load speeds while ignoring client-side execution efficiency. Loading multi-megabyte JavaScript libraries, complex sliders, un-debounced window scroll listeners, and un-optimized third-party tracking pixels (such as heatmaps and behavioral analytics) will lock the browser's main thread. Test real-world interaction responsiveness using the Chrome DevTools Performance panel, and offload analytics tracking to server-side containers via tools like Google Tag Manager Server-Side.</p>
+
+<h3>3. Querying Unconstrained Meta Keys</h3>
+<p>The core WordPress <code>wp_postmeta</code> database table is notoriously unindexed for complex value searches. Executing heavy queries using <code>meta_query</code> with multiple wildcards or non-indexed <code>meta_value</code> comparisons will force full table scans across millions of rows, slowing down your database server. If your custom application requires frequent querying and filtering across multiple custom parameters, create a dedicated custom relational database table with indexed columns, or integrate an external search index like Elasticsearch or Algolia.</p>
+
+<h3>4. Storing Dynamic Cache Items Without Invalidation Hooks</h3>
+<p>While transient caching significantly reduces database load, failing to clear stale data can lead to serious cache desynchronization. Always link transient cleanup routines to core save actions using hooks such as <code>save_post</code>, <code>edit_post</code>, or <code>deleted_post</code>:</p>
+
+<pre><code>&lt;?php
+/**
+ * Automatically purge transients when relevant posts are modified.
+ */
+function clear_featured_projects_cache( $post_id ) {
+    if ( get_post_type( $post_id ) === 'projects' ) {
+        delete_transient( 'custom_featured_projects' );
+    }
+}
+add_action( 'save_post', 'clear_featured_projects_cache' );
+add_action( 'deleted_post', 'clear_featured_projects_cache' );
+</code></pre>
+
+<h3>5. Modifying Core Files or Third-Party Parent Themes Directly</h3>
+<p>Never modify WordPress core files, vendor libraries, or third-party parent themes directly. Upstream updates will overwrite these changes, causing immediate styling regressions or breaking custom functionality. Always isolate your custom code inside a bespoke theme or standalone plugin, extending core functionality strictly through published action hooks, filters, and standard APIs.</p>
+
+
+<div style="background:var(--bg-glass);backdrop-filter:blur(var(--blur-lg));-webkit-backdrop-filter:blur(var(--blur-lg));border:1px solid var(--border-glass);padding:48px 32px;border-radius:var(--radius-xl);text-align:center;position:relative;overflow:hidden;margin:40px 0 32px">
+<div style="position:absolute;top:0;left:0;right:0;height:1px;background:var(--gradient-accent);opacity:0.5"></div>
+<p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;justify-content:center;gap:12px"><span style="width:24px;height:1px;background:var(--accent)"></span>Open to work<span style="width:24px;height:1px;background:var(--accent)"></span></p>
+<h3 style="margin:0 0 12px;font-size:clamp(22px,3vw,32px);font-weight:800;color:var(--text-primary);letter-spacing:-0.02em">Hire a WordPress Developer Who Delivers Results</h3>
+<p style="margin:0 auto 24px;max-width:480px;font-size:15px;color:var(--text-secondary);line-height:1.7">From custom themes to WooCommerce stores, I build WordPress sites that perform. Available worldwide.</p>
+<a href="mailto:parmarshiv1101@gmail.com?subject=WordPress%20Project%20Inquiry" style="display:inline-flex;align-items:center;gap:8px;background:var(--gradient-accent);color:#000;padding:14px 32px;border-radius:var(--radius-md);font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 4px 20px rgba(201,168,76,0.3);transition:all 0.3s" title="Email Shiv Parmar for WordPress projects">Get Free Quote <span>&rarr;</span></a>
+</div>
+
+<h2 id="section-5">Conclusion</h2>
+<p>Building and optimizing custom <strong>wordpress websites</strong> requires more than just choosing an off-the-shelf theme and adding plugins; it demands strategic planning, clean development practices, and focused performance tuning. By following this <strong>WordPress guide</strong>, you now have the foundational roadmap needed to create a fast, secure, and scalable digital presence tailored specifically to your business goals. From implementing custom theme architecture to optimizing Core Web Vitals, every small technical refinement contributes to a superior user experience and stronger search engine rankings.</p>
+
+<p>While the steps outlined here provide the blueprint, executing a bespoke, high-performance website can be complex, technical, and time-intensive. Ensuring your <strong>WordPress</strong> site remains secure, responsive, and primed for conversions often requires specialized expertise—especially when dealing with custom functionalities, API integrations, and advanced speed optimizations.</p>
+
+<p>If you need expert assistance turning your vision into a reality, <strong>Shiv Parmar</strong> is available for custom WordPress development work worldwide. Whether you are launching a completely custom build from scratch, modernizing an existing site, or seeking deep technical optimization, Shiv delivers reliable, high-impact digital solutions. Reach out today to start the conversation and build a custom website that sets your brand apart.</p>
+</div>
+
+<div class="tags">
+<a href="/blog" class="tag">wordpress websites</a>
+<a href="/blog" class="tag">WordPress</a>
+<a href="/blog" class="tag">WordPress guide</a>
+</div>
+
+<!-- AUTO_AUTHOR_BOX -->
+<div class="author-box">
+<img decoding="async" loading="lazy" src="../images/shiv-parmar-wordpress-developer.jpg" alt="Shiv Parmar - WordPress Developer" title="Shiv Parmar - WordPress Developer">
+<div class="author-info">
+<h4>Shiv Parmar</h4>
+<p>WordPress Developer with global experience. Specializing in custom themes, WooCommerce, and high-performance WordPress sites.</p>
+<div class="author-social">
+<a href="https://linkedin.com/in/shiv-parmar" target="_blank" rel="noopener" title="Connect with Shiv Parmar on LinkedIn">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+LinkedIn</a>
+<a href="https://github.com/shivparmar1101" target="_blank" rel="noopener" title="View Shiv Parmar's GitHub Profile">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+GitHub</a>
+<a href="mailto:parmarshiv1101@gmail.com" title="Email Shiv Parmar">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+Email</a>
+</div>
+</div>
+</div>
+
+<div class="related-blogs">
+<h3>Related Posts</h3>
+<div class="related-grid" id="relatedBlogs">
+<div class="related-card">
+<div class="date">2026-12-18 &middot; 8 min read</div>
+<h4><a href="../blog/the-ultimate-wordpress-architecture-setup-guide-for-2026" title="The Ultimate WordPress Architecture &amp;amp; Setup">The Ultimate WordPress Architecture &amp;amp; Setup</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-17 &middot; 8 min read</div>
+<h4><a href="../blog/woocommerce-prepares-native-agentic-ai-integration" title="WooCommerce Prepares Native Agentic AI">WooCommerce Prepares Native Agentic AI</a></h4>
+</div>
+<div class="related-card">
+<div class="date">2026-12-16 &middot; 8 min read</div>
+<h4><a href="../blog/gutenberg-22-7-prepares-wordpress-for-ai-publishing" title="Gutenberg 22.7 Prepares WordPress for AI">Gutenberg 22.7 Prepares WordPress for AI</a></h4>
+</div>
+</div>
+</div>
+</div></article>
+
+<section id="contact" class="cta-section" aria-labelledby="contact-heading">
+<div class="container">
+<div class="contact-grid">
+<div class="form-card reveal">
+<h3>Let's Work Together</h3>
+<form id="contactForm" novalidate>
+<div class="form-row"><label for="name">Full Name *</label><input type="text" id="name" name="name" placeholder="John Doe" required></div>
+<div class="form-row"><label for="email">Email Address *</label><input type="email" id="email" name="email" placeholder="john@example.com" required></div>
+<div class="form-row"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="+91 00000 00000"></div>
+<div class="form-row"><label for="subject">Subject *</label><select id="subject" name="subject" required><option value="" disabled selected>Select an inquiry type</option><option value="General Inquiry">General Inquiry</option><option value="Project Request">Project Request</option><option value="Collaboration">Collaboration</option><option value="Freelance Work">Freelance Work</option><option value="Other">Other</option></select></div>
+<div class="form-row"><label for="budget">Budget Range</label><select id="budget" name="budget"><option value="" disabled selected>Select your budget</option><option value="Under $500">Under $500</option><option value="$500 - $1,500">$500 - $1,500</option><option value="$1,500 - $5,000">$1,500 - $5,000</option><option value="$5,000 - $15,000">$5,000 - $15,000</option><option value="Above $15,000">Above $15,000</option></select></div>
+<div class="form-row"><label for="message">Project Details *</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project, goals, and timeline..." required></textarea></div>
+<button class="btn btn-primary" type="submit">Send Message <span class="arrow">&rarr;</span></button>
+<p class="form-note" id="formStatus">Your message will be sent directly to my email &mdash; I'll respond within 24 hours.</p>
+</form>
+</div>
+<div class="contact-info">
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="36" height="26" rx="3"/><path d="M6 14l18 11 18-11"/></svg></div>
+<div><strong>Email</strong><a href="mailto:parmarshiv1101@gmail.com" title="Send email to Shiv Parmar">parmarshiv1101@gmail.com</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="5"/><path d="M16 21v15"/><circle cx="16" cy="15" r="2.5" fill="currentColor" stroke="none"/><path d="M24 21v15"/><path d="M24 27c0-4 2-6 5-6s5 2 5 6v9"/></svg></div>
+<div><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/shiv-parmar/" target="_blank" rel="noopener noreferrer" title="Connect with Shiv Parmar on LinkedIn">linkedin.com/in/shiv-parmar</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="currentColor" stroke="none" aria-hidden="true"><path d="M24 4C12.95 4 4 12.95 4 24c0 8.84 5.74 16.34 13.7 18.98 1 .18 1.37-.44 1.37-.98v-3.46c-5.57 1.22-6.74-2.68-6.74-2.68-.91-2.31-2.22-2.93-2.22-2.93-1.81-1.24.14-1.21.14-1.21 2 .14 3.06 2.06 3.06 2.06 1.78 3.05 4.67 2.16 5.81 1.65.18-1.29.7-2.16 1.27-2.66-4.45-.5-9.12-2.22-9.12-9.9 0-2.19.78-3.98 2.06-5.38-.2-.5-.9-2.52.2-5.25 0 0 1.68-.54 5.5 2.06a19.16 19.16 0 0 1 10 0c3.82-2.6 5.5-2.06 5.5-2.06 1.1 2.73.4 4.75.2 5.25 1.28 1.4 2.06 3.19 2.06 5.38 0 7.7-4.68 9.39-9.14 9.88.72.62 1.36 1.85 1.36 3.73v5.54c0 .55.37 1.17 1.38.98C38.27 40.34 44 32.84 44 24 44 12.95 35.05 4 24 4Z"/></svg></div>
+<div><strong>GitHub</strong><a href="https://github.com/shivparmar1101/shiv-parmar-portfolio" target="_blank" rel="noopener noreferrer" title="View Shiv Parmar's Portfolio on GitHub">github.com/shivparmar1101</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8h-2a3 3 0 0 0-3 3v2c0 14 10 24 24 24h2a3 3 0 0 0 3-3v-3l-5-3-3 2a18 18 0 0 1-9-9l2-3-3-5z"/></svg></div>
+<div><strong>Phone</strong><a href="tel:+917359411663" title="Call Shiv Parmar">+91 73594 11663</a></div>
+</div>
+<div class="contact-card reveal">
+<div class="contact-icon"><svg class="contact-svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44S40 30 40 20a16 16 0 1 0-32 0c0 10 16 24 16 24Z"/><circle cx="24" cy="20" r="5"/></svg></div>
+<div><strong>Location</strong><span>Available Worldwide &middot; Remote-ready</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../includes.js?v=e8193bf0" defer></script><script src="../particle-bg.js?v=4f692920" defer></script><script src="../script.js?v=58e33b2a" defer></script><script src="../spatial-tilt.js?v=94b6438b" defer></script>
+</body>
+</html>
