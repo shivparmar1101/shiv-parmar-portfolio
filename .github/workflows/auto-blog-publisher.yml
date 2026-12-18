@@ -67,8 +67,20 @@ jobs:
           fi
 
       - name: Verify blog is live on Netlify
+        id: verify
         run: |
-          LATEST_BLOG=$(git diff --name-only HEAD~1 2>/dev/null | grep "^blog/.*\.html$" | head -1 || true)
+          MSG=$(git log -1 --pretty=%s)
+          if [ "$MSG" != "Auto: Publish new blog post" ]; then
+            echo "Last commit is not a new publish ($MSG) - skipping live check"
+            exit 0
+          fi
+
+          # --diff-filter=A: only a genuinely NEW post file. Without it head -1
+          # sorts changed blog files alphabetically and picks a modified
+          # related-post (2026-12-17: picked agentic-commerce... instead of the
+          # new woocommerce post); that old file's .html 301s to the extensionless
+          # URL, so curl without -L saw 301 forever and failed a healthy publish.
+          LATEST_BLOG=$(git diff --name-only --diff-filter=A HEAD~1 HEAD 2>/dev/null | grep "^blog/.*\.html$" | head -1 || true)
 
           if [ -z "$LATEST_BLOG" ]; then
             echo "No new blog file in this commit - skipping live check"
@@ -76,11 +88,14 @@ jobs:
           fi
 
           SLUG=$(basename "$LATEST_BLOG" .html)
-          URL="https://shiv-parmar-portfolio.netlify.app/blog/${SLUG}.html"
+          echo "slug=${SLUG}" >> "$GITHUB_OUTPUT"
+          # Poll the canonical extensionless URL (what Google indexes) and follow
+          # redirects, so an .html 301 can never wedge the check again.
+          URL="https://shiv-parmar-portfolio.netlify.app/blog/${SLUG}"
           echo "Waiting for Netlify deploy: $URL"
 
           for i in $(seq 1 40); do
-            STATUS=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$URL" || echo "000")
+            STATUS=$(curl -sL -o /dev/null -w "%{http_code}" --max-time 20 "$URL" || echo "000")
             echo "attempt ${i}/40 -> ${STATUS}"
             if [ "$STATUS" = "200" ]; then
               echo "LIVE: $URL"
@@ -111,7 +126,7 @@ jobs:
             exit 0
           fi
 
-          LATEST=$(git diff --name-only HEAD~1 HEAD | grep "^blog/.*\.html$" | head -1 || true)
+          LATEST=$(git diff --name-only --diff-filter=A HEAD~1 HEAD | grep "^blog/.*\.html$" | head -1 || true)
           if [ -z "$LATEST" ]; then
             echo "No new blog file in this commit - skipping email"
             exit 0
@@ -150,7 +165,7 @@ jobs:
             echo "Last commit is not a new publish ($MSG) - skipping"
             exit 0
           fi
-          LATEST=$(git diff --name-only HEAD~1 | grep "^blog/.*\.html$" | head -1 || true)
+          LATEST=$(git diff --name-only --diff-filter=A HEAD~1 HEAD | grep "^blog/.*\.html$" | head -1 || true)
           if [ -z "$LATEST" ]; then
             echo "No new blog file in this commit - skipping"
             exit 0
@@ -164,4 +179,7 @@ jobs:
         if: failure()
         env:
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          # Set only when the verify step ran (post committed, live check failed)
+          # so the email reports the ACTUAL post instead of the queue's next item.
+          FAIL_SLUG: ${{ steps.verify.outputs.slug }}
         run: node scripts/send-failure-email.js

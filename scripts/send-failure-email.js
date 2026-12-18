@@ -32,16 +32,32 @@ function esc(s) {
 }
 
 function buildPayload() {
+  // FAIL_SLUG is set by the workflow's verify step when the post WAS committed
+  // but the live check failed. In that case the queue's first pending item is a
+  // DIFFERENT post (the next one), so never fall back to it - read the real
+  // title from the committed file instead.
+  const verifySlug = process.env.FAIL_SLUG || '';
   let title = process.env.FAIL_TITLE || '';
-  let slug = process.env.FAIL_SLUG || '';
-  if (!title) {
+  let slug = verifySlug;
+  if (verifySlug && !title) {
+    try {
+      const html = fs.readFileSync(path.join(__dirname, '..', 'blog', verifySlug + '.html'), 'utf-8');
+      const m = html.match(/<title>([\s\S]*?)<\/title>/);
+      if (m) title = m[1].trim();
+    } catch (e) { /* fall through */ }
+  }
+  if (!title && !verifySlug) {
     try {
       const q = JSON.parse(fs.readFileSync(QUEUE_FILE, 'utf-8'));
       const b = q.blogs.find(x => x.status === 'pending');
       if (b) { title = b.title; slug = slug || b.slug; }
     } catch (e) { /* leave empty */ }
   }
-  if (!title) title = '(queue empty)';
+  if (!title) title = verifySlug ? verifySlug : '(queue empty)';
+
+  // Verify failures mean the post is committed and probably live - saying
+  // "NOT published" would be false (that's what the 2026-12-17 email claimed).
+  const published = Boolean(verifySlug);
 
   const server = process.env.GITHUB_SERVER_URL || 'https://github.com';
   const repo = process.env.GITHUB_REPOSITORY || 'shivparmar1101/shiv-parmar-portfolio';
@@ -59,7 +75,9 @@ function buildPayload() {
     '<div style="font-family:Inter,sans-serif;max-width:600px;margin:0 auto;background:#000;color:#f0f0f0;border-radius:12px;overflow:hidden;border:1px solid #333">' +
     '<div style="background:#c0392b;padding:20px;text-align:center"><h1 style="color:#fff;margin:0;font-size:22px">Blog Publish Failed</h1></div>' +
     '<div style="padding:24px">' +
-    '<p style="color:#aaa;font-size:14px;margin:0 0 4px">2 attempts failed &mdash; this blog was <strong style="color:#e74c3c">NOT published</strong>:</p>' +
+    (published
+      ? '<p style="color:#aaa;font-size:14px;margin:0 0 4px">The post was <strong style="color:#2ecc71">committed and pushed</strong>, but the <strong style="color:#e67e22">live check failed</strong> &mdash; it may already be on the site:</p>'
+      : '<p style="color:#aaa;font-size:14px;margin:0 0 4px">2 attempts failed &mdash; this blog was <strong style="color:#e74c3c">NOT published</strong>:</p>') +
     '<h2 style="color:#f0f0f0;margin:4px 0 16px;font-size:19px">' + esc(title) + '</h2>' +
     '<table style="width:100%;font-size:13px;color:#888;border-collapse:collapse">' +
     '<tr><td style="padding:6px 0">Time</td><td style="text-align:right">' + esc(when) + '</td></tr>' +
@@ -67,15 +85,17 @@ function buildPayload() {
     '</table>' +
     '<div style="text-align:center;margin:24px 0"><a href="' + esc(runUrl) + '" style="display:inline-block;background:#c9a84c;color:#000;padding:12px 24px;border-radius:8px;text-decoration:none;font-weight:600">View Logs</a></div>' +
     blogLink +
-    '<p style="color:#555;font-size:11px;text-align:center;margin-top:20px">This slot was missed. Re-run the workflow manually or wait for the next scheduled slot.</p>' +
+    (published
+      ? '<p style="color:#555;font-size:11px;text-align:center;margin-top:20px">Check the post URL above - if it loads, everything is fine and only the Netlify poll timed out.</p>'
+      : '<p style="color:#555;font-size:11px;text-align:center;margin-top:20px">This slot was missed. Re-run the workflow manually or wait for the next scheduled slot.</p>') +
     '</div></div>';
 
   return {
     from: FROM,
     to: TO,
-    subject: prefix + 'Blog Publish FAILED: ' + title,
+    subject: prefix + (published ? 'Blog Publish CHECK FAILED (post may be live): ' : 'Blog Publish FAILED: ') + title,
     html,
-    meta: { title, slug, when, runUrl, workflow }
+    meta: { title, slug, when, runUrl, workflow, published }
   };
 }
 
