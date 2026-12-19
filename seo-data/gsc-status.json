@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T13:43:45.687Z",
+  "generatedAt": "2026-12-19T13:05:36.455Z",
   "siteUrl": "https://shiv-parmar-portfolio.netlify.app/",
-  "sitemapUrls": 126,
-  "inspected": 126,
-  "indexed": 118,
+  "sitemapUrls": 127,
+  "inspected": 127,
+  "indexed": 119,
   "notIndexed": 8,
   "rateLimited": false,
   "blockers": [],
@@ -18,7 +18,7 @@
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-cron-jobs-complete-guide",
       "lastmod": "2026-10-20",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed"
+      "coverageState": "URL is unknown to Google"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-image-optimization-for-speed",
@@ -27,16 +27,10 @@
       "coverageState": "URL is unknown to Google"
     },
     {
-      "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection",
-      "lastmod": "2026-10-20",
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed"
-    },
-    {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/progressive-web-apps-wordpress-pwa-guide",
       "lastmod": "2026-11-05",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed"
+      "coverageState": "URL is unknown to Google"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/cisa-warns-hackers-are-exploiting-wordpress-update-flaw",
@@ -46,132 +40,133 @@
     }
   ],
   "lastInspected": {
-    "https://shiv-parmar-portfolio.netlify.app/category": "2026-12-18T13:30:32.914Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-notes-block-level-collaboration": "2026-12-18T13:36:37.991Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide": "2026-12-18T13:36:44.340Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/rank-google-ai-overviews-wordpress-optimization": "2026-12-18T13:36:50.768Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai": "2026-12-18T13:36:57.120Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/faq-schema-ai-search-wordpress-guide": "2026-12-18T13:37:03.468Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/zero-click-searches-wordpress-ai-strategy": "2026-12-18T13:37:09.836Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/agentic-commerce-ai-agents-woocommerce": "2026-12-18T13:37:16.430Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-mcp-connect-ai-assistants": "2026-12-18T13:37:23.001Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/stripe-agentic-commerce-protocol-woocommerce": "2026-12-18T13:37:29.344Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/make-woocommerce-ai-agent-readable-guide": "2026-12-18T13:37:35.722Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-visual-revisions-complete-guide": "2026-12-18T13:37:42.056Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-font-manager-custom-fonts": "2026-12-18T13:37:48.444Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-breadcrumb-block-native-seo": "2026-12-18T13:37:54.795Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks": "2026-12-18T13:38:01.156Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-view-transitions-smooth-animations": "2026-12-18T13:38:07.505Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-speculative-loading-7-1-guide": "2026-12-18T13:38:14.081Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/progressive-web-apps-wordpress-pwa-guide": "2026-12-18T13:38:20.711Z",
-    "https://shiv-parmar-portfolio.netlify.app/about": "2026-12-18T13:29:47.927Z",
-    "https://shiv-parmar-portfolio.netlify.app/contact": "2026-12-18T13:30:45.659Z",
-    "https://shiv-parmar-portfolio.netlify.app/": "2026-12-18T13:29:41.429Z",
-    "https://shiv-parmar-portfolio.netlify.app/services": "2026-12-18T13:29:54.301Z",
-    "https://shiv-parmar-portfolio.netlify.app/work": "2026-12-18T13:30:00.672Z",
-    "https://shiv-parmar-portfolio.netlify.app/projects": "2026-12-18T13:30:07.443Z",
-    "https://shiv-parmar-portfolio.netlify.app/skills": "2026-12-18T13:30:13.770Z",
-    "https://shiv-parmar-portfolio.netlify.app/experience": "2026-12-18T13:30:20.124Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog": "2026-12-18T13:30:26.488Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress": "2026-12-18T13:30:39.248Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/building-a-wordpress-rest-api-from-scratch": "2026-12-18T13:30:52.087Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-vs-elementor-which-is-better-in-2026": "2026-12-18T13:30:58.431Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-cart-abandonment-recovery": "2026-12-18T13:31:04.814Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-a-wordpress-membership-site": "2026-12-18T13:31:11.157Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-caching-plugins-compared-2026": "2026-12-18T13:31:17.515Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-shipping-zones-setup-guide": "2026-12-18T13:31:23.860Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-wordpress-mega-menu": "2026-12-18T13:31:30.227Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-debug-wordpress-like-a-pro": "2026-12-18T13:31:36.641Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-set-up-wordpress-staging-environment": "2026-12-18T13:31:43.066Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-filter-setup-guide": "2026-12-18T13:31:49.501Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-coupon-system-complete-guide": "2026-12-18T13:31:55.892Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-bundles-setup": "2026-12-18T13:32:02.247Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-migration-guide-local-to-production": "2026-12-18T13:32:09.090Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-payment-gateway-comparison-2026": "2026-12-18T13:32:15.671Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/core-web-vitals-2026-wordpress-checklist": "2026-12-18T13:38:27.119Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-ai-plugins-wordpress-2026-tested": "2026-12-18T13:38:33.700Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-multisite-configuration-tips": "2026-12-18T13:32:22.258Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-a-wordpress-booking-system": "2026-12-18T13:32:28.779Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-block-theme-development-guide": "2026-12-18T13:32:35.156Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-rest-api-authentication-methods": "2026-12-18T13:32:41.551Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-tax-configuration-guide": "2026-12-18T13:32:47.914Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-custom-css-to-wordpress-without-plugin": "2026-12-18T13:32:54.337Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-security-headers-configuration": "2026-12-18T13:33:00.701Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-variation-best-practices": "2026-12-18T13:33:07.397Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-user-role-management-guide": "2026-12-18T13:33:13.780Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-schema-markup-to-wordpress": "2026-12-18T13:33:20.138Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-speed-up-woocommerce-product-pages": "2026-12-18T13:33:26.502Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-ai-content-workflow-gemini-claude": "2026-12-18T13:38:40.044Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-inventory-management-best-practices": "2026-12-18T13:33:32.881Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-cron-jobs-complete-guide": "2026-12-18T13:33:39.217Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-database-backup-strategies": "2026-12-18T13:33:45.563Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-block-development": "2026-12-18T13:33:51.969Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-image-optimization-for-speed": "2026-12-18T13:33:58.530Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-seo-technical-checklist": "2026-12-18T13:34:04.906Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-core-web-vitals-inp-optimization-guide-2026": "2026-12-18T13:34:11.310Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-3-security-release-guide": "2026-12-18T13:34:17.876Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/bricksforge-critical-vulnerability-fix-guide": "2026-12-18T13:34:24.229Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/elementor-csrf-vulnerability-2-million-sites": "2026-12-18T13:34:30.594Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-plugin-auto-update-cooldown-protect-shire": "2026-12-18T13:34:36.937Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-mcp-plugins-2026-tested-compared": "2026-12-18T13:34:43.303Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/ai-visibility-tracking-chatgpt-gemini": "2026-12-18T13:38:46.446Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-mcp-oauth-2-1-secure-ai-access": "2026-12-18T13:34:49.674Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/connect-claude-to-wordpress-via-mcp-setup": "2026-12-18T13:34:56.119Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/manage-wordpress-with-chatgpt-mcp-plugin-2026": "2026-12-18T13:35:02.479Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-plugins-2026-top-30-ranked": "2026-12-18T13:35:08.836Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-ai-to-wordpress-complete-guide-2026": "2026-12-18T13:35:15.174Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-11-1-new-features-setup-guide-2026": "2026-12-18T13:35:21.530Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-ai-client-complete-setup-guide-2026": "2026-12-18T13:35:27.924Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-themes-2026-speed-design-compared": "2026-12-18T13:35:34.287Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-booking-plugins-2026-tested": "2026-12-18T13:35:40.633Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-migration-plugins-2026-tested": "2026-12-18T13:35:46.982Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection": "2026-12-18T13:35:53.348Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared": "2026-12-18T13:35:59.717Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-mary-lou-feature-breakdown": "2026-12-18T13:36:06.074Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/content-optimization-ai-humans-llms": "2026-12-18T13:38:52.786Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings": "2026-12-18T13:36:12.453Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-abilities-api-build-ai-features": "2026-12-18T13:36:18.831Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-image-processing-webassembly": "2026-12-18T13:36:25.215Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-command-palette-master-ctrl-k": "2026-12-18T13:36:31.628Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-login-security-2fa-brute-force": "2026-12-18T13:38:59.173Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/cisa-warns-hackers-are-exploiting-wordpress-update-flaw": "2026-12-18T13:39:05.548Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/cloudflare-explains-its-migration-to-emdash-cms": "2026-12-18T13:39:11.954Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-seo-plugin-vulnerability-exposes-sites-to-backdoors": "2026-12-18T13:39:18.452Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-vs-wp-engine-conflict-impact-on-developers": "2026-12-18T13:39:25.036Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-features-what-developers-need-to-know": "2026-12-18T13:39:31.374Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-market-share-drops-for-six-consecutive-months": "2026-12-18T13:39:37.962Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/new-wordpress-security-initiative-targets-plugins-and-themes": "2026-12-18T13:39:44.296Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-become-a-modern-wordpress-developer": "2026-12-18T13:39:50.645Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-logo-brand-guidelines-and-svg-code-usage": "2026-12-18T13:39:57.066Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/essential-wordpress-plugin-architecture-and-best-practices": "2026-12-18T13:40:03.441Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-safely-upgrade-to-the-latest-wordpress-release": "2026-12-18T13:40:10.014Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/optimizing-wordpress-hosting-for-high-performance-sites": "2026-12-18T13:40:16.607Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-install-wordpress-using-wp-cli-and-docker": "2026-12-18T13:40:22.987Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/mastering-core-wordpress-development-concepts": "2026-12-18T13:40:29.483Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/modern-woocommerce-development-strategies-for-2026": "2026-12-18T13:40:35.819Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-custom-woocommerce-extensions": "2026-12-18T13:40:42.196Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/programmatically-customizing-woocommerce-memberships": "2026-12-18T13:40:48.563Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/customizing-checkout-logos-in-woocommerce-themes": "2026-12-18T13:40:54.901Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/building-scalable-e-commerce-sites-with-woocommerce": "2026-12-18T13:41:01.277Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/developing-custom-block-themes-for-woocommerce": "2026-12-18T13:41:07.636Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor": "2026-12-18T13:41:14.208Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-securely-upload-and-deploy-wordpress-plugins": "2026-12-18T13:41:20.630Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide": "2026-12-18T13:41:27.213Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code": "2026-12-18T13:41:33.554Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-sell-premium-wordpress-plugins-independently": "2026-12-18T13:41:39.913Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository": "2026-12-18T13:41:46.305Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/how-theme-detectors-analyze-wordpress-site-styling": "2026-12-18T13:41:52.649Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely": "2026-12-18T13:41:59.046Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/using-theme-generators-to-scaffold-custom-wp-themes": "2026-12-18T13:42:05.393Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes": "2026-12-18T13:42:11.951Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/active-zero-day-flaw-found-in-wp-rocket-plugin": "2026-12-18T13:43:00.372Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wp2shell-vulnerabilities-actively-exploited-in-the-wild": "2026-12-18T13:43:06.952Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-plugin-compromised-to-backdoor-wordpress-sites": "2026-12-18T13:43:13.340Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/critical-bricksforge-flaw-exploited-in-wordpress-attacks": "2026-12-18T13:43:19.914Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-parent-company-lays-off-30-staff-in-november": "2026-12-18T13:43:26.257Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/gutenberg-22-7-prepares-wordpress-for-ai-publishing": "2026-12-18T13:43:32.643Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-prepares-native-agentic-ai-integration": "2026-12-18T13:43:39.068Z",
-    "https://shiv-parmar-portfolio.netlify.app/blog/the-ultimate-wordpress-architecture-setup-guide-for-2026": "2026-12-18T13:43:45.486Z"
+    "https://shiv-parmar-portfolio.netlify.app/category": "2026-12-19T12:52:45.437Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-notes-block-level-collaboration": "2026-12-19T12:58:57.250Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide": "2026-12-19T12:59:03.764Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/rank-google-ai-overviews-wordpress-optimization": "2026-12-19T12:59:10.256Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai": "2026-12-19T12:59:16.827Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/faq-schema-ai-search-wordpress-guide": "2026-12-19T12:59:23.311Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/zero-click-searches-wordpress-ai-strategy": "2026-12-19T12:59:29.922Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/agentic-commerce-ai-agents-woocommerce": "2026-12-19T12:59:36.481Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-mcp-connect-ai-assistants": "2026-12-19T12:59:42.989Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/stripe-agentic-commerce-protocol-woocommerce": "2026-12-19T12:59:49.489Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/make-woocommerce-ai-agent-readable-guide": "2026-12-19T12:59:56.038Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-visual-revisions-complete-guide": "2026-12-19T13:00:02.548Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-font-manager-custom-fonts": "2026-12-19T13:00:09.101Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-breadcrumb-block-native-seo": "2026-12-19T13:00:15.644Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks": "2026-12-19T13:00:22.149Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-view-transitions-smooth-animations": "2026-12-19T13:00:28.678Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-speculative-loading-7-1-guide": "2026-12-19T13:00:35.200Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/progressive-web-apps-wordpress-pwa-guide": "2026-12-19T13:00:41.752Z",
+    "https://shiv-parmar-portfolio.netlify.app/about": "2026-12-19T12:51:59.366Z",
+    "https://shiv-parmar-portfolio.netlify.app/contact": "2026-12-19T12:52:58.468Z",
+    "https://shiv-parmar-portfolio.netlify.app/": "2026-12-19T12:51:52.848Z",
+    "https://shiv-parmar-portfolio.netlify.app/services": "2026-12-19T12:52:05.928Z",
+    "https://shiv-parmar-portfolio.netlify.app/work": "2026-12-19T12:52:12.640Z",
+    "https://shiv-parmar-portfolio.netlify.app/projects": "2026-12-19T12:52:19.308Z",
+    "https://shiv-parmar-portfolio.netlify.app/skills": "2026-12-19T12:52:25.890Z",
+    "https://shiv-parmar-portfolio.netlify.app/experience": "2026-12-19T12:52:32.412Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog": "2026-12-19T12:52:38.921Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress": "2026-12-19T12:52:51.955Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/building-a-wordpress-rest-api-from-scratch": "2026-12-19T12:53:04.979Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-vs-elementor-which-is-better-in-2026": "2026-12-19T12:53:11.514Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-cart-abandonment-recovery": "2026-12-19T12:53:18.049Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-a-wordpress-membership-site": "2026-12-19T12:53:24.564Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-caching-plugins-compared-2026": "2026-12-19T12:53:31.081Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-shipping-zones-setup-guide": "2026-12-19T12:53:37.594Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-wordpress-mega-menu": "2026-12-19T12:53:44.095Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-debug-wordpress-like-a-pro": "2026-12-19T12:53:50.606Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-set-up-wordpress-staging-environment": "2026-12-19T12:53:57.105Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-filter-setup-guide": "2026-12-19T12:54:03.625Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-coupon-system-complete-guide": "2026-12-19T12:54:10.138Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-bundles-setup": "2026-12-19T12:54:16.678Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-migration-guide-local-to-production": "2026-12-19T12:54:23.191Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-payment-gateway-comparison-2026": "2026-12-19T12:54:29.689Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/core-web-vitals-2026-wordpress-checklist": "2026-12-19T13:00:48.272Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-ai-plugins-wordpress-2026-tested": "2026-12-19T13:00:54.807Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-multisite-configuration-tips": "2026-12-19T12:54:36.223Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-a-wordpress-booking-system": "2026-12-19T12:54:42.729Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-block-theme-development-guide": "2026-12-19T12:54:49.243Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-rest-api-authentication-methods": "2026-12-19T12:54:55.759Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-tax-configuration-guide": "2026-12-19T12:55:02.294Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-custom-css-to-wordpress-without-plugin": "2026-12-19T12:55:08.778Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-security-headers-configuration": "2026-12-19T12:55:15.283Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-variation-best-practices": "2026-12-19T12:55:21.824Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-user-role-management-guide": "2026-12-19T12:55:28.332Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-schema-markup-to-wordpress": "2026-12-19T12:55:34.862Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-speed-up-woocommerce-product-pages": "2026-12-19T12:55:41.402Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-ai-content-workflow-gemini-claude": "2026-12-19T13:01:01.414Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-inventory-management-best-practices": "2026-12-19T12:55:47.911Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-cron-jobs-complete-guide": "2026-12-19T12:55:54.442Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-database-backup-strategies": "2026-12-19T12:56:00.941Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-block-development": "2026-12-19T12:56:07.499Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-image-optimization-for-speed": "2026-12-19T12:56:14.029Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-seo-technical-checklist": "2026-12-19T12:56:20.584Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-core-web-vitals-inp-optimization-guide-2026": "2026-12-19T12:56:27.147Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-3-security-release-guide": "2026-12-19T12:56:33.689Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/bricksforge-critical-vulnerability-fix-guide": "2026-12-19T12:56:40.217Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/elementor-csrf-vulnerability-2-million-sites": "2026-12-19T12:56:46.719Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-plugin-auto-update-cooldown-protect-shire": "2026-12-19T12:56:53.248Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-mcp-plugins-2026-tested-compared": "2026-12-19T12:56:59.795Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/ai-visibility-tracking-chatgpt-gemini": "2026-12-19T13:01:07.932Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-mcp-oauth-2-1-secure-ai-access": "2026-12-19T12:57:06.298Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/connect-claude-to-wordpress-via-mcp-setup": "2026-12-19T12:57:12.817Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/manage-wordpress-with-chatgpt-mcp-plugin-2026": "2026-12-19T12:57:19.353Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-plugins-2026-top-30-ranked": "2026-12-19T12:57:25.874Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-ai-to-wordpress-complete-guide-2026": "2026-12-19T12:57:32.416Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-11-1-new-features-setup-guide-2026": "2026-12-19T12:57:38.935Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-ai-client-complete-setup-guide-2026": "2026-12-19T12:57:45.435Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-themes-2026-speed-design-compared": "2026-12-19T12:57:51.936Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-booking-plugins-2026-tested": "2026-12-19T12:57:58.455Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-migration-plugins-2026-tested": "2026-12-19T12:58:05.037Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection": "2026-12-19T12:58:11.578Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared": "2026-12-19T12:58:18.119Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-mary-lou-feature-breakdown": "2026-12-19T12:58:24.635Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/content-optimization-ai-humans-llms": "2026-12-19T13:01:14.464Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings": "2026-12-19T12:58:31.131Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-abilities-api-build-ai-features": "2026-12-19T12:58:37.643Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-image-processing-webassembly": "2026-12-19T12:58:44.174Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-command-palette-master-ctrl-k": "2026-12-19T12:58:50.680Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-login-security-2fa-brute-force": "2026-12-19T13:01:20.965Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/cisa-warns-hackers-are-exploiting-wordpress-update-flaw": "2026-12-19T13:01:27.500Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/cloudflare-explains-its-migration-to-emdash-cms": "2026-12-19T13:01:34.029Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-seo-plugin-vulnerability-exposes-sites-to-backdoors": "2026-12-19T13:01:40.576Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-vs-wp-engine-conflict-impact-on-developers": "2026-12-19T13:01:47.210Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-features-what-developers-need-to-know": "2026-12-19T13:01:53.780Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-market-share-drops-for-six-consecutive-months": "2026-12-19T13:02:00.284Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/new-wordpress-security-initiative-targets-plugins-and-themes": "2026-12-19T13:02:06.748Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-become-a-modern-wordpress-developer": "2026-12-19T13:02:13.313Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-logo-brand-guidelines-and-svg-code-usage": "2026-12-19T13:02:20.129Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/essential-wordpress-plugin-architecture-and-best-practices": "2026-12-19T13:02:26.727Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-safely-upgrade-to-the-latest-wordpress-release": "2026-12-19T13:02:33.474Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/optimizing-wordpress-hosting-for-high-performance-sites": "2026-12-19T13:02:39.999Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-install-wordpress-using-wp-cli-and-docker": "2026-12-19T13:02:46.519Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/mastering-core-wordpress-development-concepts": "2026-12-19T13:02:53.031Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/modern-woocommerce-development-strategies-for-2026": "2026-12-19T13:02:59.543Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-custom-woocommerce-extensions": "2026-12-19T13:03:06.043Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/programmatically-customizing-woocommerce-memberships": "2026-12-19T13:03:12.602Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/customizing-checkout-logos-in-woocommerce-themes": "2026-12-19T13:03:19.135Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/building-scalable-e-commerce-sites-with-woocommerce": "2026-12-19T13:03:25.709Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/developing-custom-block-themes-for-woocommerce": "2026-12-19T13:03:32.395Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor": "2026-12-19T13:03:38.888Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-securely-upload-and-deploy-wordpress-plugins": "2026-12-19T13:03:45.405Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide": "2026-12-19T13:03:51.918Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code": "2026-12-19T13:03:58.415Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-sell-premium-wordpress-plugins-independently": "2026-12-19T13:04:04.946Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository": "2026-12-19T13:04:11.476Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-theme-detectors-analyze-wordpress-site-styling": "2026-12-19T13:04:17.999Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely": "2026-12-19T13:04:24.513Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/using-theme-generators-to-scaffold-custom-wp-themes": "2026-12-19T13:04:31.059Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes": "2026-12-19T13:04:37.547Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/active-zero-day-flaw-found-in-wp-rocket-plugin": "2026-12-19T13:04:44.101Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wp2shell-vulnerabilities-actively-exploited-in-the-wild": "2026-12-19T13:04:50.560Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-plugin-compromised-to-backdoor-wordpress-sites": "2026-12-19T13:04:57.064Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/critical-bricksforge-flaw-exploited-in-wordpress-attacks": "2026-12-19T13:05:03.558Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-parent-company-lays-off-30-staff-in-november": "2026-12-19T13:05:10.059Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/gutenberg-22-7-prepares-wordpress-for-ai-publishing": "2026-12-19T13:05:16.579Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-prepares-native-agentic-ai-integration": "2026-12-19T13:05:23.076Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/the-ultimate-wordpress-architecture-setup-guide-for-2026": "2026-12-19T13:05:29.788Z",
+    "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-and-optimize-a-custom-wordpress-website": "2026-12-19T13:05:36.254Z"
   },
   "results": [
     {
@@ -189,7 +184,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:29:41.429Z"
+      "inspectedAt": "2026-12-19T12:51:52.848Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/about",
@@ -204,7 +199,7 @@
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/about",
       "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:29:47.927Z"
+      "inspectedAt": "2026-12-19T12:51:59.366Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/services",
@@ -217,9 +212,11 @@
       "lastCrawlTime": "2026-10-14T07:34:55Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/services",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/services",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:29:54.301Z"
+      "inspectedAt": "2026-12-19T12:52:05.928Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/work",
@@ -236,7 +233,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:00.672Z"
+      "inspectedAt": "2026-12-19T12:52:12.640Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/projects",
@@ -251,7 +248,7 @@
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/projects",
       "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:07.443Z"
+      "inspectedAt": "2026-12-19T12:52:19.308Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/skills",
@@ -264,11 +261,9 @@
       "lastCrawlTime": "2026-10-13T20:49:39Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/skills",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/skills",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:13.770Z"
+      "inspectedAt": "2026-12-19T12:52:25.890Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/experience",
@@ -285,7 +280,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:20.124Z"
+      "inspectedAt": "2026-12-19T12:52:32.412Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog",
@@ -295,14 +290,14 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-11-08T04:03:13Z",
+      "lastCrawlTime": "2026-12-19T00:50:35Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog",
       "inSitemap": [
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:26.488Z"
+      "inspectedAt": "2026-12-19T12:52:38.921Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/category",
@@ -319,7 +314,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:32.914Z"
+      "inspectedAt": "2026-12-19T12:52:45.437Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress",
@@ -332,9 +327,11 @@
       "lastCrawlTime": "2026-10-12T23:13:59Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:39.248Z"
+      "inspectedAt": "2026-12-19T12:52:51.955Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/contact",
@@ -351,7 +348,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:45.659Z"
+      "inspectedAt": "2026-12-19T12:52:58.468Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/building-a-wordpress-rest-api-from-scratch",
@@ -368,7 +365,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:52.087Z"
+      "inspectedAt": "2026-12-19T12:53:04.979Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-vs-elementor-which-is-better-in-2026",
@@ -381,11 +378,9 @@
       "lastCrawlTime": "2026-10-15T08:39:21Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-vs-elementor-which-is-better-in-2026",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-vs-elementor-which-is-better-in-2026",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:30:58.431Z"
+      "inspectedAt": "2026-12-19T12:53:11.514Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-cart-abandonment-recovery",
@@ -395,14 +390,14 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-10-17T08:33:51Z",
+      "lastCrawlTime": "2026-12-19T07:34:23Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-cart-abandonment-recovery",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-cart-abandonment-recovery",
       "inSitemap": [
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:04.814Z"
+      "inspectedAt": "2026-12-19T12:53:18.049Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-a-wordpress-membership-site",
@@ -419,7 +414,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:11.157Z"
+      "inspectedAt": "2026-12-19T12:53:24.564Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-caching-plugins-compared-2026",
@@ -436,7 +431,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:17.515Z"
+      "inspectedAt": "2026-12-19T12:53:31.081Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-shipping-zones-setup-guide",
@@ -449,11 +444,9 @@
       "lastCrawlTime": "2026-10-15T08:39:13Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-shipping-zones-setup-guide",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-shipping-zones-setup-guide",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:23.860Z"
+      "inspectedAt": "2026-12-19T12:53:37.594Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-wordpress-mega-menu",
@@ -463,12 +456,14 @@
       "indexingState": "INDEXING_ALLOWED",
       "robotsTxtState": "ALLOWED",
       "pageFetchState": "SUCCESSFUL",
-      "lastCrawlTime": "2026-10-16T16:01:51Z",
+      "lastCrawlTime": "2026-12-19T09:00:59Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-wordpress-mega-menu",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-wordpress-mega-menu",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:30.227Z"
+      "inspectedAt": "2026-12-19T12:53:44.095Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-debug-wordpress-like-a-pro",
@@ -481,11 +476,9 @@
       "lastCrawlTime": "2026-08-26T18:29:07Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-debug-wordpress-like-a-pro.html",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-debug-wordpress-like-a-pro.html",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": false,
-      "inspectedAt": "2026-12-18T13:31:36.641Z"
+      "inspectedAt": "2026-12-19T12:53:50.606Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-set-up-wordpress-staging-environment",
@@ -502,7 +495,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:43.066Z"
+      "inspectedAt": "2026-12-19T12:53:57.105Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-filter-setup-guide",
@@ -517,7 +510,7 @@
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-filter-setup-guide",
       "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:49.501Z"
+      "inspectedAt": "2026-12-19T12:54:03.625Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-coupon-system-complete-guide",
@@ -534,7 +527,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:31:55.892Z"
+      "inspectedAt": "2026-12-19T12:54:10.138Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-bundles-setup",
@@ -551,7 +544,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:02.247Z"
+      "inspectedAt": "2026-12-19T12:54:16.678Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-migration-guide-local-to-production",
@@ -564,11 +557,9 @@
       "lastCrawlTime": "2026-10-16T02:52:52Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-migration-guide-local-to-production",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-migration-guide-local-to-production",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:09.090Z"
+      "inspectedAt": "2026-12-19T12:54:23.191Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-payment-gateway-comparison-2026",
@@ -585,7 +576,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:15.671Z"
+      "inspectedAt": "2026-12-19T12:54:29.689Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-multisite-configuration-tips",
@@ -602,7 +593,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:22.258Z"
+      "inspectedAt": "2026-12-19T12:54:36.223Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-a-wordpress-booking-system",
@@ -615,11 +606,9 @@
       "lastCrawlTime": "2026-08-26T15:01:56Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-a-wordpress-booking-system",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-create-a-wordpress-booking-system.html",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:28.779Z"
+      "inspectedAt": "2026-12-19T12:54:42.729Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-block-theme-development-guide",
@@ -634,7 +623,7 @@
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-block-theme-development-guide",
       "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:35.156Z"
+      "inspectedAt": "2026-12-19T12:54:49.243Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-rest-api-authentication-methods",
@@ -651,7 +640,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:41.551Z"
+      "inspectedAt": "2026-12-19T12:54:55.759Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-tax-configuration-guide",
@@ -668,7 +657,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:47.914Z"
+      "inspectedAt": "2026-12-19T12:55:02.294Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-custom-css-to-wordpress-without-plugin",
@@ -685,7 +674,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:32:54.337Z"
+      "inspectedAt": "2026-12-19T12:55:08.778Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-security-headers-configuration",
@@ -702,7 +691,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:00.701Z"
+      "inspectedAt": "2026-12-19T12:55:15.283Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-product-variation-best-practices",
@@ -719,7 +708,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:07.397Z"
+      "inspectedAt": "2026-12-19T12:55:21.824Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-user-role-management-guide",
@@ -736,7 +725,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:13.780Z"
+      "inspectedAt": "2026-12-19T12:55:28.332Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-schema-markup-to-wordpress",
@@ -753,7 +742,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:20.138Z"
+      "inspectedAt": "2026-12-19T12:55:34.862Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-speed-up-woocommerce-product-pages",
@@ -766,11 +755,9 @@
       "lastCrawlTime": "2026-11-03T10:30:28Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-speed-up-woocommerce-product-pages",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-speed-up-woocommerce-product-pages",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:26.502Z"
+      "inspectedAt": "2026-12-19T12:55:41.402Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-inventory-management-best-practices",
@@ -787,24 +774,22 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:32.881Z"
+      "inspectedAt": "2026-12-19T12:55:47.911Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-cron-jobs-complete-guide",
       "lastmod": "2026-10-20",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
+      "coverageState": "URL is unknown to Google",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "lastCrawlTime": null,
       "googleCanonical": null,
       "userCanonical": null,
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": false,
-      "inspectedAt": "2026-12-18T13:33:39.217Z"
+      "inspectedAt": "2026-12-19T12:55:54.442Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-database-backup-strategies",
@@ -817,9 +802,11 @@
       "lastCrawlTime": "2026-10-15T08:38:24Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-database-backup-strategies",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-database-backup-strategies",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:45.563Z"
+      "inspectedAt": "2026-12-19T12:56:00.941Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-block-development",
@@ -832,9 +819,11 @@
       "lastCrawlTime": "2026-11-05T23:34:18Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-block-development",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-block-development",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:33:51.969Z"
+      "inspectedAt": "2026-12-19T12:56:07.499Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-image-optimization-for-speed",
@@ -849,7 +838,7 @@
       "userCanonical": null,
       "inSitemap": [],
       "indexed": false,
-      "inspectedAt": "2026-12-18T13:33:58.530Z"
+      "inspectedAt": "2026-12-19T12:56:14.029Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-seo-technical-checklist",
@@ -866,7 +855,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:04.906Z"
+      "inspectedAt": "2026-12-19T12:56:20.584Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-core-web-vitals-inp-optimization-guide-2026",
@@ -883,7 +872,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:11.310Z"
+      "inspectedAt": "2026-12-19T12:56:27.147Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-3-security-release-guide",
@@ -896,11 +885,9 @@
       "lastCrawlTime": "2026-10-12T21:00:15Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-3-security-release-guide",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-3-security-release-guide",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:17.876Z"
+      "inspectedAt": "2026-12-19T12:56:33.689Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/bricksforge-critical-vulnerability-fix-guide",
@@ -913,11 +900,9 @@
       "lastCrawlTime": "2026-10-13T18:48:10Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/bricksforge-critical-vulnerability-fix-guide",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/bricksforge-critical-vulnerability-fix-guide",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:24.229Z"
+      "inspectedAt": "2026-12-19T12:56:40.217Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/elementor-csrf-vulnerability-2-million-sites",
@@ -934,7 +919,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:30.594Z"
+      "inspectedAt": "2026-12-19T12:56:46.719Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-plugin-auto-update-cooldown-protect-shire",
@@ -951,7 +936,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:36.937Z"
+      "inspectedAt": "2026-12-19T12:56:53.248Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-mcp-plugins-2026-tested-compared",
@@ -968,7 +953,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:43.303Z"
+      "inspectedAt": "2026-12-19T12:56:59.795Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-mcp-oauth-2-1-secure-ai-access",
@@ -981,9 +966,11 @@
       "lastCrawlTime": "2026-12-15T20:09:53Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-mcp-oauth-2-1-secure-ai-access",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-mcp-oauth-2-1-secure-ai-access",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:49.674Z"
+      "inspectedAt": "2026-12-19T12:57:06.298Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/connect-claude-to-wordpress-via-mcp-setup",
@@ -996,11 +983,9 @@
       "lastCrawlTime": "2026-10-17T07:48:19Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/connect-claude-to-wordpress-via-mcp-setup",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/connect-claude-to-wordpress-via-mcp-setup",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:34:56.119Z"
+      "inspectedAt": "2026-12-19T12:57:12.817Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/manage-wordpress-with-chatgpt-mcp-plugin-2026",
@@ -1017,7 +1002,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:02.479Z"
+      "inspectedAt": "2026-12-19T12:57:19.353Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-plugins-2026-top-30-ranked",
@@ -1034,7 +1019,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:08.836Z"
+      "inspectedAt": "2026-12-19T12:57:25.874Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-ai-to-wordpress-complete-guide-2026",
@@ -1047,9 +1032,11 @@
       "lastCrawlTime": "2026-12-15T23:18:46Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-ai-to-wordpress-complete-guide-2026",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-add-ai-to-wordpress-complete-guide-2026",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:15.174Z"
+      "inspectedAt": "2026-12-19T12:57:32.416Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-11-1-new-features-setup-guide-2026",
@@ -1062,9 +1049,11 @@
       "lastCrawlTime": "2026-11-03T22:22:21Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-11-1-new-features-setup-guide-2026",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-11-1-new-features-setup-guide-2026",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:21.530Z"
+      "inspectedAt": "2026-12-19T12:57:38.935Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-ai-client-complete-setup-guide-2026",
@@ -1077,11 +1066,9 @@
       "lastCrawlTime": "2026-11-03T12:04:47Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-ai-client-complete-setup-guide-2026",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-ai-client-complete-setup-guide-2026",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:27.924Z"
+      "inspectedAt": "2026-12-19T12:57:45.435Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-themes-2026-speed-design-compared",
@@ -1098,7 +1085,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:34.287Z"
+      "inspectedAt": "2026-12-19T12:57:51.936Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-booking-plugins-2026-tested",
@@ -1115,7 +1102,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:40.633Z"
+      "inspectedAt": "2026-12-19T12:57:58.455Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-migration-plugins-2026-tested",
@@ -1132,24 +1119,24 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:46.982Z"
+      "inspectedAt": "2026-12-19T12:58:05.037Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection",
       "lastmod": "2026-10-20",
-      "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
-      "indexingState": "INDEXING_STATE_UNSPECIFIED",
-      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "lastCrawlTime": null,
-      "googleCanonical": null,
-      "userCanonical": null,
+      "verdict": "PASS",
+      "coverageState": "Submitted and indexed",
+      "indexingState": "INDEXING_ALLOWED",
+      "robotsTxtState": "ALLOWED",
+      "pageFetchState": "SUCCESSFUL",
+      "lastCrawlTime": "2026-12-18T22:03:05Z",
+      "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection",
+      "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-security-plugins-2026-protection",
       "inSitemap": [
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
-      "indexed": false,
-      "inspectedAt": "2026-12-18T13:35:53.348Z"
+      "indexed": true,
+      "inspectedAt": "2026-12-19T12:58:11.578Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared",
@@ -1162,9 +1149,11 @@
       "lastCrawlTime": "2026-10-19T21:23:16Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:35:59.717Z"
+      "inspectedAt": "2026-12-19T12:58:18.119Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-mary-lou-feature-breakdown",
@@ -1181,7 +1170,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:06.074Z"
+      "inspectedAt": "2026-12-19T12:58:24.635Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings",
@@ -1194,11 +1183,9 @@
       "lastCrawlTime": "2026-11-08T14:50:08Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-ai-client-streaming-embeddings",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:12.453Z"
+      "inspectedAt": "2026-12-19T12:58:31.131Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-abilities-api-build-ai-features",
@@ -1215,7 +1202,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:18.831Z"
+      "inspectedAt": "2026-12-19T12:58:37.643Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-1-image-processing-webassembly",
@@ -1232,7 +1219,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:25.215Z"
+      "inspectedAt": "2026-12-19T12:58:44.174Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-command-palette-master-ctrl-k",
@@ -1245,9 +1232,11 @@
       "lastCrawlTime": "2026-10-24T17:22:19Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-command-palette-master-ctrl-k",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-command-palette-master-ctrl-k",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:31.628Z"
+      "inspectedAt": "2026-12-19T12:58:50.680Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-notes-block-level-collaboration",
@@ -1264,7 +1253,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:37.991Z"
+      "inspectedAt": "2026-12-19T12:58:57.250Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide",
@@ -1277,9 +1266,11 @@
       "lastCrawlTime": "2026-10-26T23:01:21Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/answer-engine-optimization-complete-aeo-guide",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:44.340Z"
+      "inspectedAt": "2026-12-19T12:59:03.764Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/rank-google-ai-overviews-wordpress-optimization",
@@ -1296,7 +1287,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:50.768Z"
+      "inspectedAt": "2026-12-19T12:59:10.256Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai",
@@ -1309,9 +1300,11 @@
       "lastCrawlTime": "2026-10-26T15:41:38Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:36:57.120Z"
+      "inspectedAt": "2026-12-19T12:59:16.827Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/faq-schema-ai-search-wordpress-guide",
@@ -1328,7 +1321,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:03.468Z"
+      "inspectedAt": "2026-12-19T12:59:23.311Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/zero-click-searches-wordpress-ai-strategy",
@@ -1345,7 +1338,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:09.836Z"
+      "inspectedAt": "2026-12-19T12:59:29.922Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/agentic-commerce-ai-agents-woocommerce",
@@ -1358,11 +1351,9 @@
       "lastCrawlTime": "2026-10-29T07:13:58Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/agentic-commerce-ai-agents-woocommerce",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/agentic-commerce-ai-agents-woocommerce",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:16.430Z"
+      "inspectedAt": "2026-12-19T12:59:36.481Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-mcp-connect-ai-assistants",
@@ -1375,9 +1366,11 @@
       "lastCrawlTime": "2026-11-08T14:09:19Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-mcp-connect-ai-assistants",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-mcp-connect-ai-assistants",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:23.001Z"
+      "inspectedAt": "2026-12-19T12:59:42.989Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/stripe-agentic-commerce-protocol-woocommerce",
@@ -1394,7 +1387,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:29.344Z"
+      "inspectedAt": "2026-12-19T12:59:49.489Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/make-woocommerce-ai-agent-readable-guide",
@@ -1407,9 +1400,11 @@
       "lastCrawlTime": "2026-11-02T05:44:22Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/make-woocommerce-ai-agent-readable-guide",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/make-woocommerce-ai-agent-readable-guide",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:35.722Z"
+      "inspectedAt": "2026-12-19T12:59:56.038Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-visual-revisions-complete-guide",
@@ -1426,7 +1421,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:42.056Z"
+      "inspectedAt": "2026-12-19T13:00:02.548Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-font-manager-custom-fonts",
@@ -1439,11 +1434,9 @@
       "lastCrawlTime": "2026-11-03T00:36:05Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-font-manager-custom-fonts",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-font-manager-custom-fonts",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:48.444Z"
+      "inspectedAt": "2026-12-19T13:00:09.101Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-breadcrumb-block-native-seo",
@@ -1456,9 +1449,11 @@
       "lastCrawlTime": "2026-11-04T04:41:49Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-breadcrumb-block-native-seo",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-breadcrumb-block-native-seo",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:37:54.795Z"
+      "inspectedAt": "2026-12-19T13:00:15.644Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks",
@@ -1471,11 +1466,9 @@
       "lastCrawlTime": "2026-11-04T01:42:58Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:01.156Z"
+      "inspectedAt": "2026-12-19T13:00:22.149Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-view-transitions-smooth-animations",
@@ -1492,7 +1485,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:07.505Z"
+      "inspectedAt": "2026-12-19T13:00:28.678Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-speculative-loading-7-1-guide",
@@ -1505,28 +1498,24 @@
       "lastCrawlTime": "2026-11-04T18:16:08Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-speculative-loading-7-1-guide",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-speculative-loading-7-1-guide",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:14.081Z"
+      "inspectedAt": "2026-12-19T13:00:35.200Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/progressive-web-apps-wordpress-pwa-guide",
       "lastmod": "2026-11-05",
       "verdict": "NEUTRAL",
-      "coverageState": "Discovered - currently not indexed",
+      "coverageState": "URL is unknown to Google",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "lastCrawlTime": null,
       "googleCanonical": null,
       "userCanonical": null,
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": false,
-      "inspectedAt": "2026-12-18T13:38:20.711Z"
+      "inspectedAt": "2026-12-19T13:00:41.752Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/core-web-vitals-2026-wordpress-checklist",
@@ -1543,7 +1532,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:27.119Z"
+      "inspectedAt": "2026-12-19T13:00:48.272Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/best-ai-plugins-wordpress-2026-tested",
@@ -1560,7 +1549,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:33.700Z"
+      "inspectedAt": "2026-12-19T13:00:54.807Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-ai-content-workflow-gemini-claude",
@@ -1577,7 +1566,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:40.044Z"
+      "inspectedAt": "2026-12-19T13:01:01.414Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/ai-visibility-tracking-chatgpt-gemini",
@@ -1594,7 +1583,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:46.446Z"
+      "inspectedAt": "2026-12-19T13:01:07.932Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/content-optimization-ai-humans-llms",
@@ -1607,11 +1596,9 @@
       "lastCrawlTime": "2026-11-08T18:59:30Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/content-optimization-ai-humans-llms",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/content-optimization-ai-humans-llms",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:52.786Z"
+      "inspectedAt": "2026-12-19T13:01:14.464Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-login-security-2fa-brute-force",
@@ -1628,7 +1615,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:38:59.173Z"
+      "inspectedAt": "2026-12-19T13:01:20.965Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/cisa-warns-hackers-are-exploiting-wordpress-update-flaw",
@@ -1645,7 +1632,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": false,
-      "inspectedAt": "2026-12-18T13:39:05.548Z"
+      "inspectedAt": "2026-12-19T13:01:27.500Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/cloudflare-explains-its-migration-to-emdash-cms",
@@ -1662,7 +1649,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:11.954Z"
+      "inspectedAt": "2026-12-19T13:01:34.029Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-seo-plugin-vulnerability-exposes-sites-to-backdoors",
@@ -1675,9 +1662,11 @@
       "lastCrawlTime": "2026-11-12T20:19:11Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-seo-plugin-vulnerability-exposes-sites-to-backdoors",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-seo-plugin-vulnerability-exposes-sites-to-backdoors",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:18.452Z"
+      "inspectedAt": "2026-12-19T13:01:40.576Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-vs-wp-engine-conflict-impact-on-developers",
@@ -1690,9 +1679,11 @@
       "lastCrawlTime": "2026-11-13T19:54:01Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-vs-wp-engine-conflict-impact-on-developers",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-vs-wp-engine-conflict-impact-on-developers",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:25.036Z"
+      "inspectedAt": "2026-12-19T13:01:47.210Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-7-0-features-what-developers-need-to-know",
@@ -1709,7 +1700,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:31.374Z"
+      "inspectedAt": "2026-12-19T13:01:53.780Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-market-share-drops-for-six-consecutive-months",
@@ -1726,7 +1717,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:37.962Z"
+      "inspectedAt": "2026-12-19T13:02:00.284Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/new-wordpress-security-initiative-targets-plugins-and-themes",
@@ -1743,7 +1734,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:44.296Z"
+      "inspectedAt": "2026-12-19T13:02:06.748Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-become-a-modern-wordpress-developer",
@@ -1756,11 +1747,9 @@
       "lastCrawlTime": "2026-11-18T21:48:26Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-become-a-modern-wordpress-developer",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-become-a-modern-wordpress-developer",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:50.645Z"
+      "inspectedAt": "2026-12-19T13:02:13.313Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-logo-brand-guidelines-and-svg-code-usage",
@@ -1773,11 +1762,9 @@
       "lastCrawlTime": "2026-11-19T17:00:28Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-logo-brand-guidelines-and-svg-code-usage",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-logo-brand-guidelines-and-svg-code-usage",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:39:57.066Z"
+      "inspectedAt": "2026-12-19T13:02:20.129Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/essential-wordpress-plugin-architecture-and-best-practices",
@@ -1790,11 +1777,9 @@
       "lastCrawlTime": "2026-12-12T14:08:32Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/essential-wordpress-plugin-architecture-and-best-practices",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/essential-wordpress-plugin-architecture-and-best-practices",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:03.441Z"
+      "inspectedAt": "2026-12-19T13:02:26.727Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-safely-upgrade-to-the-latest-wordpress-release",
@@ -1811,7 +1796,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:10.014Z"
+      "inspectedAt": "2026-12-19T13:02:33.474Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/optimizing-wordpress-hosting-for-high-performance-sites",
@@ -1824,11 +1809,9 @@
       "lastCrawlTime": "2026-11-22T12:55:10Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/optimizing-wordpress-hosting-for-high-performance-sites",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/optimizing-wordpress-hosting-for-high-performance-sites",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:16.607Z"
+      "inspectedAt": "2026-12-19T13:02:39.999Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-install-wordpress-using-wp-cli-and-docker",
@@ -1845,7 +1828,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:22.987Z"
+      "inspectedAt": "2026-12-19T13:02:46.519Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/mastering-core-wordpress-development-concepts",
@@ -1862,7 +1845,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:29.483Z"
+      "inspectedAt": "2026-12-19T13:02:53.031Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/modern-woocommerce-development-strategies-for-2026",
@@ -1879,7 +1862,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:35.819Z"
+      "inspectedAt": "2026-12-19T13:02:59.543Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-custom-woocommerce-extensions",
@@ -1892,11 +1875,9 @@
       "lastCrawlTime": "2026-11-26T08:57:51Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-custom-woocommerce-extensions",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-custom-woocommerce-extensions",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:42.196Z"
+      "inspectedAt": "2026-12-19T13:03:06.043Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/programmatically-customizing-woocommerce-memberships",
@@ -1913,7 +1894,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:48.563Z"
+      "inspectedAt": "2026-12-19T13:03:12.602Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/customizing-checkout-logos-in-woocommerce-themes",
@@ -1930,7 +1911,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:40:54.901Z"
+      "inspectedAt": "2026-12-19T13:03:19.135Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/building-scalable-e-commerce-sites-with-woocommerce",
@@ -1943,9 +1924,11 @@
       "lastCrawlTime": "2026-11-29T09:57:41Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/building-scalable-e-commerce-sites-with-woocommerce",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/building-scalable-e-commerce-sites-with-woocommerce",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:01.277Z"
+      "inspectedAt": "2026-12-19T13:03:25.709Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/developing-custom-block-themes-for-woocommerce",
@@ -1962,7 +1945,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:07.636Z"
+      "inspectedAt": "2026-12-19T13:03:32.395Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor",
@@ -1975,11 +1958,9 @@
       "lastCrawlTime": "2026-12-02T20:51:23Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/building-custom-react-blocks-for-the-gutenberg-editor",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:14.208Z"
+      "inspectedAt": "2026-12-19T13:03:38.888Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-securely-upload-and-deploy-wordpress-plugins",
@@ -1996,7 +1977,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:20.630Z"
+      "inspectedAt": "2026-12-19T13:03:45.405Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide",
@@ -2009,11 +1990,9 @@
       "lastCrawlTime": "2026-12-06T04:15:14Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/object-oriented-wordpress-plugin-development-guide",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:27.213Z"
+      "inspectedAt": "2026-12-19T13:03:51.918Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/using-automated-tools-to-audit-wordpress-plugin-code",
@@ -2030,7 +2009,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:33.554Z"
+      "inspectedAt": "2026-12-19T13:03:58.415Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-sell-premium-wordpress-plugins-independently",
@@ -2047,7 +2026,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:39.913Z"
+      "inspectedAt": "2026-12-19T13:04:04.946Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository",
@@ -2060,11 +2039,9 @@
       "lastCrawlTime": "2026-12-08T00:41:41Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/submitting-your-plugin-to-the-official-wordpress-repository",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:46.305Z"
+      "inspectedAt": "2026-12-19T13:04:11.476Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-theme-detectors-analyze-wordpress-site-styling",
@@ -2081,7 +2058,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:52.649Z"
+      "inspectedAt": "2026-12-19T13:04:17.999Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely",
@@ -2096,7 +2073,7 @@
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely",
       "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:41:59.046Z"
+      "inspectedAt": "2026-12-19T13:04:24.513Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/using-theme-generators-to-scaffold-custom-wp-themes",
@@ -2109,11 +2086,9 @@
       "lastCrawlTime": "2026-12-11T00:00:18Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/using-theme-generators-to-scaffold-custom-wp-themes",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/using-theme-generators-to-scaffold-custom-wp-themes",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:42:05.393Z"
+      "inspectedAt": "2026-12-19T13:04:31.059Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes",
@@ -2126,11 +2101,9 @@
       "lastCrawlTime": "2026-12-11T06:45:56Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/architecting-modern-full-site-editing-wordpress-themes",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:42:11.951Z"
+      "inspectedAt": "2026-12-19T13:04:37.547Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/active-zero-day-flaw-found-in-wp-rocket-plugin",
@@ -2147,7 +2120,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:43:00.372Z"
+      "inspectedAt": "2026-12-19T13:04:44.101Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wp2shell-vulnerabilities-actively-exploited-in-the-wild",
@@ -2160,9 +2133,11 @@
       "lastCrawlTime": "2026-12-13T04:34:03Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wp2shell-vulnerabilities-actively-exploited-in-the-wild",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wp2shell-vulnerabilities-actively-exploited-in-the-wild",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:43:06.952Z"
+      "inspectedAt": "2026-12-19T13:04:50.560Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/rank-math-plugin-compromised-to-backdoor-wordpress-sites",
@@ -2179,7 +2154,7 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:43:13.340Z"
+      "inspectedAt": "2026-12-19T13:04:57.064Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/critical-bricksforge-flaw-exploited-in-wordpress-attacks",
@@ -2192,11 +2167,9 @@
       "lastCrawlTime": "2026-12-16T05:07:07Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/critical-bricksforge-flaw-exploited-in-wordpress-attacks",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/critical-bricksforge-flaw-exploited-in-wordpress-attacks",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:43:19.914Z"
+      "inspectedAt": "2026-12-19T13:05:03.558Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-parent-company-lays-off-30-staff-in-november",
@@ -2209,9 +2182,11 @@
       "lastCrawlTime": "2026-12-16T19:08:22Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-parent-company-lays-off-30-staff-in-november",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-parent-company-lays-off-30-staff-in-november",
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:43:26.257Z"
+      "inspectedAt": "2026-12-19T13:05:10.059Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/gutenberg-22-7-prepares-wordpress-for-ai-publishing",
@@ -2228,22 +2203,24 @@
         "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
       ],
       "indexed": false,
-      "inspectedAt": "2026-12-18T13:43:32.643Z"
+      "inspectedAt": "2026-12-19T13:05:16.579Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/woocommerce-prepares-native-agentic-ai-integration",
       "lastmod": "2026-12-17",
       "verdict": "NEUTRAL",
-      "coverageState": "URL is unknown to Google",
+      "coverageState": "Discovered - currently not indexed",
       "indexingState": "INDEXING_STATE_UNSPECIFIED",
       "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
       "lastCrawlTime": null,
       "googleCanonical": null,
       "userCanonical": null,
-      "inSitemap": [],
+      "inSitemap": [
+        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
+      ],
       "indexed": false,
-      "inspectedAt": "2026-12-18T13:43:39.068Z"
+      "inspectedAt": "2026-12-19T13:05:23.076Z"
     },
     {
       "url": "https://shiv-parmar-portfolio.netlify.app/blog/the-ultimate-wordpress-architecture-setup-guide-for-2026",
@@ -2256,11 +2233,24 @@
       "lastCrawlTime": "2026-12-18T10:12:54Z",
       "googleCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/the-ultimate-wordpress-architecture-setup-guide-for-2026",
       "userCanonical": "https://shiv-parmar-portfolio.netlify.app/blog/the-ultimate-wordpress-architecture-setup-guide-for-2026",
-      "inSitemap": [
-        "https://shiv-parmar-portfolio.netlify.app/sitemap.xml"
-      ],
+      "inSitemap": [],
       "indexed": true,
-      "inspectedAt": "2026-12-18T13:43:45.486Z"
+      "inspectedAt": "2026-12-19T13:05:29.788Z"
+    },
+    {
+      "url": "https://shiv-parmar-portfolio.netlify.app/blog/how-to-build-and-optimize-a-custom-wordpress-website",
+      "lastmod": "2026-12-18",
+      "verdict": "NEUTRAL",
+      "coverageState": "URL is unknown to Google",
+      "indexingState": "INDEXING_STATE_UNSPECIFIED",
+      "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "lastCrawlTime": null,
+      "googleCanonical": null,
+      "userCanonical": null,
+      "inSitemap": [],
+      "indexed": false,
+      "inspectedAt": "2026-12-19T13:05:36.254Z"
     }
   ]
 }
