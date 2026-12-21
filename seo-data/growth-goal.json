@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T11:29:55.910Z",
+  "generatedAt": "2026-12-21T14:00:15.535Z",
   "goal": {
     "impressionsPerDay": 1000,
     "clicksPerDay": 12.5
   },
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-19",
   "yesterday": {
-    "impressions": 33,
-    "clicks": 1
+    "impressions": 41,
+    "clicks": 0
   },
   "avg7": {
-    "impressions": 122.85714285714286,
+    "impressions": 123.42857142857143,
     "clicks": 0.2857142857142857
   },
   "progressPct": {
@@ -78,6 +78,11 @@
       "date": "2026-12-18",
       "impressions": 33,
       "clicks": 1
+    },
+    {
+      "date": "2026-12-19",
+      "impressions": 41,
+      "clicks": 0
     }
   ]
 }
