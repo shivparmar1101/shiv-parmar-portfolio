@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-21T14:00:15.535Z",
+  "generatedAt": "2026-12-22T13:21:13.534Z",
   "goal": {
     "impressionsPerDay": 1000,
     "clicksPerDay": 12.5
   },
-  "latestDate": "2026-12-19",
+  "latestDate": "2026-12-20",
   "yesterday": {
-    "impressions": 41,
+    "impressions": 43,
     "clicks": 0
   },
   "avg7": {
-    "impressions": 123.42857142857143,
-    "clicks": 0.2857142857142857
+    "impressions": 104.14285714285714,
+    "clicks": 0.14285714285714285
   },
   "progressPct": {
-    "impressions": 12,
-    "clicks": 2
+    "impressions": 10,
+    "clicks": 1
   },
-  "trendPct7v7": null,
+  "trendPct7v7": 17,
   "history": [
     {
       "date": "2026-12-07",
@@ -82,6 +82,11 @@
     {
       "date": "2026-12-19",
       "impressions": 41,
+      "clicks": 0
+    },
+    {
+      "date": "2026-12-20",
+      "impressions": 43,
       "clicks": 0
     }
   ]
