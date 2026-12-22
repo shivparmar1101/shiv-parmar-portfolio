@@ -139,10 +139,11 @@ async function postWithRetry(key, article) {
     await sleep(RATE_WAIT);
     r = await postToDevto(key, article);
     if (r.status === 429) return { ...r, giveUp: true };
-  } else if (r.status === 422 && /already been used/i.test(r.body || '')) {
-    // Same title posted in the last 5 minutes (leftover from an earlier run).
-    await sleep(60000);
-    r = await postToDevto(key, article);
+  } else if (r.status === 422 && /already been (used|taken)/i.test(r.body || '')) {
+    // 422 "Canonical url has already been taken" = an earlier run (or a manual
+    // post) already syndicated this exact canonical. Retrying can never succeed
+    // and would burn a slot every day, so flag it and let the caller mark it done.
+    return { ...r, alreadyLive: true };
   }
   return r;
 }
@@ -199,6 +200,11 @@ async function main() {
       state.lastRun = new Date().toISOString();
       saveState(state);
       await sleep(RATE_WAIT); // keep inside Dev.to's rolling post window
+    } else if (r.alreadyLive) {
+      console.log(`    already live on Dev.to (canonical claimed) - marking as syndicated`);
+      if (!state.devto.includes(slug)) state.devto.push(slug);
+      state.lastRun = new Date().toISOString();
+      saveState(state);
     } else if (r.giveUp) {
       console.log('    still rate limited - remaining posts left for the next run');
       break;
