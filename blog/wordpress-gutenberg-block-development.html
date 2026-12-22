@@ -39,7 +39,7 @@
   "author": { "@type": "Person", "name": "Shiv Parmar", "url": "https://www.linkedin.com/in/shiv-parmar/" },
   "publisher": { "@type": "Organization", "name": "Shiv Parmar - WordPress Developer", "url": "https://shiv-parmar-portfolio.netlify.app/", "logo": { "@type": "ImageObject", "url": "https://shiv-parmar-portfolio.netlify.app/images/shiv-parmar-wordpress-developer.jpg" } },
   "datePublished": "2026-08-29",
-  "dateModified": "2026-08-29",
+  "dateModified": "2026-12-22",
   "image": "https://shiv-parmar-portfolio.netlify.app/images/blog/wordpress-gutenberg-block-development-hero.svg",
   "mainEntityOfPage": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-gutenberg-block-development"
 }
@@ -50,6 +50,14 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Gutenberg block development?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gutenberg block development means building custom blocks for the WordPress block editor: defining metadata in block.json, building the editor interface in edit.js, saving markup with save.js, and styling the output. Static blocks store their markup directly, while dynamic blocks render through PHP when output depends on post data."
+      }
+    },
     {
       "@type": "Question",
       "name": "How do I scaffold a new WordPress block plugin?",
@@ -446,6 +454,9 @@ $wrapper_attributes = get_block_wrapper_attributes( array( 'class' =&gt; 'custom
 </div>
 
 <h2 id="section-7">Frequently Asked Questions</h2>
+
+<h3>What is Gutenberg block development?</h3>
+<p>Gutenberg block development means building custom blocks for the WordPress block editor: defining metadata in block.json, building the editor interface in edit.js, saving markup with save.js, and styling the output. Static blocks store their markup directly, while dynamic blocks render through PHP when output depends on post data.</p>
 
 <h3>How do I scaffold a new WordPress block plugin?</h3>
 <p>With Node.js installed, run npx @wordpress/create-block dev-callout-block from your wp-content/plugins directory, then cd into the folder and start npm start. The scaffold wires up ESNext, Webpack, and SCSS, and npm start watches your files and recompiles assets on every save.</p>

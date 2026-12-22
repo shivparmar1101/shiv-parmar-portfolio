@@ -41,7 +41,7 @@
   "author": { "@type": "Person", "name": "Shiv Parmar", "url": "https://www.linkedin.com/in/shiv-parmar/" },
   "publisher": { "@type": "Organization", "name": "Shiv Parmar - WordPress Developer", "url": "https://shiv-parmar-portfolio.netlify.app/" },
   "datePublished": "2026-10-10",
-  "dateModified": "2026-10-10",
+  "dateModified": "2026-12-22",
   "image": "https://shiv-parmar-portfolio.netlify.app/images/blog/wordpress-core-web-vitals-inp-optimization-guide-2026-hero.svg",
   "mainEntityOfPage": "https://shiv-parmar-portfolio.netlify.app/blog/wordpress-core-web-vitals-inp-optimization-guide-2026"
 }
@@ -52,6 +52,14 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Max Potential FID in WordPress?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Max Potential FID estimated the worst-case delay between a user's first interaction and the next paint while the main thread was busy. Google retired FID in March 2024 in favour of INP, Interaction to Next Paint, which measures the latency of every interaction, so INP is the metric to optimize today."
+      }
+    },
     {
       "@type": "Question",
       "name": "What is a good INP score for WordPress?",
@@ -507,6 +515,9 @@ searchInput.addEventListener('input', debounce((event) =&gt; {
 </div>
 
 <h2 id="section-6">Frequently Asked Questions</h2>
+
+<h3>What is Max Potential FID in WordPress?</h3>
+<p>Max Potential FID estimated the worst-case delay between a user's first interaction and the next paint while the main thread was busy. Google retired FID in March 2024 in favour of INP, Interaction to Next Paint, which measures the latency of every interaction, so INP is the metric to optimize today.</p>
 
 <h3>What is a good INP score for WordPress?</h3>
 <p>Google rates INP as Good at 200 milliseconds or less, Needs Improvement between 200 and 500, and Poor above 500, measured at the 75th percentile of real visits. INP scores the whole page visit rather than just the first input, so one slow interaction can drag an otherwise fast page down.</p>
