@@ -3,12 +3,21 @@
    ========================================================================== */
 
 (function () {
-  var base = "";
+  /* Directory the site is served from. Taken from the URL this script was
+     loaded from, so header/footer resolve from the site root on any page:
+     the domain root, a subfolder, a /blog/ post with or without a trailing
+     slash, and a nested 404 page — all of which broke the old "" / "../". */
+  var base = "/";
+  var tags = document.getElementsByTagName("script");
+  for (var i = tags.length - 1; i >= 0; i--) {
+    var src = tags[i].src || "";
+    if (src.indexOf("includes.js") !== -1) {
+      try { base = new URL(src).pathname.replace(/[^/]*$/, ""); } catch (e) {}
+      break;
+    }
+  }
   var path = window.location.pathname;
   var isBlog = path.indexOf("/blog/") !== -1;
-  if (isBlog) {
-    base = "../";
-  }
 
   function inject(id, html) {
     var el = document.getElementById(id);
@@ -38,9 +47,17 @@
       } else if (href === '/' || href === 'index.html' || href === '../index.html') {
         isActive = false;
       } else {
-        // Check if current path contains the link path
-        var linkPage = href.replace(/^\.\.?\//, '').replace(/\.html$/, '').replace(/\/$/, '');
-        var currentPage = currentPath.replace(/^\//, '').replace(/\.html$/, '').replace(/\/$/, '');
+        // Check if current path matches the link path.
+        // Both sides are stripped of the site root (base) first, so the match
+        // works the same at the domain root and in a local subfolder — where
+        // "/portfolio/blog/post" must still match the "blog" nav link.
+        var stripRoot = function (p) {
+          return base && base !== '/' && p.indexOf(base) === 0
+            ? p.slice(base.length)
+            : p.replace(/^\//, '');
+        };
+        var linkPage = stripRoot(href).replace(/^\.\.?\//, '').replace(/\.html$/, '').replace(/\/$/, '');
+        var currentPage = stripRoot(currentPath).replace(/\.html$/, '').replace(/\/$/, '');
         
         // Handle blog subpages
         if (currentPage.indexOf('blog/') === 0) {
@@ -83,7 +100,7 @@
     
     heroImg.src = url;
     heroImg.onerror = function() {
-      heroImg.src = '../images/blog/' + slug + '-hero.svg';
+      heroImg.src = base + 'images/blog/' + slug + '-hero.svg';
     };
   }
 
