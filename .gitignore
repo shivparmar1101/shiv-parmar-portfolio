@@ -20,3 +20,7 @@ seo-data/*.json
 !reports/.gitkeep
 !seo-data/.gitkeep
 seo-data/repost-pack.md
+
+# OpenCode tooling (local only, not part of the site)
+.opencode/
+opencode.jsonc
