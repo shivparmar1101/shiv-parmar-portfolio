@@ -1,42 +1,51 @@
 {
-  "generatedAt": "2026-12-28T15:24:01.490Z",
+  "generatedAt": "2026-12-29T14:25:45.467Z",
   "siteUrl": "https://shiv-parmar-portfolio.netlify.app/",
   "days": 7,
   "ranges": {
     "current": {
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-25"
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26"
     },
     "previous": {
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-18"
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19"
     }
   },
   "current": {
     "totals": {
       "clicks": 3,
-      "impressions": 327
+      "impressions": 318
     },
-    "ctr": 0.9174311926605505,
-    "avgPosition": 18.051987767584098
+    "ctr": 0.9433962264150944,
+    "avgPosition": 19.09433962264151
   },
   "previous": {
     "totals": {
       "clicks": 2,
-      "impressions": 860
+      "impressions": 864
     },
-    "ctr": 0.23255813953488372,
-    "avgPosition": 40.04302325581396
+    "ctr": 0.23148148148148145,
+    "avgPosition": 39.15277777777778
   },
   "topQueries": [
+    {
+      "keys": [
+        "add structured data to wordpress"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 90
+    },
     {
       "keys": [
         "ai crawler blocker wordpress"
       ],
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 4,
       "ctr": 0,
-      "position": 64.66666666666666
+      "position": 64
     },
     {
       "keys": [
@@ -52,18 +61,18 @@
         "block ai crawlers wordpress"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 62.42857142857143
+      "position": 61.4
     },
     {
       "keys": [
         "chatgpt seo wordpress"
       ],
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 68.22222222222223
+      "position": 67.8
     },
     {
       "keys": [
@@ -97,9 +106,9 @@
         "how to audited theme"
       ],
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 3.5
+      "position": 3.6666666666666665
     },
     {
       "keys": [
@@ -130,12 +139,12 @@
     },
     {
       "keys": [
-        "naive breadcrumb review"
+        "migrating wordpress staging to production"
       ],
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 8
+      "position": 23
     },
     {
       "keys": [
@@ -178,18 +187,18 @@
         "site:netlify.app \"sk-proj-\""
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9.25
+      "position": 7
     },
     {
       "keys": [
         "site:netlify.app sk-proj-"
       ],
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 7.333333333333333
+      "position": 7.5
     },
     {
       "keys": [
@@ -199,15 +208,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 63
-    },
-    {
-      "keys": [
-        "woocommerce block theme"
-      ],
-      "clicks": 0,
-      "impressions": 4,
-      "ctr": 0,
-      "position": 14
     }
   ],
   "topPages": [
@@ -216,18 +216,18 @@
         "https://shiv-parmar-portfolio.netlify.app/blog/block-level-css-wordpress-7-style-blocks"
       ],
       "clicks": 1,
-      "impressions": 15,
-      "ctr": 0.06666666666666667,
-      "position": 9.066666666666666
+      "impressions": 14,
+      "ctr": 0.07142857142857142,
+      "position": 9.571428571428571
     },
     {
       "keys": [
         "https://shiv-parmar-portfolio.netlify.app/blog/essential-wordpress-plugin-architecture-and-best-practices"
       ],
       "clicks": 1,
-      "impressions": 24,
-      "ctr": 0.041666666666666664,
-      "position": 7.75
+      "impressions": 22,
+      "ctr": 0.045454545454545456,
+      "position": 7.909090909090909
     },
     {
       "keys": [
@@ -243,18 +243,9 @@
         "https://shiv-parmar-portfolio.netlify.app/"
       ],
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.75
-    },
-    {
-      "keys": [
-        "https://shiv-parmar-portfolio.netlify.app/blog"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
+      "position": 5
     },
     {
       "keys": [
@@ -279,18 +270,18 @@
         "https://shiv-parmar-portfolio.netlify.app/blog/auditing-and-customizing-free-wordpress-themes-safely"
       ],
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 11.571428571428571
+      "position": 10.625
     },
     {
       "keys": [
         "https://shiv-parmar-portfolio.netlify.app/blog/best-ai-plugins-wordpress-2026-tested"
       ],
       "clicks": 0,
-      "impressions": 18,
+      "impressions": 16,
       "ctr": 0,
-      "position": 8.277777777777779
+      "position": 7.75
     },
     {
       "keys": [
@@ -300,15 +291,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 9
-    },
-    {
-      "keys": [
-        "https://shiv-parmar-portfolio.netlify.app/blog/best-wordpress-caching-plugins-2026-compared"
-      ],
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
     },
     {
       "keys": [
@@ -360,18 +342,9 @@
         "https://shiv-parmar-portfolio.netlify.app/blog/block-ai-crawlers-wordpress"
       ],
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 18,
       "ctr": 0,
-      "position": 47.18181818181818
-    },
-    {
-      "keys": [
-        "https://shiv-parmar-portfolio.netlify.app/blog/bricksforge-critical-vulnerability-fix-guide"
-      ],
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "position": 8.666666666666668
+      "position": 46.55555555555556
     },
     {
       "keys": [
@@ -390,6 +363,33 @@
       "impressions": 1,
       "ctr": 0,
       "position": 88
+    },
+    {
+      "keys": [
+        "https://shiv-parmar-portfolio.netlify.app/blog/chatgpt-seo-get-wordpress-cited-by-ai"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 67.8
+    },
+    {
+      "keys": [
+        "https://shiv-parmar-portfolio.netlify.app/blog/cloudflare-explains-its-migration-to-emdash-cms"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64
+    },
+    {
+      "keys": [
+        "https://shiv-parmar-portfolio.netlify.app/blog/comparing-the-best-wordpress-site-builders-for-developers"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
     }
   ]
 }
